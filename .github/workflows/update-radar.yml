@@ -1,6 +1,9 @@
 name: European Foresight Radar — Scholarly Discovery and Retrospective Verification
 on:
   workflow_dispatch:
+  schedule:
+    # Once a day (UTC). GitHub often starts scheduled runs several hours late.
+    - cron: '17 1 * * *'
 permissions:
   contents: write
 concurrency:
@@ -93,6 +96,8 @@ jobs:
           python -m json.tool priority-sources.json > /dev/null
           python scripts/check_data.py
       - name: Build all Scanner 1 leads Excel workbook
+        # An Excel problem must not stop the scan results from being saved.
+        continue-on-error: true
         run: python scripts/build_master_excel.py
       - name: Persist source rotation and source-verified findings
         run: |
