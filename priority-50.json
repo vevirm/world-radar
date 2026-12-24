@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-11-10",
+  "generated_date": "2026-12-24",
   "target": 50,
   "policy": "Original publications from 2011 through 2023 inclusive; newer publications belong to the Radar 2 evidence period. Shortlist is research triage, not 50 certified findings",
   "method_note": "2011–2023 EU institutional and European future-oriented originals; 2024+ only later context. Source-screened publisher reports prioritized and annual series diversified. Research priority is not forecast accuracy.",
@@ -70,13 +70,13 @@
       "review_priority": 3
     },
     {
-      "title": "Eurosystem staff macroeconomic projections for the euro area, December 2020",
-      "date": "2020-12-10",
+      "title": "Eurosystem staff macroeconomic projections for the euro area, December 2021",
+      "date": "2021-12-16",
       "publisher": "European Central Bank",
       "topic": "European economy",
       "method": "Macroeconomic forecast",
-      "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202012_eurosystemstaff~bf8254a10a.en.html",
-      "target_year": 2023,
+      "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202112_eurosystemstaff~32e481d712.en.html",
+      "target_year": 2024,
       "source_kind": "Curated publisher report",
       "verification_status": "Publisher-linked candidate · original forecast not extracted",
       "abstract": "",
@@ -818,6 +818,38 @@
       "review_priority": 33
     },
     {
+      "title": "Is a 100% renewable European power system feasible by 2050?",
+      "date": "2018-11-09",
+      "publisher": "Elsevier BV",
+      "topic": "European futures",
+      "method": "Academic futures/forecast study · method unverified",
+      "url": "https://doi.org/10.1016/j.apenergy.2018.08.109",
+      "doi": "10.1016/j.apenergy.2018.08.109",
+      "abstract": "In this study, we model seven scenarios for the European power system in 2050 based on 100% renewable energy sources, assuming different levels of future demand and technology availability, and compare them with a scenario which includes low-carbon non-renewable technologies. We find that a 100% renewable European power system could operate with the same level of system adequacy as today when relying on European resources alone, even in the most challenging weather year observed in the period from 1979 to 2015. However, based on our scenario results, realising such a system by 2050 would require: (i) a 90% increase in generation capacity to at least 1.9 TW (compared with 1 TW installed today), (ii) reliable cross-border transmission capacity at least 140 GW higher than current levels (60 GW), (iii) the well-managed integration of heat pumps and electric vehicles into the power system to reduce demand peaks and biogas requirements, (iv) the implementation of energy efficiency measures to avoid even larger increases in required biomass demand, generation and transmission capacity, (v) wind deployment levels of 7.5 GW y−1 (currently 10.6 GW y−1) to be maintained, while solar photovoltaic deployment to increase to at least 15 GW y−1 (currently 10.5 GW y−1), (vi) large-scale mobilisation of Europe’s biomass resources, with power sector biomass consumption reaching at least 8.5 EJ in the most challenging year (compared with 1.9 EJ today), and (vii) increasing solid biomass and biogas capacity deployment to at least 4 GW y−1 and 6 GW y−1 respectively. We find that even when wind and solar photovoltaic capacity is installed in optimum locations, the total cost of a 100% renewable power system (∼530 €bn y−1) would be approximately 30% higher than a power system which includes other low-carbon technologies such as nuclear, or carbon capture and storage (∼410 €bn y−1). Furthermore, a 100% renewable system may not deliver the level of emission reductions necessary to achieve Europe’s climate goals by 2050, as negative emissions from biomass with carbon capture and storage may still be required to offset an increase in indirect emissions, or to realise more ambitious decarbonisation pathways.",
+      "journal": "Applied Energy",
+      "source_kind": "Indexed academic lead",
+      "foresight_scope": "future_facing",
+      "eu_connection": "eu_focused",
+      "eu_connection_reason": "EU_or_Europe_in_original_title",
+      "verification_status": "Metadata cross-check inconclusive · full text unverified",
+      "radar2_seed": {
+        "source_field": "abstract",
+        "source_status": "indexed_source_text_not_full_document_verified",
+        "original_passage": "In this study, we model seven scenarios for the European power system in 2050 based on 100% renewable energy sources, assuming different levels of future demand and technology availability, and compare them with a scenario which includes low-carbon non-renewable technologies.",
+        "anticipated_horizons": [
+          2050
+        ],
+        "investigation_type": "alternative_scenarios",
+        "traceability_version": 1
+      },
+      "target_year": null,
+      "ranking_score": 137,
+      "age_band": "preferred · 5–10 years",
+      "accuracy_verdict": "Not evaluated",
+      "outcome_evidence_url": "",
+      "review_priority": 34
+    },
+    {
       "title": "Renewable jet fuel supply scenarios in the European Union in 2021–2030 in the context of proposed biofuel policy and competing biomass demand",
       "date": "2018-06-21",
       "publisher": "Wiley",
@@ -848,7 +880,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 34
+      "review_priority": 35
     },
     {
       "title": "Estimation and Forecasts for the Share of Renewable Energy Consumption in Final Energy Consumption by 2020 in the European Union",
@@ -880,7 +912,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 35
+      "review_priority": 36
     },
     {
       "title": "By 2050 the Mitigation Effects of EU Forests Could Nearly Double through Climate Smart Forestry",
@@ -903,38 +935,6 @@
         "original_passage": "With the right set of incentives in place at EU and Member States levels, we find the current literature supports the view that the EU has the potential to achieve an additional combined mitigation impact through CSF of 441 Mt CO2/year by 2050. In July 2016, the European Commission (EC) published a legislative proposal for incorporating greenhouse gas emissions and removals due to Land Use, Land Use Change and Forestry (LULUCF) into its 2030 Climate and Energy Framework.",
         "anticipated_horizons": [
           2030,
-          2050
-        ],
-        "investigation_type": "strategic_future_question",
-        "traceability_version": 1
-      },
-      "target_year": null,
-      "ranking_score": 137,
-      "age_band": "preferred · 5–10 years",
-      "accuracy_verdict": "Not evaluated",
-      "outcome_evidence_url": "",
-      "review_priority": 36
-    },
-    {
-      "title": "Decarbonizing the EU energy system by 2050: an important role for BECCS",
-      "date": "2016-11-29",
-      "publisher": "Informa UK Limited",
-      "topic": "Climate and environment",
-      "method": "Academic futures/forecast study · method unverified",
-      "url": "https://doi.org/10.1080/14693062.2016.1242058",
-      "doi": "10.1080/14693062.2016.1242058",
-      "abstract": "This article examines the implications for the EU’s energy system if an 80% reduction in CO2 emissions is to be achieved by 2050 against 1990 levels, using the European TIMES Model (ETM-UCL) to project a least-cost pathway that meets this CO2 constraint (‘Policy Success’), along with milestone targets for 2020. A Reference scenario (no CO2 constraints post-2020) was analysed to allow for comparison. The key conclusions are as follows: (a) the achievement of negative emissions in the power sector via the use of biomass with carbon capture and storage (BECCS) allows for much more limited decarbonization in the buildings and transport sectors; (b) CCS is also extensively used for decarbonization of the industrial sector; (c) because of the absence in the model of options for transport mode-switching and building fabric efficiency improvements, the transport and buildings sectors achieve relatively little abatement by 2050 – the inclusion of these options could considerably reduce the need for BECCS and the cost of abatement; (d) decarbonization of the EU’s energy system by 2050 would increase energy system costs by 14% compared to a Reference scenario with no CO2 constraints; and (e) average EU-wide marginal CO2 abatement costs in Policy Success reach $300/tCO2 in 2050. Such a value is within the (wide) range of marginal carbon prices produced by comparable scenarios in other studies.Policy relevanceThe EU has set itself a target of reducing its greenhouse gas emissions by at least 80% by 2050, against 1990 levels. This will require a reduction of at least 80% in CO2 emissions from the energy system. This article, using results from the European TIMES Model (ETM-UCL), demonstrates that in the absence of significant decarbonization in the buildings and road transport sectors, substantial negative emissions in the power sector must be achieved, through as-yet unproven technologies (involving BECCS) . Therefore, a comprehensive strategy to reduce emissions across all energy-using sectors is required if this outcome is to be avoided. In addition, this article adds further evidence to the notion that substantial decarbonization of the EU’s energy system may be achieved through a relatively small additional investment above that required anyway.",
-      "journal": "Climate Policy",
-      "source_kind": "Indexed academic lead",
-      "foresight_scope": "future_facing",
-      "eu_connection": "eu_focused",
-      "eu_connection_reason": "EU_or_Europe_in_original_title",
-      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
-      "radar2_seed": {
-        "source_field": "abstract",
-        "source_status": "indexed_source_text_not_full_document_verified",
-        "original_passage": "The key conclusions are as follows: (a) the achievement of negative emissions in the power sector via the use of biomass with carbon capture and storage (BECCS) allows for much more limited decarbonization in the buildings and transport sectors; (b) CCS is also extensively used for decarbonization of the industrial sector; (c) because of the absence in the model of options for transport mode-switching and building fabric efficiency improvements, the transport and buildings sectors achieve relatively little abatement by 2050 – the inclusion of these options could considerably reduce the need for BECCS and the cost of abatement; (d) decarbonization of the EU’s energy system by 2050 would increase energy system costs by 14% compared to a Reference scenario with no CO2 constraints; and (e) average EU-wide marginal CO2 abatement costs in Policy Success reach $300/tCO2 in 2050.",
-        "anticipated_horizons": [
           2050
         ],
         "investigation_type": "strategic_future_question",
@@ -1203,38 +1203,6 @@
       "review_priority": 45
     },
     {
-      "title": "Making or breaking climate targets: The AMPERE study on staged accession scenarios for climate policy",
-      "date": "2014-03-11",
-      "publisher": "Elsevier BV",
-      "topic": "Climate and environment",
-      "method": "Academic futures/forecast study · method unverified",
-      "url": "https://doi.org/10.1016/j.techfore.2013.09.021",
-      "doi": "10.1016/j.techfore.2013.09.021",
-      "abstract": "This study explores a situation of staged accession to a global climate policy regime from the current situation of regionally fragmented and moderate climate action. The analysis is based on scenarios in which a front runner coalition – the EU or the EU and China – embarks on immediate ambitious climate action while the rest of the world makes a transition to a global climate regime between 2030 and 2050. We assume that the ensuing regime involves strong mitigation efforts but does not require late joiners to compensate for their initially higher emissions. Thus, climate targets are relaxed, and although staged accession can achieve significant reductions of global warming, the resulting climate outcome is unlikely to be consistent with the goal of limiting global warming to 2 degrees. The addition of China to the front runner coalition can reduce pre-2050 excess emissions by 20–30%, increasing the likelihood of staying below 2 degrees. Not accounting for potential co-benefits, the cost of front runner action is found to be lower for the EU than for China. Regions that delay their accession to the climate regime face a trade-off between reduced short term costs and higher transitional requirements due to larger carbon lock-ins and more rapidly increasing carbon prices during the accession period.",
-      "journal": "Technological Forecasting and Social Change",
-      "source_kind": "Indexed academic lead",
-      "foresight_scope": "future_facing",
-      "eu_connection": "eu_institution",
-      "eu_connection_reason": "EU_affiliation_in_index_not_EU_issued",
-      "verification_status": "Metadata cross-check inconclusive · full text unverified",
-      "radar2_seed": {
-        "source_field": "abstract",
-        "source_status": "indexed_source_text_not_full_document_verified",
-        "original_passage": "The addition of China to the front runner coalition can reduce pre-2050 excess emissions by 20–30%, increasing the likelihood of staying below 2 degrees.",
-        "anticipated_horizons": [
-          2050
-        ],
-        "investigation_type": "strategic_future_question",
-        "traceability_version": 1
-      },
-      "target_year": null,
-      "ranking_score": 131,
-      "age_band": "exceptional · outside preferred",
-      "accuracy_verdict": "Not evaluated",
-      "outcome_evidence_url": "",
-      "review_priority": 46
-    },
-    {
       "title": "Integrated assessment of the role of bioenergy within the EU energy transition targets to 2050",
       "date": "2021-10-29",
       "publisher": "Wiley",
@@ -1264,7 +1232,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 47
+      "review_priority": 46
     },
     {
       "title": "Future transitions for the Bioeconomy towards Sustainable Development and a Climate-Neutral Economy - Knowledge Synthesis Final Report: WP1 - Knowledge synthesis and foresight",
@@ -1294,6 +1262,38 @@
       "target_year": null,
       "ranking_score": 129,
       "age_band": "preferred · 5–10 years",
+      "accuracy_verdict": "Not evaluated",
+      "outcome_evidence_url": "",
+      "review_priority": 47
+    },
+    {
+      "title": "Decarbonizing the EU energy system by 2050: an important role for BECCS",
+      "date": "2016-11-29",
+      "publisher": "Informa UK Limited",
+      "topic": "Climate and environment",
+      "method": "Academic futures/forecast study · method unverified",
+      "url": "https://doi.org/10.1080/14693062.2016.1242058",
+      "doi": "10.1080/14693062.2016.1242058",
+      "abstract": "This article examines the implications for the EU’s energy system if an 80% reduction in CO2 emissions is to be achieved by 2050 against 1990 levels, using the European TIMES Model (ETM-UCL) to project a least-cost pathway that meets this CO2 constraint (‘Policy Success’), along with milestone targets for 2020. A Reference scenario (no CO2 constraints post-2020) was analysed to allow for comparison. The key conclusions are as follows: (a) the achievement of negative emissions in the power sector via the use of biomass with carbon capture and storage (BECCS) allows for much more limited decarbonization in the buildings and transport sectors; (b) CCS is also extensively used for decarbonization of the industrial sector; (c) because of the absence in the model of options for transport mode-switching and building fabric efficiency improvements, the transport and buildings sectors achieve relatively little abatement by 2050 – the inclusion of these options could considerably reduce the need for BECCS and the cost of abatement; (d) decarbonization of the EU’s energy system by 2050 would increase energy system costs by 14% compared to a Reference scenario with no CO2 constraints; and (e) average EU-wide marginal CO2 abatement costs in Policy Success reach $300/tCO2 in 2050. Such a value is within the (wide) range of marginal carbon prices produced by comparable scenarios in other studies. Policy relevanceThe EU has set itself a target of reducing its greenhouse gas emissions by at least 80% by 2050, against 1990 levels. This will require a reduction of at least 80% in CO2 emissions from the energy system. This article, using results from the European TIMES Model (ETM-UCL), demonstrates that in the absence of significant decarbonization in the buildings and road transport sectors, substantial negative emissions in the power sector must be achieved, through as-yet unproven technologies (involving BECCS) . Therefore, a comprehensive strategy to reduce emissions across all energy-using sectors is required if this outcome is to be avoided. In addition, this article adds further evidence to the notion that substantial decarbonization of the EU’s energy system may be achieved through a relatively small additional investment above that required anyway.",
+      "journal": "Climate Policy",
+      "source_kind": "Indexed academic lead",
+      "foresight_scope": "future_facing",
+      "eu_connection": "eu_focused",
+      "eu_connection_reason": "EU_or_Europe_in_original_title",
+      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
+      "radar2_seed": {
+        "source_field": "abstract",
+        "source_status": "indexed_source_text_not_full_document_verified",
+        "original_passage": "The key conclusions are as follows: (a) the achievement of negative emissions in the power sector via the use of biomass with carbon capture and storage (BECCS) allows for much more limited decarbonization in the buildings and transport sectors; (b) CCS is also extensively used for decarbonization of the industrial sector; (c) because of the absence in the model of options for transport mode-switching and building fabric efficiency improvements, the transport and buildings sectors achieve relatively little abatement by 2050 – the inclusion of these options could considerably reduce the need for BECCS and the cost of abatement; (d) decarbonization of the EU’s energy system by 2050 would increase energy system costs by 14% compared to a Reference scenario with no CO2 constraints; and (e) average EU-wide marginal CO2 abatement costs in Policy Success reach $300/tCO2 in 2050.",
+        "anticipated_horizons": [
+          2050
+        ],
+        "investigation_type": "strategic_future_question",
+        "traceability_version": 1
+      },
+      "target_year": null,
+      "ranking_score": 129,
+      "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
       "review_priority": 48

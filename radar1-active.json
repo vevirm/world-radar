@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-10T09:23:44.446287+00:00",
+  "generated_at": "2026-12-24T13:13:46.212191+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 650,
+  "original_records": 662,
   "selection_counts": {
-    "active": 650
+    "active": 662
   },
-  "rejected_identifier_count": 9977,
+  "rejected_identifier_count": 10178,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -429,7 +429,7 @@
       "date": "2013-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Making decisions on major investments, including investments in security research, requires good grasp of the future, which by definition is uncertain.This paper presents the analytical process, methods, and tools, including the DSTO Scenario Analysis Tool Suite, used in the elaboration and selection of a set of context scenarios and possible new roles for EU as a global actor based on the wider Petersberg tasks.Results of this exploratory process within the FP7 FOCUS project are intended to derive suggestions for the EU's security research planning.The conclusion emphasises the critical importance of providing rigorous analytical support, in particular when security foresight involves subject matter experts that are not part of a dedicated research team.",
+      "original_passage": "Making decisions on major investments, including investments in security research, requires good grasp of the future, which by definition is uncertain. Results of this exploratory process within the FP7 FOCUS project are intended to derive suggestions for the EU’s security research planning.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -438,7 +438,7 @@
       "date": "2013-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Approaches and results from the FOCUS project centred on the planning of security research in the 2035 time frame to support foresighted EU security missions.In a follow-up, they could be carried further to help provide a framework for analyzing long-term trends and dynamic interactions in a global environment undergoing tectonic changes, reaching beyond the FOCUS mission to explore new contexts of civil security research in support of possible future EU mission scenarios.European developments are in large part driven by challenging global developments, reaching beyond external risks and threats to which the EU needs to respond.This article thus explores the complementarity of the FOCUS framework and the concurrent fifth NIC Report \"Global Trends 2030: Alternative Worlds\" of the US National Intelligence Council (NIC) in search of a framework for assessing the impact of global dynamics on the inner dynamics of global players, with the EU as a special case.",
+      "original_passage": "In a follow-up, they could be carried further to help provide a framework for analyzing long-term trends and dynamic interactions in a global environment undergoing tectonic changes, reaching beyond the FOCUS mission to explore new contexts of civil security research in support of possible future EU mission scenarios. This article thus explores the complementarity of the FOCUS framework and the concurrent fifth NIC Report \"Global Trends 2030: Alternative Worlds\" of the US National Intelligence Council (NIC) in search of a framework for assessing the impact of global dynamics on the inner dynamics of global players, with the EU as a special case.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -474,7 +474,7 @@
       "date": "2013-01-09",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "This policy option may include CDM (Clean Development Mechanism in the sense of ‘where’-flexibility) in an extended form if there are countries without emissions caps. We carry out a detailed CGE (Computable General Equilibrium) analysis of the EU Decarbonisation Roadmap 2050 on a macroeconomic and on a sectoral level.",
+      "original_passage": "This policy option may include CDM (Clean Development Mechanism in the sense of ‘where’-flexibility) in an extended form if there are countries without emissions caps. We carry out a detailed computable general equilibrium (CGE) analysis of the EU Decarbonisation Roadmap 2050 on a macroeconomic and on a sectoral level.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -546,7 +546,7 @@
       "date": "2013-08-02",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "To quantify changes in air pollution in Europe at the 2050 horizon, we designed a comprehensive modelling system that captures the external factors considered to be most relevant and relies on up-to-date and consistent sets of air pollution and climate policy scenarios. We explored two diverse scenarios: a reference scenario where climate policies are absent and a mitigation scenario which limits global temperature rise to within 2 °C by the end of this century.",
+      "original_passage": "To quantify changes in air pollution over Europe at the 2050 horizon, we designed a comprehensive modelling system that captures the external factors considered to be most relevant, and that relies on up-to-date and consistent sets of air pollution and climate policy scenarios. We explored two diverse scenarios: a reference scenario where climate policies are absent and a mitigation scenario which limits global temperature rise to within 2 °C by the end of this century.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -609,7 +609,16 @@
       "date": "2013-11-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Europe plays an important role in international climate policy.Among the industrialized countries, European Union Member States have been in favor of relatively stringent emission reductions, consistent with the so-called 2 C climate target.In order to achieve the global 2 C target, Europe needs to reduce its emissions projected for 2050 significantly, by about 80-95% relative to 1990 levels.How can such a reduction be achieved?What might cost-effective pathways for achieving this goal look like?Are there different possible transition pathways?How do they compare to the strategy outlined by the European Commission in the \"Energy Roadmap 2050\"?This special issue of Climate Change Economics presents the views regarding the aforementioned questions of the EMF28 study of the Stanford Energy Modeling Forum (EMF).EMF employs an international expert platform to improve the understanding of important energy and environmental problems by comparing different modeling approaches and results.The main objective of the EMF28 study is to provide insights into the debate of the long-term and near-term climate and energy strategies in Europe and address questions related to emission reduction targets, their timing, and technology mix in a way that can help to inform decision-makers in the climate policy arena.In that context, it should be noted that the EU strategy beyond 2020 is not yet defined.In 2011, the EU Commission launched three Roadmaps for the long-term perspective until 2050, based on extensive modeling analysis.One is the \"Energy Roadmap 2050\", investigating how the long-term energy transformation could take place, which technologies are important, the targets that need to be set, and what the transformation might cost.In addition, in 2013, the EU Commission initiated the debate on policy targets for 2030 with the green paper \"A 2030 framework for climate and energy policies\".This deals with potential architectures for a post-2020 framework.",
+      "original_passage": "One is the \"Energy Roadmap 2050\", investigating how the long-term energy transformation could take place, which technologies are important, the targets that need to be set, and what the transformation might cost. In order to achieve the global 2 C target, Europe needs to reduce its emissions projected for 2050 significantly, by about 80-95% relative to 1990 levels.",
+      "investigation_type": "projection_or_forecast"
+    },
+    {
+      "doi": "10.1142/s2010007813400058",
+      "title": "TRANSFORMING THE EUROPEAN ENERGY SYSTEM: MEMBER STATES' PROSPECTS WITHIN THE EU FRAMEWORK",
+      "date": "2013-11-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The Energy Modeling Forum 28 (EMF28) performed a large-scale model comparison exercise to illustrate different technology pathways for cutting European greenhouse gas emissions by 80% by 2050. It then compares EMF28 model results to the short-term projections of the National Renewable Energy Action Plans (NREAPs) and the long-term transformation pathway given in the European Commission's \"Energy Roadmap 2050\".",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -699,7 +708,7 @@
       "date": "2014-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Deployment of renewable energy technologies in North Africa has large potentials for both, the coverage of the growing local electricity demand and for export of electricity to neighboring regions such as Europe.The presented research analyzes four scenarios with high shares of renewable energies in electricity generation (regional average 83-98%) in five North African countries and evaluates the opportunities and technical challenges for exchange of electricity within the region and with Europe.It was found that extensive grid reinforcements would be required to realize the presented scenarios.With respect to inner-regional transmission capacities in North Africa, results show that, depending on the scenario, about 90 % of the present grid would have to be expanded substantially in order to handle the expected transmission volumes in 2050.",
+      "original_passage": "With respect to inner-regional transmission capacities in North Africa, results show that, depending on the scenario, about 90 % of the present grid would have to be expanded substantially in order to handle the expected transmission volumes in 2050. The presented research analyzes four scenarios with high shares of renewable energies in electricity generation (regional average 83-98%) in five North African countries and evaluates the opportunities and technical challenges for exchange of electricity within the region and with Europe.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -726,7 +735,7 @@
       "date": "2014-01-09",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Through off-line coupling of a hydrological model with an ensemble of bias-corrected climate simulations (IPCC SRES A1B) and a water use scenario (Economy First), long term (1961–2100) ensemble streamflow simulations are generated that account for changes in climate, and the uncertainty therein, and in water consumption. In order to plan suitable adaptation strategies it is important for decision makers to know how drought conditions will develop at regional scales.",
+      "original_passage": "Through offline coupling of a hydrological model with an ensemble of bias-corrected climate simulations (IPCC SRES A1B) and a water use scenario (Economy First), long-term (1961–2100) ensemble streamflow simulations are generated that account for changes in climate, and the uncertainty therein, and in water consumption. In order to plan suitable adaptation strategies it is important for decision makers to know how drought conditions will develop at regional scales.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -910,6 +919,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1016/j.trd.2014.08.002",
+      "title": "Biofuel futures in road transport – A modeling analysis for Sweden",
+      "date": "2014-09-07",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "For CO2 reductions of 80% to 2050 in the Swedish energy system as a whole, the results of the main scenario show an annual growth rate for road transport biofuels of about 6% from 2010 to 2050, with biofuels accounting for 78% of road transport final energy use in 2050. For the case of Sweden, we investigate cost-efficient use of biofuels in road transport under system-wide CO2 reduction targets to 2050, and the effects of implementation of targets for an almost fossil-free road transport sector to 2030.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.1080/11287462.2014.957010",
       "title": "Making sense of the future: visions and transition pathways of laypeople and professionals from six EU countries",
       "date": "2014-09-23",
@@ -1081,6 +1099,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.15640/jea.v3n1a8",
+      "title": "Sales Forecast of Electric Vehicles",
+      "date": "2015-01-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The present research presents the sales forecast of electric vehicles in Spain until the year 2040, all of these under the conditions of different technological generations and scenarios. The present research presents the sales forecast of electric vehicles in Spain until the year 2040, all of these under the conditions of different technological generations and scenarios.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.22004/ag.econ.233003",
       "title": "PROGNOZY WYDAJNOŚCI MLECZNEJ KRÓW W POLSCE I W UNII EUROPEJSKIEJ NA LATA 2030 I 2050",
       "date": "2015-01-01",
@@ -1196,6 +1223,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Abstract The author outlines three scenarios for the future of industrial relations in Europe. The second envisages that “elite reform” from above will succeed in re‐engineering industrial relations and workers' protection according to an ideal social policy agenda – an unlikely prospect given the overriding importance of financial considerations and globalized competition.",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1016/j.envdev.2015.03.006",
+      "title": "The role of biomass and bioenergy in a future bioeconomy: Policies and facts",
+      "date": "2015-04-11",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The transition toward a bioeconomy will rely on the advancement in technology of a range of processes, on the achievement of a breakthrough in terms of technical performances and cost effectiveness and will depend on the availability of sustainable biomass.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.1080/0952813x.2015.1024493",
@@ -1509,7 +1545,7 @@
       "date": "2016-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "The aim of the study is to examine the factors affecting the market potential of wood construction in Europe towards 2030.The study takes three complementary perspectives: Past trends and current structures, future trends and uncertainties and measures required to meet the long-term targets of the industries.The methodological framework builds on combining quantitative, descriptive and participative research approaches.By adopting methods and approaches from the field of foresight, the study aims to contribute also to the methodology development for long-term forest sector outlook studies.The trends and pressures in the operating environment of construction were found to primarily relate to the need for reducing the environmental impact of construction and improving the quality and productivity of construction.However, few of the trends would appear to have decisive impact on the diffusion of wood construction.That is, the positive drivers might not translate into improved competitive advantage for wood construction to the extent often expected, due to the lack of willingness or ability to pay for the attributes exceeding the requirements posed by the building regulations.Instead, the cultural and structural hindrances culminating to the fragmented structure and risk-averse characteristics of the construction and wood products industries seem to create significant inertia for the diffusion of wood construction.Based on scenario analysis, the outlook would appear to be dependent on the possible regulatory push for green building and on the possible changes in the strategic orientations of the industries.However, the empirical part indicated that the short-term strategy and policy measures suggested by experts are regarded either as unlikely or as unattractive by the industry stakeholders.The results therefore suggest that the diffusion of wood construction in Europe is likely to be a gradual process, subject to significant inertia, and restricted to a few niche sub-sectors and regions towards 2030.",
+      "original_passage": "The aim of the study is to examine the factors affecting the market potential of wood construction in Europe towards 2030. However, few of the trends would appear to have decisive impact on the diffusion of wood construction.",
       "investigation_type": "strategic_future_question"
     },
     {
@@ -1639,6 +1675,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1111/1468-2346.12606",
+      "title": "Special relationships in flux: Brexit and the future of the US-EU and US-UK relationships",
+      "date": "2016-05-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "It would, however, add to pressures on the US that could change the direction of the transatlantic relationship. In the conclusion we map out several ways in which US views of the transatlantic relationship could be changed.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.11114/smc.v4i1.1617",
       "title": "Problem of “Dinosauring” of European Union and Mapping of Its Future",
       "date": "2016-05-19",
@@ -1720,6 +1765,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.1111/tesg.12195",
+      "title": "A Gravity Model of Migration Between the ENC and the EU",
+      "date": "2016-07-11",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Our results show a clear increase in migratory pressures from ENC to the EU in the near future, but probably lower than initially expected.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.1016/j.techfore.2016.07.034",
       "title": "Scenario planning as communicative action: Lessons from participatory exercises conducted for the Scottish livestock industry",
       "date": "2016-08-11",
@@ -1792,6 +1846,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1016/j.gloenvcha.2016.11.002",
+      "title": "Seeing futures now: Emergent US and UK views on shale development, climate change and energy systems",
+      "date": "2016-11-16",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In both countries, potential industry expansion into new areas for shale extraction is expected to produce a wide range of environmental and social impacts and to change the configuration of future energy systems. Extending prior qualitative research on shale development and on energy systems change, this research brings open-ended and cross-national public deliberation inquiry to bear on broader issues of climate change, responsibility, and ideas about how shale development might undermine or reinforce the energy systems that people consider important for the future.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.1016/j.cliser.2016.10.003",
       "title": "Towards an assessment of adaptive capacity of the European agricultural sector to droughts",
       "date": "2016-11-18",
@@ -1853,6 +1916,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The aim of the Barometer is to acknowledge the futuribles of learning and take into consideration the possibilities and challenges that may affect the development of school, teaching and learning.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1080/09640568.2016.1221801",
+      "title": "Modelling built-up land take in Europe to 2020: an assessment of the Resource Efficiency Roadmap measure on land",
+      "date": "2016-12-14",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "An integrated modelling framework was configured to assess the spatial impact of two land-take scenarios: a ‘Reference’ scenario, which is driven by demographic and economic trends, and a ‘Target 0’ scenario that follows the 2020 land-take milestone proposed in the RERM. We conclude that the implementation of the 2020 land-take milestone, by reducing future land take in Europe, will foster more efficient use of land (less land taken for the same activity levels) and minimise negative impacts on non-artificial land uses.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.13140/rg.2.2.25471.87200",
@@ -1963,6 +2035,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.12834/vetit.972.5111.2",
+      "title": "FORE-Med - the development of a foresight methodology for the prioritisation of animal health research in the Mediterranean area up to 2030.",
+      "date": "2017-03-31",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Evidences suggest that the impact of such threats will have its peak in the Mediterranean area.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.13128/bae-18520",
       "title": "Exploring scenario guided pathways for food assistance in Tuscany",
       "date": "2017-04-26",
@@ -1997,6 +2078,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Based on an analysis of the current state of the Union, this paper takes stock of the outcomes of the Dahrendorf Foresight Project and looks ahead at the EU 's role in the world of 2025.",
       "investigation_type": "projection_or_forecast"
+    },
+    {
+      "doi": "10.1016/j.rser.2017.06.052",
+      "title": "Photovoltaics and wind status in the European Union after the Paris Agreement",
+      "date": "2017-06-30",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In 2016 slightly more than 12% of the Union's electricity demand was covered by solar and wind, but in order to reach the 2030 target a tripling of this contribution is needed.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.1007/s12544-017-0252-x",
@@ -2050,6 +2140,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "In a participatory iterative approach four scenarios were developed for the period to 2050, involving regional and EU-level users and stakeholders. Understanding uncertainties and risks can be considered to be the main motivation behind environmental scenario studies to assess potential economic, environmental, social or technical developments and their expected consequences for society and environment.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1016/j.apenergy.2017.08.200",
+      "title": "Valuing energy futures; a comparative analysis of value pools across UK energy system scenarios",
+      "date": "2017-09-08",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Energy scenarios can inform strategic decisions over business model adaptation, but to date scenario modelling has not directly addressed firm strategy and behaviour. Energy transitions, driven by decarbonisation targets and technological innovation, will create new markets and destroy old ones in a re-configuration of the power sector.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -2481,7 +2580,7 @@
       "date": "2018-09-10",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Examples of practical application of foresight methodology and individual technologies of social prediction are given.The author draws attention to the fact that in the field of public administration decisions must be made on the basis of knowledge of long-term trends and opportunities of technology and society. If they are not included in the timetable in time, then all long-term projects may be doomed to failure.Particular attention is needed to new factors and innovations, in conditions when the state is working on changing the ways of development of the country.",
+      "original_passage": "If they are not included in the timetable in time, then all long-term projects may be doomed to failure. Also, knowledge of the forecasts about the future may be of interest not only for the whole society, but also for an individual, when choosing a profession, work or ideas about ways to improve their material well-being.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -2508,7 +2607,7 @@
       "date": "2018-10-10",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "It also explores what are the most important system wide impacts of the high deployment of renewable energy concerning generation adequacy and security of supply.Key policy insights Energy policies in the South East Europe (SEE) region, both at the national and regional level, should focus on enabling renewable energy integration, as this will be a key component of the future energy mix.EU and Energy Community policies should be incorporated into national energy planning to ensure that SEE countries embark on the energy transition process at an early stage.Stranded costs should be carefully considered in decision-making on new fossil-fuel generation and gas network investment in order to avoid lock-in to carbon intensive technologies.If consistent decarbonization policy prevails, with a significant and persistent CO2 price signal, the role of natural gas remains transitory in the region.The SEE region offers relatively cheap decarbonization options: the power sector can reduce GHG emissions above 94% by 2050 in the modelled scenarios.",
+      "original_passage": "One of the most important challenges for the South East Europe region will be replacing more than 30% of its presently installed fossil fuel generation capacity by the end of 2030, and more than 95% by 2050 if its age structure is considered. The aim of this paper is to assess what type of long-term pathways exist for electricity sector development in the region if they follow the energy transition process of the EU.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -2537,6 +2636,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Design/methodology/approach The analysis is based on a content analysis of public domain Spanish Defence National Foresight Exercise, and a study directed to analyse the impact on defence technological and industrial base. Findings Foresight studies on the defence and security environment uses hybrid methodologies, but rarely involve all the stakeholders, and specially the citizens.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1016/j.apenergy.2018.08.109",
+      "title": "Is a 100% renewable European power system feasible by 2050?",
+      "date": "2018-11-09",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In this study, we model seven scenarios for the European power system in 2050 based on 100% renewable energy sources, assuming different levels of future demand and technology availability, and compare them with a scenario which includes low-carbon non-renewable technologies.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.1016/j.techfore.2018.11.001",
