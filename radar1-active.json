@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:13:46.212191+00:00",
+  "generated_at": "2026-12-25T08:02:21.437583+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 662,
+  "original_records": 664,
   "selection_counts": {
-    "active": 662
+    "active": 664
   },
-  "rejected_identifier_count": 10178,
+  "rejected_identifier_count": 10311,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -465,7 +465,7 @@
       "date": "2013-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Foresight projects have been used across the world in the process of anticipating the future by governments, regional authorities, companies and S&R institutes.Foresight, together with its specific research tools and terminology, is becoming increasingly important also in Poland.From nearly 50 foresight projects implemented in Poland most of them is related with the technology and research development.The key issue of foresight methodology is to identify the key technologies/priority line of research.The paper presents a methodology of selection of priority lines of research in nanotechnology at regional scale.",
+      "original_passage": "Foresight, together with its specific research tools and terminology, is becoming increasingly important also in Poland. —Foresight projects have been used across the world in the process of anticipating the future by governments, regional authorities, companies and S&R institutes.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -701,6 +701,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The results were used to create four different scenarios that could be used by the visitor-attraction business to develop innovative strategies, concepts, products, services or business models that would make the attraction more future-proof. The aim of the study was to acquire a reliable and plausible picture of the interests of visitors in the future and the development opportunities for visitor attractions in the Netherlands.",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1080/1331677x.2014.966972",
+      "title": "Forecasting the demand for blue-collar workers in the construction sector in 2020: the case of Lithuania",
+      "date": "2014-01-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This article provides the forecasts for blue-collar worker demand by 2020 in the construction industry and the number of construction workers who should be up-skilled or have extra training to be able to build energy efficient buildings and to install the renewable energy systems.",
+      "investigation_type": "projection_or_forecast"
     },
     {
       "doi": "10.12720/sgce.3.3.299-306",
@@ -2157,7 +2166,7 @@
       "date": "2017-09-12",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "While nuclear power may experience a technological breakthrough in Europe with Generation IV nuclear reactors within a few decades (2040), several events and drivers could question this possibility, e.g. the Fukushima accident, climate issues and liberalization of the electricity market.This article analyzes how the conditions necessary for their industrial development from now up to 2040 can be either favorable or detrimental to future nuclear reactors compared with other technologies and according to four main investment drivers: 1) technical change, 2) policy, 3) market, and 4) power company drivers.Twenty-four scenarios have been identified through structural analysis, with only three proving to be favorable to the development of future nuclear reactors.",
+      "original_passage": "This article analyzes how the conditions necessary for their industrial development from now up to 2040 can be either favorable or detrimental to future nuclear reactors compared with other technologies and according to four main investment drivers: 1) technical change, 2) policy, 3) market, and 4) power company drivers. Twenty-four scenarios have been identified through structural analysis, with only three proving to be favorable to the development of future nuclear reactors.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -2193,7 +2202,7 @@
       "date": "2017-10-17",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "The best skill scores were obtained with data fusion, which used the previous-days observations to identify the optimal weighting coefficients of the individual model forecasts. Such combinations were tested for the forecasting period up to 4 days and shown to remain nearly optimal throughout the whole period.",
+      "original_passage": "The best skill scores were obtained with data fusion, which used the previous days' observations to identify the optimal weighting coefficients of the individual model forecasts. Such combinations were tested for the forecasting period up to 4 days and shown to remain nearly optimal throughout the whole period.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -2598,7 +2607,7 @@
       "date": "2018-09-30",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "In 2010s, the mainstream academic debate slowly but surely shifted towards European Union's internal crisis and the possibility of its disintegration.United Kingdom applying to exit the Union in 2017 is the most recent and arguably the strongest indicator of such possibility.\"Brexit\" (as this process was dubbed) provides an interesting testing ground for latent European disintegration theories proposed by some political scientists.As the withdrawal negotiations have just started, one can only raise causal arguments for the future (if..., then); therefore this article employs scenario-building methodology recently established in political science with an aim to develop a set of scenarios of possible UK-EU relationship after Brexit.Four driving forces are cross-combined: (1) U.S. involvement in European security matters and bilateral relations with UK, (2) German leadership of the integrationist projects within the EU, (3) activism of the European Commission and the European Court of Justice, and (4) the stability of current minority cabinet in UK under Prime Minister May.The three scenarios that logically follow are: (1) UK as member of a nascent European security and defence union, (2) UK's return to the EU, and (3) UK as an independent power in an \"anglobal\" world.Rarely, however, do any scenarios composed by political scientists ever materialize in full and a mix of all three scenarios is most likely to come to pass over the course of the next five years or so.",
+      "original_passage": "Rarely, however, do any scenarios composed by political scientists ever materialize in full and a mix of all three scenarios is most likely to come to pass over the course of the next five years or so. The three scenarios that logically follow are: (1) UK as member of a nascent European security and defence union, (2) UK's return to the EU, and (3) UK as an independent power in an \"anglobal\" world.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -3121,6 +3130,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Social, economic and environmental impacts vary in different wood utilization patterns, and national level strategies should consider possible trade-offs and regional needs.This thesis explored a variety of wood utilization scenarios in Finland and assessed their possible future benefits and trade-offs in environmental, economic and social sustainability, forming plausible pathways to actualize preferred outcomes reflecting different priorities in the goal setting.The research was conducted by using model-based sustainability assessment tools, material flow based Tool for Sustainability Impact Assessment (ToSIA) and Lifecycle Assessment (LCA), and explorative participatory scenario methods visualizing the targets quantitatively.The participatory methods utilized actor and researcher stakeholders from industry, policy, and multiple R&D fields.The results showed that cascading and shifting secondary wood flows e.g.industrial side streams and end-of-life wood-based products from energy uses to material uses, results in increased climate benefits and economic competitiveness.Energy use of wood had lower employment, value added, and substitution benefits as well as shorter carbon storing time compared with material uses of wood.Thus, modern wood-based construction, chemicals, textiles and composites need to increase their share in the product portfolios.National policy tools can support this development only to a limited extent, because the global markets set the market framework for wood uses.To change the global market environment, internationally renewed policies aiming at restricting fossil uses are needed to make wood-based material applications more competitive.European Union (EU) policies should also apply incentives to support factor integrates supporting renewable resource savings.Public financial support to develop new processing technologies and product design of wood-based modern applications are needed to boost cost-competitiveness.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1431/96400",
+      "title": "The Future of Mobile Marketing in Italy: A Delphi Study",
+      "date": "2020-01-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Starting with a brief introduction to the research method, we then describe the results and evaluation of the impact that the different scenarios obtained from the analysis could have on society and businesses by using the opinion of the Delphi-experts. In particular, among experts there is a consensus that Internet of Things will be the technology that more probably is going to grow more in the next three years, while a tourist experience continuously driven by the smartphone and gamification of traditional apps could be the ones which will have more impact on society.",
       "investigation_type": "alternative_scenarios"
     },
     {

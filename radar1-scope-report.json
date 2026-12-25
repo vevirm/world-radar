@@ -1,22 +1,22 @@
 {
   "policy_version": 5,
-  "generated_at": "2026-12-24T13:13:46.212191+00:00",
+  "generated_at": "2026-12-25T08:02:21.437583+00:00",
   "applied": true,
-  "original_studies": 662,
+  "original_studies": 664,
   "historical_period": {
     "start": "2011-01-01",
     "end": "2023-12-31"
   },
   "selection_counts": {
-    "active": 662
+    "active": 664
   },
-  "retained_in_main_file": 662,
+  "retained_in_main_file": 664,
   "removed_from_main_file": 0,
-  "prior_rejections": 10178,
-  "rejection_registry_after_apply": 10178,
+  "prior_rejections": 10311,
+  "rejection_registry_after_apply": 10311,
   "removed_by_reason": {},
   "inspection_method": {
-    "source_traceability": 662
+    "source_traceability": 664
   },
   "already_rejected_encountered": {},
   "examples_kept": [
