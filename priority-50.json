@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "target": 50,
   "policy": "Original publications from 2011 through 2023 inclusive; newer publications belong to the Radar 2 evidence period. Shortlist is research triage, not 50 certified findings",
   "method_note": "2011–2023 EU institutional and European future-oriented originals; 2024+ only later context. Source-screened publisher reports prioritized and annual series diversified. Research priority is not forecast accuracy.",
@@ -434,6 +434,38 @@
       "review_priority": 21
     },
     {
+      "title": "Projections of soil loss by water erosion in Europe by 2050",
+      "date": "2021-07-22",
+      "publisher": "Elsevier BV",
+      "topic": "European futures",
+      "method": "Academic futures/forecast study · method unverified",
+      "url": "https://doi.org/10.1016/j.envsci.2021.07.012",
+      "doi": "10.1016/j.envsci.2021.07.012",
+      "abstract": "Changes in future soil erosion rates are driven by climatic conditions, land use patterns, socio-economic development, farmers’ choices, and importantly modified by agro-environmental policies. This study simulates the impact of expected climatic and land use change projections on future rates of soil erosion by water (sheet and rill processes) in 2050 within the agricultural areas of the European Union and the UK, compared to a current representative baseline (2016). We used the Revised Universal Soil Loss Equation (RUSLE) adjusted at continental scale with projections of future rainfall erosivity and land use change. Future rainfall erosivity is predicted using an average composite of 19 Global Climate Models (GCMs) from the Coupled Model Inter-comparison Projects (CMIP5) WorldClim dataset across three Representative Concentration Pathways (RCP2.6, RCP4.5 and RCP8.5). Concerning future land use change and crop dynamics, we used the projections provided by the Common Agricultural Policy Regional Impact Analysis (CAPRI) model. Depending on the RCP scenario, we estimate a +13 %-22.5 % increase in the mean soil erosion rate in the EU and UK, rising from an estimated 3.07 t ha−1 yr−1 (2016) to between 3.46 t ha−1 yr−1 (RCP2.6 scenario) and 3.76 t ha−1 yr−1 (RCP8.5 scenario). Here, we disentangle the impact of land use change and climate change in relation to future soil losses. Projected land use change in the EU and UK indicates an overall increase of pasture coverage in place of croplands. This land use change is estimated to reduce soil erosion rates (-3%). In contrast, the increases in future rainfall erosivity (+15.7 %–25.5 %) will force important increases of soil erosion requiring further targeted intervention measures. Given that agro-environmental policies will be the most effective mechanisms to offset this future increase in soil erosion rates, this study proposes soil conservation instruments foreseen in the EU Common Agricultural Policy (CAP) to run policy scenarios. A targeted application of cover crops in soil erosion hotspots combined with limited soil disturbance measures can partially or completely mitigate the effect of climate change on soil losses. Effective mitigation of future soil losses requires policy measures for soil conservation on at least 50 % of agricultural land with erosion rates above 5 t ha−1 yr−1.",
+      "journal": "Environmental Science & Policy",
+      "source_kind": "Indexed academic lead",
+      "foresight_scope": "future_facing",
+      "eu_connection": "eu_institution",
+      "eu_connection_reason": "EU_affiliation_in_index_not_EU_issued",
+      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
+      "radar2_seed": {
+        "source_field": "abstract",
+        "source_status": "indexed_source_text_not_full_document_verified",
+        "original_passage": "Depending on the RCP scenario, we estimate a +13 %-22.5 % increase in the mean soil erosion rate in the EU and UK, rising from an estimated 3.07 t ha−1 yr−1 (2016) to between 3.46 t ha−1 yr−1 (RCP2.6 scenario) and 3.76 t ha−1 yr−1 (RCP8.5 scenario). Given that agro-environmental policies will be the most effective mechanisms to offset this future increase in soil erosion rates, this study proposes soil conservation instruments foreseen in the EU Common Agricultural Policy (CAP) to run policy scenarios.",
+        "anticipated_horizons": [
+          2050
+        ],
+        "investigation_type": "alternative_scenarios",
+        "traceability_version": 1
+      },
+      "target_year": null,
+      "ranking_score": 141,
+      "age_band": "preferred · 5–10 years",
+      "accuracy_verdict": "Not evaluated",
+      "outcome_evidence_url": "",
+      "review_priority": 22
+    },
+    {
       "title": "How photovoltaics can contribute to GHG emission reductions of 55% in the EU by 2030",
       "date": "2020-03-31",
       "publisher": "Elsevier BV",
@@ -463,7 +495,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 22
+      "review_priority": 23
     },
     {
       "title": "EU road vehicle energy consumption and CO2 emissions by 2050 – Expert-based scenarios",
@@ -495,7 +527,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 23
+      "review_priority": 24
     },
     {
       "title": "The European Solar Communication—Will It Pave the Road to Achieve 1 TW of Photovoltaic System Capacity in the European Union by 2030?",
@@ -527,7 +559,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 24
+      "review_priority": 25
     },
     {
       "title": "Towards a decarbonised building stock by 2050: The meaning and the role of zero emission buildings (ZEBs) in Europe",
@@ -559,7 +591,7 @@
       "age_band": "near-preferred · 4–5 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 25
+      "review_priority": 26
     },
     {
       "title": "Scenario planning: An alternative approach to European Commission for combating antimicrobial resistance by 2050",
@@ -591,7 +623,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 26
+      "review_priority": 27
     },
     {
       "title": "CROATIAN RURAL FUTURES IN 2030: FOUR ALTERNATIVE SCENARIOS FOR POSTSOCIALIST COUNTRYSIDE IN THE NEWEST E.U. MEMBER STATE",
@@ -623,7 +655,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 27
+      "review_priority": 28
     },
     {
       "title": "Scenarios for population health inequalities in 2030 in Europe",
@@ -655,7 +687,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 28
+      "review_priority": 29
     },
     {
       "title": "How to Achieve a Healthier and More Sustainable Europe by 2040 According to the Public? Results of a Five-Country Questionnaire Survey",
@@ -687,7 +719,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 29
+      "review_priority": 30
     },
     {
       "title": "ECONOMIC GROWTH PROJECTION FOR EUROPEAN UNION BY 2030",
@@ -719,7 +751,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 30
+      "review_priority": 31
     },
     {
       "title": "Scenarios for population health inequalities in 2030 in Europe: the EURO-HEALTHY project experience",
@@ -751,7 +783,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 31
+      "review_priority": 32
     },
     {
       "title": "About global forecast of European Parliament TO 2035",
@@ -783,7 +815,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 32
+      "review_priority": 33
     },
     {
       "title": "Will we reach the Sustainable Development Goals target for tuberculosis in the European Union/European Economic Area by 2030?",
@@ -815,7 +847,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 33
+      "review_priority": 34
     },
     {
       "title": "Is a 100% renewable European power system feasible by 2050?",
@@ -847,7 +879,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 34
+      "review_priority": 35
     },
     {
       "title": "Renewable jet fuel supply scenarios in the European Union in 2021–2030 in the context of proposed biofuel policy and competing biomass demand",
@@ -880,7 +912,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 35
+      "review_priority": 36
     },
     {
       "title": "Estimation and Forecasts for the Share of Renewable Energy Consumption in Final Energy Consumption by 2020 in the European Union",
@@ -912,7 +944,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 36
+      "review_priority": 37
     },
     {
       "title": "By 2050 the Mitigation Effects of EU Forests Could Nearly Double through Climate Smart Forestry",
@@ -945,7 +977,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 37
+      "review_priority": 38
     },
     {
       "title": "Assessing and projecting the burden of diabetes mellitus in the European Union by 2030",
@@ -977,7 +1009,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 38
+      "review_priority": 39
     },
     {
       "title": "Mapping the Future of Green Hydrogen: Integrated Analysis of Poland and the EU’s Development Pathways to 2050",
@@ -1009,7 +1041,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 39
+      "review_priority": 40
     },
     {
       "title": "Finding a needle in a haystack? Identifying degrowth-compatible provisions in EU energy law for a just transition to net-zero by 2050",
@@ -1041,7 +1073,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 40
+      "review_priority": 41
     },
     {
       "title": "Investigating European Union Decarbonization Strategies: Evaluating the Pathway to Carbon Neutrality by 2050",
@@ -1074,7 +1106,7 @@
       "age_band": "near-preferred · 4–5 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 41
+      "review_priority": 42
     },
     {
       "title": "What energy infrastructure will be needed by 2050 in the EU to support 1.5°C scenarios?",
@@ -1106,7 +1138,39 @@
       "age_band": "near-preferred · 4–5 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 42
+      "review_priority": 43
+    },
+    {
+      "title": "Migration, the Sahel and the Mediterranean basin: which scenario for the EU27 by 2025?",
+      "date": "2022-01-01",
+      "publisher": "Eötvös Loránd University",
+      "topic": "Migration",
+      "method": "Academic futures/forecast study · method unverified",
+      "url": "https://doi.org/10.2139/ssrn.4075886",
+      "doi": "10.2139/ssrn.4075886",
+      "abstract": "In choosing to focus on the situation in the Mediterranean region over the past four years, the present article aims to assess how the Commission’s White Paper on the ‘Future of Europe’ confronts the reality of economic migration in the broader context of the Sahel region and the Mediterranean basin. Taking the shortcomings of the EU engagement in the Mediterranean embodied by Operation Sophia/EUNAVFOR Med as an example, the present article debates the value of a \"scenario 4½\", based on the White Paper's scenarios 4 and 5 regarding Schengen, migration & security and foreign policy & defence. The present article mainly reaffirms that economic migration is a global issue providing an opportunity for the EU to play a decisive role in the development of global administration, thus enriching the discussion on Global Administrative Law in connection with the origins and impact of global governance. In this regard, unilateral actions by key EU Member-States pose a severe risk of undermining the relevance of EU Law and Public International Law toward the management of economic migration. Looking at the foreseen impact for Administrative Law, the article advocates the need to perhaps revisit the distinct types of barriers to external influences that national Administrative Law regimes have. One example refers to applying International Law instruments and considering the increasing impact of International Law on how competencies are exercised by public administrations in EU Member-States – especially as States resort to national Constitutional Law as the last line of defence against ECJ rulings.",
+      "journal": "ELTE Law Journal",
+      "source_kind": "Indexed academic lead",
+      "foresight_scope": "future_facing",
+      "eu_connection": "eu_focused",
+      "eu_connection_reason": "EU_or_Europe_in_original_title",
+      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
+      "radar2_seed": {
+        "source_field": "abstract",
+        "source_status": "indexed_source_text_not_full_document_verified",
+        "original_passage": "Taking the shortcomings of the EU engagement in the Mediterranean embodied by Operation Sophia/EUNAVFOR Med as an example, the present article debates the value of a \"scenario 4½\", based on the White Paper's scenarios 4 and 5 regarding Schengen, migration & security and foreign policy & defence.",
+        "anticipated_horizons": [
+          2025
+        ],
+        "investigation_type": "alternative_scenarios",
+        "traceability_version": 1
+      },
+      "target_year": null,
+      "ranking_score": 135,
+      "age_band": "near-preferred · 4–5 years",
+      "accuracy_verdict": "Not evaluated",
+      "outcome_evidence_url": "",
+      "review_priority": 44
     },
     {
       "title": "Drivers, trends and scenarios for the future of health in Europe. Impressions from the FRESHER project",
@@ -1136,39 +1200,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 43
-    },
-    {
-      "title": "Emerging smart city, transport and energy trends in urban settings: Results of a pan-European foresight exercise with 120 experts",
-      "date": "2022-10-31",
-      "publisher": "Elsevier BV",
-      "topic": "Energy transition",
-      "method": "Academic futures/forecast study · method unverified",
-      "url": "https://doi.org/10.1016/j.techfore.2022.121915",
-      "doi": "10.1016/j.techfore.2022.121915",
-      "abstract": "Forecasting future trends constitutes a key process for supporting urban and territorial policy making in general. In this work, we explore how the domains of smart cities, smart transport, and smart energy will evolve until 2030 from a scientific and technological perspective, as a means to inform future policies for urban development in Europe. We started our work with an extensive review of recent and relevant research, covering policy and market reports, scientific journal articles, and other scientific publications. Then, a two-round Delphi survey with 120 field experts was conducted to assess the plausibility of the literature review findings to materialize until 2030. According to our empirical findings, there will be several speedy and structural changes in the three domains: we were able to identify a set of 18 statements that are highly probable to become reality in the next decade, whereas 17 statements were classified as plausible but not highly probable, and three statements raised controversiality. This work provides significant added value in supporting territorial policymakers' and stakeholders' decision making under uncertainty, as well as in designing highly relevant research agendas, attuned to contemporary and emerging trends.",
-      "journal": "Technological Forecasting and Social Change",
-      "source_kind": "Indexed academic lead",
-      "foresight_scope": "future_facing",
-      "eu_connection": "eu_focused",
-      "eu_connection_reason": "EU_or_Europe_in_original_title",
-      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
-      "radar2_seed": {
-        "source_field": "abstract",
-        "source_status": "indexed_source_text_not_full_document_verified",
-        "original_passage": "In this work, we explore how the domains of smart cities, smart transport, and smart energy will evolve until 2030 from a scientific and technological perspective, as a means to inform future policies for urban development in Europe. According to our empirical findings, there will be several speedy and structural changes in the three domains: we were able to identify a set of 18 statements that are highly probable to become reality in the next decade, whereas 17 statements were classified as plausible but not highly probable, and three statements raised controversiality.",
-        "anticipated_horizons": [
-          2030
-        ],
-        "investigation_type": "strategic_future_question",
-        "traceability_version": 1
-      },
-      "target_year": null,
-      "ranking_score": 133,
-      "age_band": "near-preferred · 4–5 years",
-      "accuracy_verdict": "Not evaluated",
-      "outcome_evidence_url": "",
-      "review_priority": 44
+      "review_priority": 45
     },
     {
       "title": "Transport demand evolution in Europe – factors of change, scenarios and challenges",
@@ -1200,7 +1232,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 45
+      "review_priority": 46
     },
     {
       "title": "Integrated assessment of the role of bioenergy within the EU energy transition targets to 2050",
@@ -1232,7 +1264,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 46
+      "review_priority": 47
     },
     {
       "title": "Future transitions for the Bioeconomy towards Sustainable Development and a Climate-Neutral Economy - Knowledge Synthesis Final Report: WP1 - Knowledge synthesis and foresight",
@@ -1264,7 +1296,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 47
+      "review_priority": 48
     },
     {
       "title": "Decarbonizing the EU energy system by 2050: an important role for BECCS",
@@ -1296,7 +1328,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 48
+      "review_priority": 49
     },
     {
       "title": "Assessing the impact of the 2011 EU Transport White Paper - a rail freight demand forecast up to 2050 for the EU27",
@@ -1322,38 +1354,6 @@
           2050
         ],
         "investigation_type": "strategic_future_question",
-        "traceability_version": 1
-      },
-      "target_year": null,
-      "ranking_score": 129,
-      "age_band": "exceptional · outside preferred",
-      "accuracy_verdict": "Not evaluated",
-      "outcome_evidence_url": "",
-      "review_priority": 49
-    },
-    {
-      "title": "Immigration and integration scenarios in global Europe: Forward-looking up to 2050",
-      "date": "2013-12-31",
-      "publisher": "National Library of Serbia",
-      "topic": "Migration",
-      "method": "Academic futures/forecast study · method unverified",
-      "url": "https://doi.org/10.2298/soc1302169a",
-      "doi": "10.2298/soc1302169a",
-      "abstract": "The author develops a forward-looking approach to immigration and integration\n   of immigrants in global Europe. She discusses population prospects in the\n   light of several migration hypotheses including ?business as usual?,\n   replacement migration, and recruitment of immigrants to fill in the gaps in\n   the labour supply. She develops ?No immigration into European Union? as shock\n   hypothesis for the forward-looking storyline and identifies the key social\n   consequences of zero immigration desired in some policy circles. She proposes\n   addressing integration of immigrants scenarios alongside demographic\n   projections and labour market needs for future assessments of needs for\n   immigrants and for responsible governance.",
-      "journal": "Sociologija",
-      "source_kind": "Indexed academic lead",
-      "foresight_scope": "future_facing",
-      "eu_connection": "eu_focused",
-      "eu_connection_reason": "EU_or_Europe_in_original_title",
-      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
-      "radar2_seed": {
-        "source_field": "abstract",
-        "source_status": "indexed_source_text_not_full_document_verified",
-        "original_passage": "She proposes addressing integration of immigrants scenarios alongside demographic projections and labour market needs for future assessments of needs for immigrants and for responsible governance.",
-        "anticipated_horizons": [
-          2050
-        ],
-        "investigation_type": "alternative_scenarios",
         "traceability_version": 1
       },
       "target_year": null,

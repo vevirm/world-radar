@@ -1,22 +1,22 @@
 {
   "policy_version": 5,
-  "generated_at": "2026-12-25T08:02:21.437583+00:00",
+  "generated_at": "2026-12-26T07:37:05.859648+00:00",
   "applied": true,
-  "original_studies": 664,
+  "original_studies": 686,
   "historical_period": {
     "start": "2011-01-01",
     "end": "2023-12-31"
   },
   "selection_counts": {
-    "active": 664
+    "active": 686
   },
-  "retained_in_main_file": 664,
+  "retained_in_main_file": 686,
   "removed_from_main_file": 0,
-  "prior_rejections": 10311,
-  "rejection_registry_after_apply": 10311,
+  "prior_rejections": 10712,
+  "rejection_registry_after_apply": 10712,
   "removed_by_reason": {},
   "inspection_method": {
-    "source_traceability": 664
+    "source_traceability": 686
   },
   "already_rejected_encountered": {},
   "examples_kept": [
@@ -42,7 +42,7 @@
       "doi": "10.5771/1435-2869-2011-4-521",
       "title": "Ageing population and labour productivity in Bulgaria",
       "reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Recent literature has shown that it is difficult to ascertain the impact of an ageing population on labour productivity.According to the majority of studies, workforce ageing leads to lower employment and a decline in the professional skills of the employed, so we should expect that it has a negative impact on technological changes and productivity.In this article, we present a review of studies on this issue.After that, an empirical study for Bulgaria is provided using sensitivity tests of long-term projections of labour productivity (to 2050), based on population number and age distribution.A model of the International Labour Organisation (ILO) is applied which allows us to calculate three variants of changing age, number and structure of population, assuming three different rates of improvement in life expectancy -fast, medium and slow.The study confirms that an ageing population has a negative effect on labour productivity.The timeframe is long but, with that limitation in mind, the overall direction of the trend is clear.The article concludes with some policy considerations to help ameliorate the effects of Bulgaria's demographic challenge."
+      "original_passage": "After that, an empirical study for Bulgaria is provided using sensitivity tests of long-term projections of labour productivity (to 2050), based on population number and age distribution.A model of the International Labour Organisation (ILO) is applied which allows us to calculate three variants of changing age, number and structure of population, assuming three different rates of improvement in life expectancy -fast, medium and slow."
     },
     {
       "doi": "10.3390/f2010147",

@@ -110,6 +110,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.1002/anie.202217841": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1002/app5.130": {
       "reason": "non_european_subject",
       "year": "2016"
@@ -129,6 +133,10 @@
     "10.1002/bbb.1436": {
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
+    },
+    "10.1002/berj.3780": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1002/bl.30015": {
       "reason": "european_subject_not_established",
@@ -197,6 +205,10 @@
     "10.1002/eet.1820": {
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
+    },
+    "10.1002/eet.2087": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1002/ejhf.554": {
       "reason": "european_subject_not_established",
@@ -383,6 +395,10 @@
       "year": "2023"
     },
     "10.1002/ffo2.164": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1002/ffo2.165": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -654,6 +670,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
     },
+    "10.1002/fut.20471": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1002/fut.20523": {
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
@@ -709,6 +729,10 @@
     "10.1002/fut.21881": {
       "reason": "european_subject_not_established",
       "year": "2017"
+    },
+    "10.1002/fut.22088": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2019"
     },
     "10.1002/fut.22255": {
       "reason": "european_subject_not_established",
@@ -882,6 +906,10 @@
       "reason": "european_subject_not_established",
       "year": "2012"
     },
+    "10.1002/pan3.10080": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
     "10.1002/pan3.10146": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -942,6 +970,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
+    "10.1002/psp.663": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1002/pts.1995": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -965,6 +997,10 @@
     "10.1002/smj.3450": {
       "reason": "european_subject_not_established",
       "year": "2022"
+    },
+    "10.1002/solr.202300497": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.1002/sres.2456": {
       "reason": "european_subject_not_established",
@@ -1025,6 +1061,10 @@
     "10.1002/we.1858": {
       "reason": "european_subject_not_established",
       "year": "2015"
+    },
+    "10.1002/we.526": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2012"
     },
     "10.1002/wea.3039": {
       "reason": "ambiguous_title_no_supporting_abstract",
@@ -1098,7 +1138,15 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.1007/s00146-021-01148-6": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1007/s00146-021-01161-9": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
+    "10.1007/s00146-021-01375-x": {
       "reason": "european_subject_not_established",
       "year": "2021"
     },
@@ -1111,6 +1159,10 @@
       "year": "2022"
     },
     "10.1007/s00146-022-01496-x": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1007/s00146-022-01566-0": {
       "reason": "european_subject_not_established",
       "year": "2022"
     },
@@ -1190,8 +1242,16 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1007/s00382-023-06831-6": {
+      "reason": "non_european_subject",
+      "year": "2023"
+    },
     "10.1007/s00396-011-2464-2": {
       "reason": "no_substantive_source_text_for_radar2",
+      "year": "2011"
+    },
+    "10.1007/s00439-011-1066-x": {
+      "reason": "european_subject_not_established",
       "year": "2011"
     },
     "10.1007/s00464-020-07836-6": {
@@ -1266,6 +1326,10 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2016"
     },
+    "10.1007/s10113-016-1055-7": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2016"
+    },
     "10.1007/s10113-017-1171-z": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2017"
@@ -1301,6 +1365,10 @@
     "10.1007/s10198-023-01637-z": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
+    },
+    "10.1007/s10202-012-0119-0": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.1007/s10202-012-0121-6": {
       "reason": "european_subject_not_established",
@@ -1354,6 +1422,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
+    "10.1007/s10291-019-0902-7": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1007/s10308-018-0504-y": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2018"
@@ -1365,6 +1437,10 @@
     "10.1007/s10311-023-01617-y": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.1007/s10336-011-0694-1": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1007/s10342-010-0469-x": {
       "reason": "european_subject_not_established",
@@ -1420,6 +1496,10 @@
     },
     "10.1007/s10460-023-10425-7": {
       "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1007/s10460-023-10438-2": {
+      "reason": "european_subject_not_established",
       "year": "2023"
     },
     "10.1007/s10460-023-10444-4": {
@@ -1598,6 +1678,14 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1007/s10663-023-09600-0": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1007/s10666-011-9271-5": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1007/s10668-016-9760-4": {
       "reason": "future_facing_research_question_not_established",
       "year": "2016"
@@ -1654,6 +1742,10 @@
       "reason": "outside_historical_original_period",
       "year": "2025"
     },
+    "10.1007/s10723-010-9173-9": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1007/s10734-015-9962-y": {
       "reason": "european_subject_not_established",
       "year": "2016"
@@ -1681,6 +1773,10 @@
     "10.1007/s10784-011-9159-5": {
       "reason": "non_european_subject",
       "year": "2011"
+    },
+    "10.1007/s10784-012-9201-2": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2012"
     },
     "10.1007/s10784-021-09553-4": {
       "reason": "future_facing_research_question_not_established",
@@ -1813,6 +1909,14 @@
     "10.1007/s11113-024-09867-6": {
       "reason": "outside_historical_original_period",
       "year": "2024"
+    },
+    "10.1007/s11116-012-9422-9": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2012"
+    },
+    "10.1007/s11116-016-9741-3": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2016"
     },
     "10.1007/s11116-024-10519-z": {
       "reason": "outside_historical_original_period",
@@ -2074,6 +2178,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2016"
     },
+    "10.1007/s11948-020-00276-4": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.1007/s11948-021-00305-w": {
       "reason": "future_facing_research_question_not_established",
       "year": "2021"
@@ -2118,6 +2226,10 @@
       "reason": "european_subject_not_established",
       "year": "2015"
     },
+    "10.1007/s12115-021-00594-8": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1007/s12115-025-01104-w": {
       "reason": "outside_historical_original_period",
       "year": "2025"
@@ -2133,6 +2245,10 @@
     "10.1007/s12286-022-00530-y": {
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
+    },
+    "10.1007/s12290-011-0159-1": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2011"
     },
     "10.1007/s12290-012-0196-4": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -2185,6 +2301,10 @@
     "10.1007/s12525-023-00644-5": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.1007/s12530-012-9069-y": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.1007/s12544-011-0059-0": {
       "reason": "future_facing_research_question_not_established",
@@ -2289,6 +2409,10 @@
     "10.1007/s13132-015-0274-3": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2015"
+    },
+    "10.1007/s13132-022-01072-0": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1007/s13147-014-0280-0": {
       "reason": "european_subject_not_established",
@@ -2437,6 +2561,10 @@
     "10.1007/s13595-018-0766-y": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2018"
+    },
+    "10.1007/s13753-011-0001-z": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
     },
     "10.1007/s13762-015-0829-7": {
       "reason": "non_european_subject",
@@ -3174,6 +3302,14 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1016/j.annals.2022.103353": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2022"
+    },
+    "10.1016/j.annals.2022.103402": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.1016/j.apacoust.2010.10.006": {
       "reason": "european_subject_not_established",
       "year": "2011"
@@ -3273,6 +3409,10 @@
     "10.1016/j.apenergy.2021.118296": {
       "reason": "non_european_subject",
       "year": "2022"
+    },
+    "10.1016/j.apenergy.2023.120850": {
+      "reason": "incidental_european_mention_only",
+      "year": "2023"
     },
     "10.1016/j.apenergy.2023.121104": {
       "reason": "european_subject_not_established",
@@ -3510,6 +3650,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1016/j.cattod.2023.114365": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.chbr.2022.100261": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -3694,6 +3838,10 @@
       "reason": "outside_historical_original_period",
       "year": "2026"
     },
+    "10.1016/j.ecolecon.2012.02.026": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
     "10.1016/j.ecolecon.2012.09.016": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2012"
@@ -3729,6 +3877,10 @@
     "10.1016/j.ecolecon.2020.106884": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
+    },
+    "10.1016/j.ecolecon.2023.108014": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2023"
     },
     "10.1016/j.ecolind.2015.07.013": {
       "reason": "future_facing_research_question_not_established",
@@ -3888,6 +4040,10 @@
     },
     "10.1016/j.econmod.2011.11.003": {
       "reason": "financial_futures_not_foresight",
+      "year": "2012"
+    },
+    "10.1016/j.econmod.2012.05.006": {
+      "reason": "no_substantive_source_text_for_radar2",
       "year": "2012"
     },
     "10.1016/j.econmod.2012.08.013": {
@@ -4078,6 +4234,14 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2011"
     },
+    "10.1016/j.egyai.2023.100322": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.egycc.2021.100059": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1016/j.egycc.2021.100065": {
       "reason": "european_subject_not_established",
       "year": "2021"
@@ -4149,6 +4313,10 @@
     "10.1016/j.egyr.2022.11.175": {
       "reason": "european_subject_not_established",
       "year": "2022"
+    },
+    "10.1016/j.egyr.2023.07.057": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.1016/j.egyr.2023.08.003": {
       "reason": "european_subject_not_established",
@@ -4270,6 +4438,10 @@
       "reason": "scenario_is_present_day_context",
       "year": "2019"
     },
+    "10.1016/j.ejmech.2022.115026": {
+      "reason": "scenario_is_present_day_context",
+      "year": "2023"
+    },
     "10.1016/j.ejmech.2023.115495": {
       "reason": "scenario_is_present_day_context",
       "year": "2023"
@@ -4327,6 +4499,10 @@
       "year": "2012"
     },
     "10.1016/j.ejor.2011.07.055": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
+    "10.1016/j.ejor.2011.08.025": {
       "reason": "european_subject_not_established",
       "year": "2012"
     },
@@ -4446,6 +4622,10 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.1016/j.ejor.2018.06.019": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1016/j.ejor.2018.07.029": {
       "reason": "european_subject_not_established",
       "year": "2019"
@@ -4465,6 +4645,10 @@
     "10.1016/j.ejor.2019.05.020": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.1016/j.ejor.2020.05.037": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1016/j.ejor.2020.05.059": {
       "reason": "european_subject_not_established",
@@ -4531,6 +4715,10 @@
       "year": "2023"
     },
     "10.1016/j.ejor.2022.09.020": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.ejor.2022.09.039": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -4618,6 +4806,10 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.1016/j.emj.2020.04.010": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.1016/j.emj.2022.05.005": {
       "reason": "european_subject_not_established",
       "year": "2022"
@@ -4641,6 +4833,10 @@
     "10.1016/j.enconman.2022.116160": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2022"
+    },
+    "10.1016/j.enconman.2022.116602": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1016/j.enconman.2023.117968": {
       "reason": "european_subject_not_established",
@@ -4758,6 +4954,10 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2018"
     },
+    "10.1016/j.eneco.2019.01.034": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1016/j.eneco.2019.06.019": {
       "reason": "european_subject_not_established",
       "year": "2021"
@@ -4766,8 +4966,16 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2021"
     },
+    "10.1016/j.eneco.2021.105461": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2021"
+    },
     "10.1016/j.eneco.2022.106496": {
       "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.eneco.2023.106721": {
+      "reason": "no_substantive_source_text_for_radar2",
       "year": "2023"
     },
     "10.1016/j.eneco.2023.106821": {
@@ -4789,6 +4997,10 @@
     "10.1016/j.eneco.2024.108113": {
       "reason": "outside_historical_original_period",
       "year": "2024"
+    },
+    "10.1016/j.energy.2011.08.021": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1016/j.energy.2012.01.012": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -4926,6 +5138,10 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1016/j.energy.2021.121706": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1016/j.energy.2022.123352": {
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
@@ -5014,6 +5230,14 @@
       "reason": "european_subject_not_established",
       "year": "2011"
     },
+    "10.1016/j.enpol.2011.02.059": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.1016/j.enpol.2011.03.042": {
+      "reason": "non_european_subject",
+      "year": "2011"
+    },
     "10.1016/j.enpol.2011.03.076": {
       "reason": "european_subject_not_established",
       "year": "2011"
@@ -5042,6 +5266,10 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2012"
     },
+    "10.1016/j.enpol.2012.04.049": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2012"
+    },
     "10.1016/j.enpol.2012.04.053": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2012"
@@ -5053,6 +5281,10 @@
     "10.1016/j.enpol.2012.08.007": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2013"
+    },
+    "10.1016/j.enpol.2012.09.065": {
+      "reason": "non_european_subject",
+      "year": "2012"
     },
     "10.1016/j.enpol.2012.10.052": {
       "reason": "european_subject_not_established",
@@ -5144,6 +5376,10 @@
     },
     "10.1016/j.enpol.2015.02.024": {
       "reason": "future_facing_research_question_not_established",
+      "year": "2015"
+    },
+    "10.1016/j.enpol.2015.05.010": {
+      "reason": "no_substantive_source_text_for_radar2",
       "year": "2015"
     },
     "10.1016/j.enpol.2015.09.009": {
@@ -5286,6 +5522,10 @@
       "reason": "non_european_subject",
       "year": "2022"
     },
+    "10.1016/j.enpol.2022.113272": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
     "10.1016/j.enpol.2023.113470": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2023"
@@ -5307,6 +5547,10 @@
       "year": "2023"
     },
     "10.1016/j.enpol.2023.113626": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.enpol.2023.113655": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -5371,6 +5615,10 @@
       "year": "2016"
     },
     "10.1016/j.envsci.2012.11.009": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
+    "10.1016/j.envsci.2012.11.010": {
       "reason": "european_subject_not_established",
       "year": "2012"
     },
@@ -5590,6 +5838,10 @@
       "reason": "outside_historical_original_period",
       "year": "2025"
     },
+    "10.1016/j.ergon.2023.103494": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.erss.2014.03.007": {
       "reason": "european_subject_not_established",
       "year": "2014"
@@ -5666,6 +5918,14 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1016/j.erss.2021.102220": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
+    "10.1016/j.erss.2021.102391": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
+    },
     "10.1016/j.erss.2022.102498": {
       "reason": "european_subject_not_established",
       "year": "2022"
@@ -5718,6 +5978,14 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.1016/j.erss.2023.103185": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2023"
+    },
+    "10.1016/j.erss.2023.103201": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.1016/j.erss.2023.103229": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -5742,6 +6010,10 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2020"
     },
+    "10.1016/j.esg.2019.100006": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1016/j.esg.2020.100074": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -5749,6 +6021,10 @@
     "10.1016/j.esg.2021.100130": {
       "reason": "incidental_european_mention_only",
       "year": "2021"
+    },
+    "10.1016/j.esg.2023.100179": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1016/j.esr.2011.10.001": {
       "reason": "european_subject_not_established",
@@ -5822,6 +6098,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1016/j.esr.2023.101116": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2023"
+    },
     "10.1016/j.esr.2024.101322": {
       "reason": "outside_historical_original_period",
       "year": "2024"
@@ -5879,6 +6159,10 @@
       "year": "2011"
     },
     "10.1016/j.eurger.2012.07.069": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
+    "10.1016/j.eurger.2012.07.256": {
       "reason": "european_subject_not_established",
       "year": "2012"
     },
@@ -6029,6 +6313,10 @@
     "10.1016/j.foodpol.2016.04.004": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2016"
+    },
+    "10.1016/j.foodpol.2020.101871": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2020"
     },
     "10.1016/j.foodpol.2020.102019": {
       "reason": "european_subject_not_established",
@@ -7226,6 +7514,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1016/j.futures.2019.102474": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1016/j.futures.2019.102479": {
       "reason": "european_subject_not_established",
       "year": "2019"
@@ -7381,6 +7673,10 @@
     "10.1016/j.futures.2020.102676": {
       "reason": "european_subject_not_established",
       "year": "2021"
+    },
+    "10.1016/j.futures.2020.102688": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.1016/j.futures.2020.102690": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -7938,11 +8234,19 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1016/j.futures.2023.103294": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.futures.2023.103295": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
     "10.1016/j.futures.2023.103299": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.futures.2023.103305": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -8045,6 +8349,10 @@
     "10.1016/j.giq.2019.101410": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.1016/j.giq.2023.101865": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1016/j.gloenvcha.2011.01.015": {
       "reason": "european_subject_not_established",
@@ -8162,6 +8470,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.1016/j.gloenvcha.2019.101932": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1016/j.gloenvcha.2019.101935": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2019"
@@ -8238,6 +8550,10 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.1016/j.habitatint.2023.102902": {
+      "reason": "historical_reconstruction_not_forward_looking",
+      "year": "2023"
+    },
     "10.1016/j.healthpol.2013.12.012": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2014"
@@ -8281,6 +8597,10 @@
     "10.1016/j.heliyon.2024.e33468": {
       "reason": "outside_historical_original_period",
       "year": "2024"
+    },
+    "10.1016/j.horiz.2023.100053": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1016/j.ibusrev.2016.10.005": {
       "reason": "european_subject_not_established",
@@ -8414,6 +8734,10 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2022"
     },
+    "10.1016/j.ijhydene.2023.06.297": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.1016/j.ijhydene.2025.03.397": {
       "reason": "outside_historical_original_period",
       "year": "2025"
@@ -8429,6 +8753,10 @@
     "10.1016/j.ijinfomgt.2019.08.002": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.1016/j.ijis.2023.08.002": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1016/j.ijmedinf.2022.104949": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -8460,6 +8788,14 @@
     },
     "10.1016/j.inteco.2023.100457": {
       "reason": "ambiguous_title_no_supporting_abstract",
+      "year": "2023"
+    },
+    "10.1016/j.intfin.2023.101820": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2023"
+    },
+    "10.1016/j.intfin.2023.101821": {
+      "reason": "financial_futures_not_foresight",
       "year": "2023"
     },
     "10.1016/j.ipm.2022.103185": {
@@ -8558,6 +8894,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.1016/j.jaip.2021.06.041": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1016/j.jairtraman.2012.01.006": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -8569,6 +8909,14 @@
     "10.1016/j.jbankfin.2017.06.015": {
       "reason": "financial_futures_not_foresight",
       "year": "2017"
+    },
+    "10.1016/j.jbankfin.2020.105902": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2020"
+    },
+    "10.1016/j.jbef.2021.100498": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1016/j.jbiosc.2014.01.006": {
       "reason": "european_subject_not_established",
@@ -8774,6 +9122,14 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1016/j.jclepro.2023.139011": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.jclepro.2023.139078": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.jclepro.2025.145849": {
       "reason": "outside_historical_original_period",
       "year": "2025"
@@ -8782,6 +9138,10 @@
       "reason": "outside_historical_original_period",
       "year": "2026"
     },
+    "10.1016/j.jcomm.2023.100364": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.jcp.2014.05.028": {
       "reason": "european_subject_not_established",
       "year": "2014"
@@ -8789,6 +9149,10 @@
     "10.1016/j.jctube.2020.100143": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
+    },
+    "10.1016/j.jebo.2010.12.014": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1016/j.jebo.2018.06.019": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -8809,6 +9173,10 @@
     "10.1016/j.jedc.2017.09.005": {
       "reason": "european_subject_not_established",
       "year": "2017"
+    },
+    "10.1016/j.jeem.2012.02.001": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.1016/j.jempfin.2022.07.001": {
       "reason": "european_subject_not_established",
@@ -8857,6 +9225,10 @@
     "10.1016/j.jfineco.2017.07.005": {
       "reason": "european_subject_not_established",
       "year": "2017"
+    },
+    "10.1016/j.jfoodeng.2023.111652": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.1016/j.jgar.2023.08.019": {
       "reason": "european_subject_not_established",
@@ -8914,9 +9286,25 @@
       "reason": "european_subject_not_established",
       "year": "2017"
     },
+    "10.1016/j.joitmc.2023.100143": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.joitmc.2026.100735": {
       "reason": "outside_historical_original_period",
       "year": "2026"
+    },
+    "10.1016/j.joule.2020.09.002": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
+    "10.1016/j.joule.2022.06.023": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2022"
+    },
+    "10.1016/j.joule.2022.08.009": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1016/j.joule.2023.06.016": {
       "reason": "future_facing_research_question_not_established",
@@ -8981,6 +9369,10 @@
     "10.1016/j.jsm.2017.02.001": {
       "reason": "future_facing_research_question_not_established",
       "year": "2016"
+    },
+    "10.1016/j.jtrangeo.2011.03.009": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1016/j.jtrangeo.2011.03.012": {
       "reason": "european_subject_not_established",
@@ -9210,11 +9602,19 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2020"
     },
+    "10.1016/j.landusepol.2021.105779": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1016/j.landusepol.2023.106574": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
     "10.1016/j.landusepol.2023.106692": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.landusepol.2023.106849": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
@@ -9286,6 +9686,10 @@
       "reason": "european_subject_not_established",
       "year": "2014"
     },
+    "10.1016/j.nedt.2011.01.001": {
+      "reason": "clinical_scenarios_not_foresight",
+      "year": "2011"
+    },
     "10.1016/j.nedt.2019.104319": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -9297,6 +9701,10 @@
     "10.1016/j.ngib.2018.04.010": {
       "reason": "non_european_subject",
       "year": "2018"
+    },
+    "10.1016/j.njas.2016.03.009": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2016"
     },
     "10.1016/j.njas.2016.11.002": {
       "reason": "future_facing_research_question_not_established",
@@ -9353,6 +9761,10 @@
     "10.1016/j.oneear.2020.11.002": {
       "reason": "european_subject_not_established",
       "year": "2020"
+    },
+    "10.1016/j.oneear.2021.02.012": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1016/j.oneear.2022.01.003": {
       "reason": "european_subject_not_established",
@@ -9470,6 +9882,10 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.1016/j.polgeo.2022.102653": {
+      "reason": "no_substantive_title",
+      "year": "2022"
+    },
     "10.1016/j.polsoc.2012.10.001": {
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
@@ -9542,9 +9958,17 @@
       "reason": "european_subject_not_established",
       "year": "2014"
     },
+    "10.1016/j.pxur.2022.10.008": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.1016/j.quaint.2012.08.897": {
       "reason": "non_european_subject",
       "year": "2012"
+    },
+    "10.1016/j.radi.2022.06.017": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
     },
     "10.1016/j.rcrx.2019.100029": {
       "reason": "future_facing_research_question_not_established",
@@ -9762,6 +10186,10 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.1016/j.respol.2020.103971": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.1016/j.respol.2020.104047": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
@@ -9787,6 +10215,10 @@
       "year": "2023"
     },
     "10.1016/j.respol.2023.104871": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1016/j.respol.2023.104898": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -9833,6 +10265,10 @@
     "10.1016/j.robot.2016.09.017": {
       "reason": "european_subject_not_established",
       "year": "2016"
+    },
+    "10.1016/j.rse.2019.111443": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
     },
     "10.1016/j.rse.2020.111872": {
       "reason": "european_subject_not_established",
@@ -9966,6 +10402,10 @@
       "reason": "outside_historical_original_period",
       "year": "2025"
     },
+    "10.1016/j.rset.2023.100046": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.ruje.2016.06.004": {
       "reason": "non_european_subject",
       "year": "2016"
@@ -10047,6 +10487,10 @@
       "year": "2020"
     },
     "10.1016/j.scitotenv.2020.138393": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
+    "10.1016/j.scitotenv.2020.140524": {
       "reason": "european_subject_not_established",
       "year": "2020"
     },
@@ -10214,6 +10658,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
     },
+    "10.1016/j.sheji.2023.04.002": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.shpsa.2017.11.008": {
       "reason": "european_subject_not_established",
       "year": "2017"
@@ -10317,6 +10765,10 @@
     "10.1016/j.ssmph.2018.04.001": {
       "reason": "european_subject_not_established",
       "year": "2018"
+    },
+    "10.1016/j.ssresearch.2011.03.007": {
+      "reason": "no_substantive_title",
+      "year": "2011"
     },
     "10.1016/j.ssresearch.2017.02.004": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -10439,6 +10891,10 @@
       "year": "2011"
     },
     "10.1016/j.techfore.2011.11.003": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
+    "10.1016/j.techfore.2011.11.004": {
       "reason": "european_subject_not_established",
       "year": "2012"
     },
@@ -11406,6 +11862,10 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2020"
     },
+    "10.1016/j.techfore.2019.119800": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1016/j.techfore.2019.119843": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2020"
@@ -11479,6 +11939,10 @@
       "year": "2020"
     },
     "10.1016/j.techfore.2020.120033": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
+    "10.1016/j.techfore.2020.120041": {
       "reason": "european_subject_not_established",
       "year": "2020"
     },
@@ -11634,6 +12098,10 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1016/j.techfore.2021.121092": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1016/j.techfore.2021.121095": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2021"
@@ -11641,6 +12109,10 @@
     "10.1016/j.techfore.2021.121106": {
       "reason": "european_subject_not_established",
       "year": "2021"
+    },
+    "10.1016/j.techfore.2021.121138": {
+      "reason": "editorial_review_or_not_original_study",
+      "year": "2022"
     },
     "10.1016/j.techfore.2021.121139": {
       "reason": "european_subject_not_established",
@@ -11786,6 +12258,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1016/j.techfore.2023.122381": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1016/j.techfore.2023.122428": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -11866,8 +12342,16 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
     },
+    "10.1016/j.techsoc.2022.101896": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2022"
+    },
     "10.1016/j.techsoc.2022.102086": {
       "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1016/j.techsoc.2022.102145": {
+      "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
     "10.1016/j.techsoc.2023.102212": {
@@ -11917,6 +12401,14 @@
     "10.1016/j.tmp.2021.100818": {
       "reason": "european_subject_not_established",
       "year": "2021"
+    },
+    "10.1016/j.totert.2022.100002": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1016/j.tourman.2011.08.012": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1016/j.tourman.2012.04.007": {
       "reason": "european_subject_not_established",
@@ -12025,6 +12517,14 @@
     "10.1016/j.treng.2021.100080": {
       "reason": "non_original_editorial_or_retracted",
       "year": "2021"
+    },
+    "10.1016/j.trip.2021.100424": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2021"
+    },
+    "10.1016/j.trip.2023.100919": {
+      "reason": "incidental_european_mention_only",
+      "year": "2023"
     },
     "10.1016/j.trip.2025.101530": {
       "reason": "outside_historical_original_period",
@@ -14270,6 +14770,10 @@
       "reason": "non_european_subject",
       "year": "2023"
     },
+    "10.1017/s0014479710000876": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1017/s0020589323000271": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
@@ -14674,6 +15178,10 @@
       "reason": "incidental_european_mention_only",
       "year": "2023"
     },
+    "10.1029/2022gh000713": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1029/2023ef003488": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -14697,6 +15205,10 @@
     "10.1029/2025ef006154": {
       "reason": "outside_historical_original_period",
       "year": "2025"
+    },
+    "10.1037/a0026423": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.1037/apl0000383": {
       "reason": "european_subject_not_established",
@@ -14906,6 +15418,10 @@
       "reason": "no_substantive_title",
       "year": "2019"
     },
+    "10.1038/s41558-022-01549-5": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2023"
+    },
     "10.1038/s41558-023-01733-1": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -14993,6 +15509,10 @@
     "10.1038/s41598-026-45507-z": {
       "reason": "outside_historical_original_period",
       "year": "2026"
+    },
+    "10.1038/s41746-022-00641-6": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1038/s41893-020-0587-5": {
       "reason": "european_subject_not_established",
@@ -15198,6 +15718,10 @@
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2017"
     },
+    "10.1057/s41295-023-00360-6": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2023"
+    },
     "10.1057/s41300-019-00073-7": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2019"
@@ -15354,6 +15878,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1073/pnas.1917165118": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1073/pnas.1920051117": {
       "reason": "historical_reconstruction_not_forward_looking",
       "year": "2020"
@@ -15402,6 +15930,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1080/00131911.2021.2023101": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.1080/00140139.2015.1046498": {
       "reason": "european_subject_not_established",
       "year": "2015"
@@ -15438,6 +15970,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
     },
+    "10.1080/00343404.2012.672725": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
     "10.1080/00343404.2019.1665174": {
       "reason": "future_facing_research_question_not_established",
       "year": "2019"
@@ -15449,6 +15985,14 @@
     "10.1080/00343404.2021.1928041": {
       "reason": "future_facing_research_question_not_established",
       "year": "2021"
+    },
+    "10.1080/00343404.2022.2045266": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1080/00343404.2022.2058699": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1080/00343404.2023.2226698": {
       "reason": "future_facing_research_question_not_established",
@@ -15465,6 +16009,10 @@
     "10.1080/00396338.2012.749625": {
       "reason": "european_subject_not_established",
       "year": "2012"
+    },
+    "10.1080/00472778.2023.2235755": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1080/00779954.2016.1191528": {
       "reason": "european_subject_not_established",
@@ -15501,6 +16049,10 @@
     "10.1080/01402382.2020.1858609": {
       "reason": "european_subject_not_established",
       "year": "2021"
+    },
+    "10.1080/01411920903420008": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1080/01419870.2012.659269": {
       "reason": "european_subject_not_established",
@@ -16634,6 +17186,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1080/03056244.2011.552678": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1080/03056244.2013.794727": {
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
@@ -16678,9 +17234,17 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1080/03468755.2021.2019105": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
     "10.1080/03601234.2013.780525": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2013"
+    },
+    "10.1080/0376835x.2011.605571": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1080/0376835x.2012.730964": {
       "reason": "european_subject_not_established",
@@ -16697,6 +17261,10 @@
     "10.1080/03906701.2017.1378153": {
       "reason": "ambiguous_title_no_supporting_abstract",
       "year": "2017"
+    },
+    "10.1080/04353684.2021.2004196": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
     },
     "10.1080/04597230.2011.608925": {
       "reason": "no_substantive_title",
@@ -16747,6 +17315,10 @@
       "year": "2023"
     },
     "10.1080/07036337.2023.2239998": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1080/07036337.2023.2270664": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
@@ -16830,9 +17402,17 @@
       "reason": "european_subject_not_established",
       "year": "2016"
     },
+    "10.1080/09500693.2019.1693080": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
+    },
     "10.1080/09502386.2021.1895243": {
       "reason": "european_subject_not_established",
       "year": "2021"
+    },
+    "10.1080/09505431.2011.630069": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.1080/09505431.2018.1485640": {
       "reason": "european_subject_not_established",
@@ -17078,9 +17658,17 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
     },
+    "10.1080/09654313.2016.1181717": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2016"
+    },
     "10.1080/09654313.2018.1504896": {
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
+    },
+    "10.1080/09654313.2019.1609425": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
     },
     "10.1080/09654313.2019.1637401": {
       "reason": "future_facing_research_question_not_established",
@@ -17282,7 +17870,15 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
     },
+    "10.1080/09662839.2019.1624533": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
+    },
     "10.1080/09662839.2022.2101883": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
+    "10.1080/09662839.2022.2103370": {
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
@@ -17292,6 +17888,10 @@
     },
     "10.1080/09662839.2023.2233436": {
       "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1080/09662839.2023.2235286": {
+      "reason": "non_original_editorial_or_retracted",
       "year": "2023"
     },
     "10.1080/09668136.2012.698046": {
@@ -17382,6 +17982,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2019"
     },
+    "10.1080/10438599.2019.1610547": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
+    },
     "10.1080/10438599.2021.1919517": {
       "reason": "european_subject_not_established",
       "year": "2019"
@@ -17425,6 +18029,10 @@
     "10.1080/10848770.2011.575598": {
       "reason": "european_subject_not_established",
       "year": "2011"
+    },
+    "10.1080/1088937x.2023.2286383": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.1080/10962247.2013.873091": {
       "reason": "financial_futures_not_foresight",
@@ -17970,6 +18578,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2019"
     },
+    "10.1080/13501763.2019.1678055": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
+    },
     "10.1080/13501763.2019.1701536": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -17983,6 +18595,10 @@
       "year": "2020"
     },
     "10.1080/13501763.2020.1712458": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
+    "10.1080/13501763.2020.1712461": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
     },
@@ -18062,6 +18678,10 @@
       "reason": "no_substantive_title",
       "year": "2022"
     },
+    "10.1080/13501763.2022.2094988": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.1080/13501763.2022.2096101": {
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
@@ -18100,6 +18720,10 @@
     },
     "10.1080/13501763.2022.2141303": {
       "reason": "no_substantive_source_text_for_radar2",
+      "year": "2022"
+    },
+    "10.1080/13501763.2022.2141304": {
+      "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
     "10.1080/13501763.2022.2143867": {
@@ -18258,6 +18882,14 @@
       "reason": "no_traceable_european_future_proposition",
       "year": "2022"
     },
+    "10.1080/13504851003781424": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.1080/13507486.2019.1613964": {
+      "reason": "historical_reconstruction_not_forward_looking",
+      "year": "2019"
+    },
     "10.1080/13510347.2011.584730": {
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
@@ -18378,7 +19010,19 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.1080/13569775.2020.1777039": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
     "10.1080/13600826.2021.2021150": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1080/13600826.2021.2021151": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1080/13600826.2021.2021152": {
       "reason": "european_subject_not_established",
       "year": "2022"
     },
@@ -18429,6 +19073,10 @@
     "10.1080/13645579.2019.1610597": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.1080/13645579.2021.1929716": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1080/13647830.2017.1328129": {
       "reason": "european_subject_not_established",
@@ -18506,6 +19154,10 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.1080/13691457.2023.2168627": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1080/1369183x.2012.677170": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -18542,17 +19194,37 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2019"
     },
+    "10.1080/1369183x.2022.2142104": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
     "10.1080/1369183x.2023.2193713": {
       "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1080/1369183x.2023.2198363": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.1080/1369183x.2023.2279749": {
+      "reason": "no_traceable_european_future_proposition",
       "year": "2023"
     },
     "10.1080/13698575.2013.854990": {
       "reason": "european_subject_not_established",
       "year": "2013"
     },
+    "10.1080/1406099x.2011.10840501": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
     "10.1080/1406099x.2023.2289749": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
+    },
+    "10.1080/14480220.2019.1639294": {
+      "reason": "non_european_subject",
+      "year": "2019"
     },
     "10.1080/14494035.2017.1375248": {
       "reason": "european_subject_not_established",
@@ -18588,6 +19260,10 @@
     },
     "10.1080/14616688.2023.2270937": {
       "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1080/14616696.2023.2183231": {
+      "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
     "10.1080/14616696.2023.2275602": {
@@ -18645,6 +19321,10 @@
     "10.1080/14650045.2016.1253006": {
       "reason": "european_subject_not_established",
       "year": "2016"
+    },
+    "10.1080/14650045.2020.1859479": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
     },
     "10.1080/14681366.2023.2210595": {
       "reason": "european_subject_not_established",
@@ -18802,6 +19482,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.1080/15140326.2019.1668664": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2019"
+    },
     "10.1080/15228835.2020.1796892": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -18837,6 +19521,10 @@
     "10.1080/15487733.2013.11908117": {
       "reason": "european_subject_not_established",
       "year": "2013"
+    },
+    "10.1080/15505170.2022.2094510": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1080/15528014.2021.1884787": {
       "reason": "european_subject_not_established",
@@ -18930,6 +19618,14 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
     },
+    "10.1080/17487870.2010.503086": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.1080/17510694.2023.2203370": {
+      "reason": "title_future_term_not_substantive_in_abstract",
+      "year": "2023"
+    },
     "10.1080/17512786.2023.2250760": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
@@ -18969,6 +19665,10 @@
     "10.1080/17565529.2020.1831429": {
       "reason": "european_subject_not_established",
       "year": "2020"
+    },
+    "10.1080/17565529.2021.1976609": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
     },
     "10.1080/17565529.2022.2074349": {
       "reason": "non_european_subject",
@@ -19026,6 +19726,10 @@
       "reason": "european_subject_not_established",
       "year": "2017"
     },
+    "10.1080/19448953.2021.1888246": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
+    },
     "10.1080/19455224.2016.1212717": {
       "reason": "european_subject_not_established",
       "year": "2016"
@@ -19078,9 +19782,17 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
     },
+    "10.1080/21568235.2012.702477": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2012"
+    },
     "10.1080/21568235.2020.1835517": {
       "reason": "european_subject_not_established",
       "year": "2020"
+    },
+    "10.1080/21568235.2023.2287461": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.1080/2157930x.2011.556485": {
       "reason": "future_facing_research_question_not_established",
@@ -19173,6 +19885,10 @@
     "10.1080/23251042.2018.1455123": {
       "reason": "european_subject_not_established",
       "year": "2018"
+    },
+    "10.1080/23257962.2023.2285954": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1080/23299460.2014.882064": {
       "reason": "european_subject_not_established",
@@ -19269,6 +19985,10 @@
     "10.1080/23299460.2020.1853395": {
       "reason": "european_subject_not_established",
       "year": "2020"
+    },
+    "10.1080/23299460.2021.1957579": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1080/23299460.2021.1978692": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -19380,6 +20100,10 @@
     },
     "10.1080/23311932.2023.2282234": {
       "reason": "non_european_subject",
+      "year": "2023"
+    },
+    "10.1080/23311932.2023.2290308": {
+      "reason": "european_subject_not_established",
       "year": "2023"
     },
     "10.1080/23311932.2023.2297529": {
@@ -19606,6 +20330,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1088/1748-9326/abc214": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.1088/1748-9326/abf0cd": {
       "reason": "non_european_subject",
       "year": "2021"
@@ -19705,6 +20433,10 @@
     "10.1089/omi.2017.0192": {
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
+    },
+    "10.1093/aepp/ppq032": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2011"
     },
     "10.1093/ahr/117.5.1402": {
       "reason": "european_subject_not_established",
@@ -20190,6 +20922,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1093/indlaw/dwaa026": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
     "10.1093/indlaw/dww034": {
       "reason": "european_subject_not_established",
       "year": "2016"
@@ -20349,6 +21085,10 @@
     "10.1093/qopen/qoaa001": {
       "reason": "european_subject_not_established",
       "year": "2020"
+    },
+    "10.1093/qopen/qoaa003": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1093/qopen/qoaf026": {
       "reason": "outside_historical_original_period",
@@ -20530,6 +21270,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1097/jom.0000000000002659": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.1097/mop.0000000000000271": {
       "reason": "no_substantive_title",
       "year": "2015"
@@ -20585,6 +21329,10 @@
     "10.1098/rsta.2018.0085": {
       "reason": "european_subject_not_established",
       "year": "2018"
+    },
+    "10.1098/rstb.2010.0400": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.1098/rstb.2015.0208": {
       "reason": "incidental_european_mention_only",
@@ -20933,6 +21681,10 @@
     "10.1108/er-01-2015-0004": {
       "reason": "european_subject_not_established",
       "year": "2016"
+    },
+    "10.1108/er-04-2018-0099": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.1108/er-11-2022-0501": {
       "reason": "european_subject_not_established",
@@ -21622,6 +22374,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
     },
+    "10.1108/ijbm-07-2022-0295": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1108/ijccsm-04-2023-0057": {
       "reason": "non_european_subject",
       "year": "2023"
@@ -21729,6 +22485,10 @@
     "10.1108/jfm-06-2016-0022": {
       "reason": "future_facing_research_question_not_established",
       "year": "2017"
+    },
+    "10.1108/jgoss-11-2019-0064": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1108/jhlscm-06-2018-0044": {
       "reason": "european_subject_not_established",
@@ -21982,6 +22742,10 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.1109/access.2022.3171924": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.1109/access.2022.3176385": {
       "reason": "european_subject_not_established",
       "year": "2022"
@@ -22021,6 +22785,10 @@
     "10.1109/jsyst.2023.3305757": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.1109/mc.2020.2992290": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
     },
     "10.1109/mcas.2023.3302182": {
       "reason": "european_subject_not_established",
@@ -22074,6 +22842,10 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1109/tetc.2015.2389661": {
+      "reason": "european_subject_not_established",
+      "year": "2015"
+    },
     "10.1109/tits.2015.2506900": {
       "reason": "incidental_european_mention_only",
       "year": "2015"
@@ -22102,6 +22874,10 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.1111/1467-8462.12522": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1111/1467-8489.12039": {
       "reason": "european_subject_not_established",
       "year": "2014"
@@ -22118,11 +22894,19 @@
       "reason": "non_european_subject",
       "year": "2015"
     },
+    "10.1111/1467-8500.12479": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1111/1467-923x.12566": {
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
     },
     "10.1111/1467-923x.12853": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
+    "10.1111/1467-923x.12893": {
       "reason": "european_subject_not_established",
       "year": "2020"
     },
@@ -22350,9 +23134,21 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.1111/area.12904": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.1111/bjd.14194": {
+      "reason": "european_subject_not_established",
+      "year": "2015"
+    },
     "10.1111/bjet.13088": {
       "reason": "european_subject_not_established",
       "year": "2021"
+    },
+    "10.1111/bjir.12780": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.1111/blar.12002": {
       "reason": "non_european_subject",
@@ -22574,6 +23370,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1111/gec3.12583": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1111/gec3.12662": {
       "reason": "european_subject_not_established",
       "year": "2022"
@@ -22609,6 +23409,10 @@
     "10.1111/ilr.12157": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.1111/ilr.12160": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.1111/ilr.12219": {
       "reason": "european_subject_not_established",
@@ -22682,7 +23486,15 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
     },
+    "10.1111/j.1460-9568.2010.07596.x": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
     "10.1111/j.1460-9568.2011.07661.x": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.1111/j.1467-6419.2011.00699.x": {
       "reason": "european_subject_not_established",
       "year": "2011"
     },
@@ -22742,6 +23554,10 @@
       "reason": "european_subject_not_established",
       "year": "2011"
     },
+    "10.1111/j.1467-9914.2012.00550.x": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2012"
+    },
     "10.1111/j.1468-0319.2012.00883.x": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2012"
@@ -22755,6 +23571,10 @@
       "year": "2012"
     },
     "10.1111/j.1468-0386.2011.00566.x": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.1111/j.1468-1331.2011.03384.x": {
       "reason": "european_subject_not_established",
       "year": "2011"
     },
@@ -22782,6 +23602,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
     },
+    "10.1111/j.1470-9856.2011.00642.x": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1111/j.1472-4642.2012.00945.x": {
       "reason": "no_traceable_european_future_proposition",
       "year": "2012"
@@ -22793,6 +23617,10 @@
     "10.1111/j.1475-4959.2012.00480.x": {
       "reason": "european_subject_not_established",
       "year": "2012"
+    },
+    "10.1111/j.1475-6765.2010.01919.x": {
+      "reason": "outside_historical_original_period",
+      "year": "2026"
     },
     "10.1111/j.1477-8947.2011.01396.x": {
       "reason": "european_subject_not_established",
@@ -22830,6 +23658,10 @@
       "reason": "european_subject_not_established",
       "year": "2011"
     },
+    "10.1111/j.1600-0870.2010.00475.x": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2011"
+    },
     "10.1111/j.1728-4457.2013.00551.x": {
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
@@ -22837,6 +23669,10 @@
     "10.1111/j.1728-4457.2016.00132.x": {
       "reason": "future_facing_research_question_not_established",
       "year": "2016"
+    },
+    "10.1111/j.1741-4113.2011.00790.x": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
     },
     "10.1111/j.1746-692x.2011.00145.x": {
       "reason": "ambiguous_title_no_supporting_abstract",
@@ -22962,6 +23798,10 @@
       "reason": "european_subject_not_established",
       "year": "2017"
     },
+    "10.1111/joes.12424": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.1111/joes.12455": {
       "reason": "european_subject_not_established",
       "year": "2021"
@@ -22969,6 +23809,10 @@
     "10.1111/joes.12601": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.1111/jols.12375": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
     },
     "10.1111/jomf.12612": {
       "reason": "european_subject_not_established",
@@ -23015,6 +23859,10 @@
       "year": "2016"
     },
     "10.1111/ntwe.12240": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1111/ntwe.12259": {
       "reason": "european_subject_not_established",
       "year": "2022"
     },
@@ -23147,6 +23995,10 @@
       "year": "2020"
     },
     "10.1111/reel.12339": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
+    "10.1111/reel.12346": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
     },
@@ -23486,6 +24338,10 @@
       "reason": "european_subject_not_established",
       "year": "2012"
     },
+    "10.1140/epjst/e2012-01704-2": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
     "10.1142/s0219024914500435": {
       "reason": "european_subject_not_established",
       "year": "2014"
@@ -23517,6 +24373,10 @@
     "10.1142/s2424786319500257": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.1144/petgeo2022-092": {
+      "reason": "incidental_european_mention_only",
+      "year": "2023"
     },
     "10.1144/sp415.12": {
       "reason": "european_subject_not_established",
@@ -23553,6 +24413,10 @@
     "10.1145/3309915": {
       "reason": "future_facing_research_question_not_established",
       "year": "2019"
+    },
+    "10.1145/3436755": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1145/3610103": {
       "reason": "european_subject_not_established",
@@ -23774,6 +24638,10 @@
       "reason": "no_substantive_title",
       "year": "2023"
     },
+    "10.1162/artl_a_00388": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1162/daed_a_00270": {
       "reason": "non_european_subject",
       "year": "2014"
@@ -23793,6 +24661,10 @@
     "10.1162/inov_a_00146": {
       "reason": "incidental_european_mention_only",
       "year": "2012"
+    },
+    "10.1162/leon_a_01324": {
+      "reason": "no_substantive_title",
+      "year": "2016"
     },
     "10.1162/qss_a_00111": {
       "reason": "european_subject_not_established",
@@ -23842,6 +24714,10 @@
       "reason": "non_european_subject",
       "year": "2011"
     },
+    "10.1163/22112596-01702023": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
     "10.1163/22116028-03201013": {
       "reason": "no_substantive_title",
       "year": "2014"
@@ -23877,6 +24753,10 @@
     "10.1163/26668912-bja10042": {
       "reason": "european_subject_not_established",
       "year": "2022"
+    },
+    "10.1163/cl-2011-051": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.11645/11.1.2184": {
       "reason": "european_subject_not_established",
@@ -23930,6 +24810,10 @@
       "reason": "european_subject_not_established",
       "year": "2011"
     },
+    "10.1175/bams-d-20-0031.1": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.1175/bams-d-20-0103.1": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -23973,6 +24857,10 @@
     "10.1175/wcas-d-11-00030.1": {
       "reason": "european_subject_not_established",
       "year": "2012"
+    },
+    "10.1177/00020397211003591": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1177/00027642231155370": {
       "reason": "european_subject_not_established",
@@ -24038,6 +24926,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1177/0043820020942493": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
     "10.1177/0047117820946365": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -24058,6 +24950,10 @@
       "reason": "european_subject_not_established",
       "year": "2014"
     },
+    "10.1177/00811750231184460": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1177/0095399712452658": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -24069,6 +24965,10 @@
     "10.1177/0117196820968293": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
+    },
+    "10.1177/01171968211021674": {
+      "reason": "editorial_review_or_not_original_study",
+      "year": "2021"
     },
     "10.1177/01171968211044082": {
       "reason": "european_subject_not_established",
@@ -24110,6 +25010,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.1177/01614681241230173": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1177/0162243914550319": {
       "reason": "european_subject_not_established",
       "year": "2014"
@@ -24122,9 +25026,21 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
+    "10.1177/01708406211053222": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
+    "10.1177/01925121221134995": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.1177/0197918318798577": {
       "reason": "editorial_review_or_not_original_study",
       "year": "2018"
+    },
+    "10.1177/0197918320988662": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
     },
     "10.1177/01979183211035736": {
       "reason": "future_facing_research_question_not_established",
@@ -24158,6 +25074,10 @@
       "reason": "non_european_subject",
       "year": "2016"
     },
+    "10.1177/0263775820970945": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.1177/02637758221137345": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
@@ -24173,6 +25093,10 @@
     "10.1177/0269094220968231": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
+    },
+    "10.1177/0304375419837415": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
     },
     "10.1177/03043754211040698": {
       "reason": "european_subject_not_established",
@@ -24193,6 +25117,10 @@
     "10.1177/03063127231186437": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.1177/0309132512454775": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.1177/0309132513501405": {
       "reason": "european_subject_not_established",
@@ -24221,6 +25149,10 @@
     "10.1177/0309132519849263": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.1177/03091325211051478": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1177/03611981231166384": {
       "reason": "european_subject_not_established",
@@ -24269,6 +25201,10 @@
     "10.1177/0950017016686031": {
       "reason": "future_facing_research_question_not_established",
       "year": "2017"
+    },
+    "10.1177/09500170221128681": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1177/0951484818770408": {
       "reason": "european_subject_not_established",
@@ -24346,6 +25282,10 @@
       "reason": "editorial_review_or_not_original_study",
       "year": "2013"
     },
+    "10.1177/0961463x231191613": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1177/0963662513518154": {
       "reason": "european_subject_not_established",
       "year": "2014"
@@ -24362,6 +25302,10 @@
       "reason": "european_subject_not_established",
       "year": "2014"
     },
+    "10.1177/09670106231163990": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.1177/0968533213508974": {
       "reason": "european_subject_not_established",
       "year": "2013"
@@ -24369,6 +25313,10 @@
     "10.1177/09697330231191277": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
+    },
+    "10.1177/0969776411403990": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
     },
     "10.1177/0969776412444507": {
       "reason": "future_facing_research_question_not_established",
@@ -24522,6 +25470,10 @@
       "reason": "no_substantive_title",
       "year": "2022"
     },
+    "10.1177/10242589221147228": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1177/10242589231183319": {
       "reason": "no_substantive_title",
       "year": "2023"
@@ -24561,6 +25513,10 @@
     "10.1177/1037969x1403900105": {
       "reason": "european_subject_not_established",
       "year": "2014"
+    },
+    "10.1177/10422587211010503": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1177/1065912911421016": {
       "reason": "no_traceable_european_future_proposition",
@@ -24618,9 +25574,17 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1177/1362480619873347": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1177/1367877912441429": {
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
+    },
+    "10.1177/1368431020988826": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1177/1369148118796979": {
       "reason": "future_facing_research_question_not_established",
@@ -24641,6 +25605,10 @@
     "10.1177/1388262719889206": {
       "reason": "editorial_review_or_not_original_study",
       "year": "2019"
+    },
+    "10.1177/1388262720968118": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
     },
     "10.1177/1440783317726591": {
       "reason": "european_subject_not_established",
@@ -24715,6 +25683,10 @@
       "year": "2011"
     },
     "10.1177/1465116511428359": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
+    "10.1177/1465116511428495": {
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
     },
@@ -24978,6 +25950,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
+    "10.1177/14651165221094281": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2022"
+    },
     "10.1177/14651165221107100": {
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
@@ -25030,6 +26006,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.1177/14651165231209941": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.1177/14651165231217699": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
@@ -25046,11 +26026,19 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.1177/1468794120919096": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.1177/1468795x18810569": {
       "reason": "european_subject_not_established",
       "year": "2019"
     },
     "10.1177/14703572221112676": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.1177/14705931221074723": {
       "reason": "european_subject_not_established",
       "year": "2022"
     },
@@ -25154,6 +26142,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.1177/14782103231181617": {
+      "reason": "incidental_european_mention_only",
+      "year": "2023"
+    },
     "10.1177/14782103231184930": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -25178,6 +26170,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2021"
     },
+    "10.1177/1747021818819777": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.1177/1749975520943167": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -25193,6 +26189,10 @@
     "10.1177/17816858221088658": {
       "reason": "european_subject_not_established",
       "year": "2022"
+    },
+    "10.1177/17816858231204739": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1177/19427786231215673": {
       "reason": "incidental_european_mention_only",
@@ -25770,6 +26770,10 @@
       "reason": "no_substantive_title",
       "year": "2021"
     },
+    "10.1177/20319525211062557": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
     "10.1177/20319525211068863": {
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
@@ -25777,6 +26781,10 @@
     "10.1177/2031952521991159": {
       "reason": "future_facing_research_question_not_established",
       "year": "2021"
+    },
+    "10.1177/20319525221088604": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1177/20319525221093487": {
       "reason": "future_facing_research_question_not_established",
@@ -25934,6 +26942,14 @@
       "reason": "european_subject_not_established",
       "year": "2016"
     },
+    "10.1177/20539517231191527": {
+      "reason": "non_european_subject",
+      "year": "2023"
+    },
+    "10.1177/20594364231196547": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.1177/206622031100300301": {
       "reason": "european_subject_not_established",
       "year": "2011"
@@ -25973,6 +26989,14 @@
     "10.1177/25148486221145365": {
       "reason": "european_subject_not_established",
       "year": "2022"
+    },
+    "10.1177/26317877211020325": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
+    "10.1177/26349825221142292": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.1177/27539687251339488": {
       "reason": "outside_historical_original_period",
@@ -26241,6 +27265,10 @@
     "10.1186/s12911-018-0713-8": {
       "reason": "european_subject_not_established",
       "year": "2018"
+    },
+    "10.1186/s12911-021-01488-9": {
+      "reason": "incidental_european_mention_only",
+      "year": "2021"
     },
     "10.1186/s12912-015-0060-3": {
       "reason": "european_subject_not_established",
@@ -26754,6 +27782,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2017"
     },
+    "10.1186/s41239-016-0009-y": {
+      "reason": "consensus_delphi_not_future_study",
+      "year": "2016"
+    },
     "10.1186/s42055-020-00030-5": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -26878,6 +27910,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.12681/hpsa.14545": {
+      "reason": "title_future_term_not_substantive_in_abstract",
+      "year": "2012"
+    },
     "10.12681/ijltic.10353": {
       "reason": "future_facing_research_question_not_established",
       "year": "2016"
@@ -26928,6 +27964,10 @@
     },
     "10.12688/openreseurope.16016.1": {
       "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.12688/openreseurope.16470.2": {
+      "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
     "10.12688/openreseurope.20255.1": {
@@ -27002,6 +28042,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
+    "10.12797/politeja.19.2022.79.09": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
     "10.12816/0027898": {
       "reason": "european_subject_not_established",
       "year": "2016"
@@ -27049,6 +28093,10 @@
     "10.1287/mnsc.2015.2365": {
       "reason": "european_subject_not_established",
       "year": "2016"
+    },
+    "10.1287/mnsc.2023.4767": {
+      "reason": "incidental_european_mention_only",
+      "year": "2023"
     },
     "10.1287/mnsc.2023.4900": {
       "reason": "financial_futures_not_foresight",
@@ -27169,6 +28217,10 @@
     "10.13044/j.sdewes.d5.0179": {
       "reason": "future_facing_research_question_not_established",
       "year": "2017"
+    },
+    "10.13044/j.sdewes.d9.0411": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2021"
     },
     "10.13074/jent.2012.10.121020": {
       "reason": "european_subject_not_established",
@@ -27298,6 +28350,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.13169/workorgalaboglob.13.1.0096": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.13169/workorgalaboglob.17.2.0007": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -27418,6 +28474,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
     },
+    "10.1332/030557311x603592": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1332/030557312x655765": {
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
@@ -27433,6 +28493,10 @@
     "10.1332/174426413x662789": {
       "reason": "european_subject_not_established",
       "year": "2013"
+    },
+    "10.1332/17598273y2023d000000005": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.1332/204986013x665974": {
       "reason": "european_subject_not_established",
@@ -27542,6 +28606,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2016"
     },
+    "10.1371/journal.pmed.1001040": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.1371/journal.pmed.1001435": {
       "reason": "european_subject_not_established",
       "year": "2013"
@@ -27645,6 +28713,10 @@
     "10.1371/journal.pone.0254201": {
       "reason": "incidental_european_mention_only",
       "year": "2021"
+    },
+    "10.1371/journal.pone.0277113": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.1371/journal.pone.0284416": {
       "reason": "european_subject_not_established",
@@ -27798,6 +28870,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.14330/jeail.2020.13.2.06": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.14346/jkosos.2017.32.3.83": {
       "reason": "european_subject_not_established",
       "year": "2017"
@@ -27869,6 +28945,14 @@
     "10.14512/tatup.32.1.11": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.14658/pupj-ijse-2011-3-8": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
+    "10.14665/1614-4007-27-2-007": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
     },
     "10.14674/ijfs-1096": {
       "reason": "european_subject_not_established",
@@ -27973,6 +29057,10 @@
     "10.14763/2023.4.1733": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
+    },
+    "10.1483/92869": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
     },
     "10.14907/primate.29.0_272": {
       "reason": "european_subject_not_established",
@@ -28234,6 +29322,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
     },
+    "10.1504/ijil.2012.047135": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2012"
+    },
     "10.1504/ijird.2011.043460": {
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
@@ -28241,6 +29333,10 @@
     "10.1504/ijird.2012.047562": {
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
+    },
+    "10.1504/ijlc.2022.119510": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
     },
     "10.1504/ijmbs.2016.077642": {
       "reason": "scenario_is_present_day_context",
@@ -28282,6 +29378,10 @@
       "reason": "european_subject_not_established",
       "year": "2016"
     },
+    "10.1504/ijtpm.2011.042086": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
     "10.1504/lrj.2015.069827": {
       "reason": "european_subject_not_established",
       "year": "2015"
@@ -28317,6 +29417,10 @@
     "10.1515/bmt-2012-4043": {
       "reason": "european_subject_not_established",
       "year": "2012"
+    },
+    "10.1515/cdbme-2021-2230": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.1515/ceej-2017-0014": {
       "reason": "european_subject_not_established",
@@ -28662,6 +29766,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.1525/gfc.2022.22.3.1": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
     "10.1525/phr.2012.81.1.133": {
       "reason": "historical_reconstruction_not_forward_looking",
       "year": "2012"
@@ -28745,6 +29853,10 @@
     "10.15388/ljs.2011.13913": {
       "reason": "financial_futures_not_foresight",
       "year": "2011"
+    },
+    "10.15388/polit.2022.105.1": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
     },
     "10.15388/sw.2011.28310": {
       "reason": "future_facing_research_question_not_established",
@@ -29122,6 +30234,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.1628/rabelsz-2023-0076": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.1629/2048-7754.25.1.61": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -29137,6 +30253,10 @@
     "10.1674/0003-0031-167.1.96": {
       "reason": "european_subject_not_established",
       "year": "2012"
+    },
+    "10.1680/jurdp.18.00010": {
+      "reason": "incidental_european_mention_only",
+      "year": "2019"
     },
     "10.1680/jurdp.18.00058": {
       "reason": "european_subject_not_established",
@@ -29165,6 +30285,10 @@
     "10.16993/sjwop.21": {
       "reason": "european_subject_not_established",
       "year": "2017"
+    },
+    "10.16995/olh.417": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
     },
     "10.17010/ijrcm/2023/v10i2/173303": {
       "reason": "financial_futures_not_foresight",
@@ -29250,6 +30374,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
     },
+    "10.17169/refubium-22291": {
+      "reason": "no_substantive_title",
+      "year": "2011"
+    },
     "10.17170/kobra-202010302031": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -29257,6 +30385,10 @@
     "10.17176/20170417-170919": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2017"
+    },
+    "10.17221/127/2019-agricecon": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.17221/134/2014-agricecon": {
       "reason": "financial_futures_not_foresight",
@@ -29878,6 +31010,10 @@
       "reason": "european_subject_not_established",
       "year": "2017"
     },
+    "10.17467/ceemr.2018.18": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
+    },
     "10.17471/2499-4324/154": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -30150,6 +31286,10 @@
       "reason": "european_subject_not_established",
       "year": "2015"
     },
+    "10.18276/sip.2016.44/1-22": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2016"
+    },
     "10.18278/epa.1.1.10": {
       "reason": "european_subject_not_established",
       "year": "2017"
@@ -30178,6 +31318,10 @@
       "reason": "european_subject_not_established",
       "year": "2014"
     },
+    "10.18316/rcd.v15i40.11240": {
+      "reason": "incidental_european_mention_only",
+      "year": "2023"
+    },
     "10.18332/ejm/172488": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -30186,11 +31330,23 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.18332/popmed/163743": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.18334/et.10.8.118938": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.18335/region.v10i1.419": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
     "10.18352/bmgn-lchr.331": {
+      "reason": "non_european_subject",
+      "year": "2012"
+    },
+    "10.18352/ijc.331": {
       "reason": "non_european_subject",
       "year": "2012"
     },
@@ -30261,6 +31417,10 @@
     "10.18523/2519-4739212017119815": {
       "reason": "future_facing_research_question_not_established",
       "year": "2017"
+    },
+    "10.18535/ijsrm/v8i12.em02": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.18535/ijsshi/v5i5.07": {
       "reason": "european_subject_not_established",
@@ -30360,6 +31520,10 @@
     },
     "10.18697/ajfand.91.18620": {
       "reason": "financial_futures_not_foresight",
+      "year": "2020"
+    },
+    "10.18697/ajfand.92.ed086": {
+      "reason": "european_subject_not_established",
       "year": "2020"
     },
     "10.18697/ajfand119.ed128": {
@@ -30626,6 +31790,10 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.19253/reme.2012.03.001": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
+    },
     "10.20319/pijss.2018.42.97109": {
       "reason": "european_subject_not_established",
       "year": "2018"
@@ -30701,6 +31869,10 @@
     "10.20897/lectito.201202": {
       "reason": "no_traceable_european_future_proposition",
       "year": "2012"
+    },
+    "10.20935/al1316": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2021"
     },
     "10.20935/al1511": {
       "reason": "european_subject_not_established",
@@ -31334,6 +32506,10 @@
       "reason": "non_european_subject",
       "year": "2014"
     },
+    "10.21684/2412-2343-2021-8-1-86-115": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
+    },
     "10.2174/1874949601205010001": {
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
@@ -31410,6 +32586,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
     },
+    "10.21953/lse.oc95dmr2xy5y": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2019"
+    },
     "10.2196/25312": {
       "reason": "european_subject_not_established",
       "year": "2021"
@@ -31434,6 +32614,10 @@
       "reason": "european_subject_not_established",
       "year": "2011"
     },
+    "10.22004/ag.econ.103638": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2011"
+    },
     "10.22004/ag.econ.108260": {
       "reason": "incidental_european_mention_only",
       "year": "2011"
@@ -31455,6 +32639,10 @@
       "year": "2012"
     },
     "10.22004/ag.econ.144403": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2012"
+    },
+    "10.22004/ag.econ.149747": {
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
     },
@@ -31522,9 +32710,29 @@
       "reason": "outside_historical_original_period",
       "year": "2026"
     },
+    "10.2203/dose-response.11-018.hanekamp": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.22034/dfsr.2019.36254": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.22034/ue.2021.02.01.06": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
+    "10.22059/jitm.2016.59390": {
+      "reason": "non_european_subject",
+      "year": "2016"
+    },
+    "10.22105/jarie.2023.370729.1514": {
+      "reason": "short_horizon_operational_prediction",
+      "year": "2023"
+    },
+    "10.22122/him.v17i6.4230": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.22161/ijaers.5.9.13": {
       "reason": "european_subject_not_established",
@@ -31570,6 +32778,10 @@
       "reason": "no_substantive_title",
       "year": "2017"
     },
+    "10.2218/ijdc.v6i1.188": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.2218/unfamiliar.v7i1.1892": {
       "reason": "future_facing_research_question_not_established",
       "year": "2017"
@@ -31609,6 +32821,10 @@
     "10.22215/timreview/700": {
       "reason": "european_subject_not_established",
       "year": "2013"
+    },
+    "10.22271/27084515.2023.v4.i2c.454": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.22323/2.16040307": {
       "reason": "incidental_european_mention_only",
@@ -31806,6 +33022,10 @@
       "reason": "european_subject_not_established",
       "year": "2014"
     },
+    "10.2304/rcie.2011.6.3.300": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2011"
+    },
     "10.2308/acch-50482": {
       "reason": "european_subject_not_established",
       "year": "2013"
@@ -31943,6 +33163,10 @@
       "year": "2020"
     },
     "10.24018/ejfood.2020.2.2.27": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
+    "10.24018/ejfood.2020.2.3.23": {
       "reason": "european_subject_not_established",
       "year": "2020"
     },
@@ -32094,6 +33318,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.24187/ecostat.2019.510t.1994": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2019"
+    },
     "10.24191/abrij.v2i1.10068": {
       "reason": "financial_futures_not_foresight",
       "year": "2016"
@@ -32173,6 +33401,10 @@
     "10.24454/jps.50.0_7": {
       "reason": "no_substantive_source_text_for_radar2",
       "year": "2014"
+    },
+    "10.2457/srs.42.647": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2012"
     },
     "10.2458/v27i1.23221": {
       "reason": "european_subject_not_established",
@@ -32490,9 +33722,17 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.2478/izajolp-2021-0003": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
+    },
     "10.2478/jec-2021-0007": {
       "reason": "future_facing_research_question_not_established",
       "year": "2021"
+    },
+    "10.2478/jhp-2023-0001": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.2478/jos-2018-0047": {
       "reason": "european_subject_not_established",
@@ -32902,6 +34142,14 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
     },
+    "10.26398/asaproc.0008": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2023"
+    },
+    "10.26398/asaproc.0017": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.26417/ejed-2019.v2i1-54": {
       "reason": "european_subject_not_established",
       "year": "2019"
@@ -32962,6 +34210,10 @@
       "reason": "european_subject_not_established",
       "year": "2014"
     },
+    "10.26552/ems.2022.1.1-11": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2022"
+    },
     "10.26565/2074-8167-2020-46-09": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -32997,6 +34249,10 @@
     "10.26668/indexlawjournals/2358-1352/2021.v30i11.8422": {
       "reason": "european_subject_not_established",
       "year": "2022"
+    },
+    "10.26686/nzsr.v68.8863": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.26686/pq.v10i2.4485": {
       "reason": "european_subject_not_established",
@@ -33045,6 +34301,14 @@
     "10.26761/ijrls.9.2.2023.1642": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.26795/2307-1281-2022-10-2-1": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
+    "10.26881/jpgs.2020.1.05": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
     },
     "10.2753/eee0012-8775490105": {
       "reason": "no_traceable_european_future_proposition",
@@ -33334,6 +34598,10 @@
       "reason": "european_subject_not_established",
       "year": "2017"
     },
+    "10.29141/2218-5003-2020-11-5-7": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
     "10.29141/2218-5003-2021-12-4-6": {
       "reason": "european_subject_not_established",
       "year": "2021"
@@ -33369,6 +34637,10 @@
     "10.29242/rli.278.5": {
       "reason": "european_subject_not_established",
       "year": "2012"
+    },
+    "10.29252/jmdp.32.3.49": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
     },
     "10.29252/jps.4.13.185": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -33454,6 +34726,10 @@
       "reason": "european_subject_not_established",
       "year": "2020"
     },
+    "10.30819/cmse.5-1.03": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2021"
+    },
     "10.30843/nzpp.2015.68.5825": {
       "reason": "european_subject_not_established",
       "year": "2015"
@@ -33465,6 +34741,10 @@
     "10.30845/jbep.v7n1a7": {
       "reason": "european_subject_not_established",
       "year": "2020"
+    },
+    "10.30857/2786-5398.2023.1.6": {
+      "reason": "no_traceable_european_future_proposition",
+      "year": "2023"
     },
     "10.30880/ijscet.2022.13.02.011": {
       "reason": "european_subject_not_established",
@@ -33702,6 +34982,10 @@
       "reason": "european_subject_not_established",
       "year": "2013"
     },
+    "10.3145/epi.2022.sep.18": {
+      "reason": "title_future_term_not_substantive_in_abstract",
+      "year": "2022"
+    },
     "10.31489/2023ec1/201-211": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -33758,6 +35042,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.3166/ria.25.223-251": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.3167/ajec.2019.280110": {
       "reason": "future_facing_research_question_not_established",
       "year": "2019"
@@ -33804,6 +35092,10 @@
     },
     "10.31841/kjssh-6.1-2023-60": {
       "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.31857/s0201708323060104": {
+      "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
     "10.31857/s020736760023433-5": {
@@ -33986,6 +35278,18 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
+    "10.3197/096327111x12922350166076": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.32034/cp-tgwbar-i03-07": {
+      "reason": "incidental_european_mention_only",
+      "year": "2021"
+    },
+    "10.32049/rtsa.2021.3.04": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.32084/tkp.9640": {
       "reason": "outside_historical_original_period",
       "year": "2025"
@@ -34161,6 +35465,14 @@
     "10.32819/202526": {
       "reason": "outside_historical_original_period",
       "year": "2026"
+    },
+    "10.32835/2707-3092.2022.25.32-44": {
+      "reason": "foresight_method_or_background_not_future_development",
+      "year": "2022"
+    },
+    "10.32835/2707-3092.2023.27.14-28": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.32836/2308-6971/2020.2.6": {
       "reason": "european_subject_not_established",
@@ -34470,6 +35782,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.3389/feduc.2022.809116": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2022"
+    },
     "10.3389/feduc.2023.1092793": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
@@ -34690,6 +36006,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.3389/fspor.2021.673178": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.3389/fsrma.2023.1273271": {
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
@@ -34709,6 +36029,10 @@
     "10.3389/fsufs.2022.829157": {
       "reason": "non_european_subject",
       "year": "2022"
+    },
+    "10.3389/fsufs.2023.1061834": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.3389/fsufs.2023.1081125": {
       "reason": "future_facing_research_question_not_established",
@@ -34888,6 +36212,10 @@
     },
     "10.3390/buildings11010017": {
       "reason": "future_facing_research_question_not_established",
+      "year": "2021"
+    },
+    "10.3390/buildings12010020": {
+      "reason": "european_subject_not_established",
       "year": "2021"
     },
     "10.3390/buildings12050516": {
@@ -35498,6 +36826,10 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.3390/ijerph20010691": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.3390/ijerph20054333": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -35604,6 +36936,10 @@
     },
     "10.3390/land8100144": {
       "reason": "european_subject_not_established",
+      "year": "2019"
+    },
+    "10.3390/laws8040030": {
+      "reason": "future_facing_research_question_not_established",
       "year": "2019"
     },
     "10.3390/life5010418": {
@@ -35820,6 +37156,10 @@
     },
     "10.3390/socsci12040210": {
       "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.3390/socsci12090497": {
+      "reason": "european_subject_not_established",
       "year": "2023"
     },
     "10.3390/socsci12090502": {
@@ -36262,6 +37602,10 @@
       "reason": "outside_historical_original_period",
       "year": "2026"
     },
+    "10.3390/su3010097": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.3390/su3010270": {
       "reason": "european_subject_not_established",
       "year": "2011"
@@ -36272,6 +37616,10 @@
     },
     "10.3390/su3040578": {
       "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.3390/su3040692": {
+      "reason": "incidental_european_mention_only",
       "year": "2011"
     },
     "10.3390/su3102027": {
@@ -36474,6 +37822,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.33902/jpr.2020063022": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.3392/sociotechnica.8.204": {
       "reason": "future_facing_research_question_not_established",
       "year": "2011"
@@ -36566,6 +37918,10 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.34172/ijhpm.2023.7292": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.34190/eccws.21.1.293": {
       "reason": "european_subject_not_established",
       "year": "2022"
@@ -36618,6 +37974,10 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.34890/50": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.35166/jipm.v8i2.123": {
       "reason": "outside_historical_original_period",
       "year": "2025"
@@ -36627,6 +37987,10 @@
       "year": "2020"
     },
     "10.35293/srsa.v45i1.4462": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.35295/osls.iisl/0000-0000-0000-1391": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -36733,6 +38097,10 @@
     "10.35854/1998-1627-2023-6-630-644": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.35940/ijitee.l3582.1081219": {
+      "reason": "non_european_subject",
+      "year": "2019"
     },
     "10.35945/gb.2018.05.024": {
       "reason": "european_subject_not_established",
@@ -36910,6 +38278,10 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.37513/ciar.v4i2.404": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
     "10.37536/ecozona.2012.3.1.452": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -37034,6 +38406,14 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.3828/extr.2023.3": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.3828/labourhistory.100.0019": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.3828/labourhistory.115.0217": {
       "reason": "no_substantive_title",
       "year": "2018"
@@ -37122,6 +38502,10 @@
       "reason": "title_future_term_not_substantive_in_abstract",
       "year": "2019"
     },
+    "10.3897/rio.6.e62361": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
     "10.3898/newf:103.03.2021": {
       "reason": "european_subject_not_established",
       "year": "2021"
@@ -37153,6 +38537,10 @@
     "10.3905/jai.2023.1.198": {
       "reason": "financial_futures_not_foresight",
       "year": "2023"
+    },
+    "10.3905/jod.2012.19.3.029": {
+      "reason": "financial_futures_not_foresight",
+      "year": "2012"
     },
     "10.3905/jot.2016.11.1.038": {
       "reason": "title_future_term_not_substantive_in_abstract",
@@ -37262,6 +38650,10 @@
       "reason": "european_subject_not_established",
       "year": "2022"
     },
+    "10.3917/futur.458.0005": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.3917/g2000.282.0019": {
       "reason": "european_subject_not_established",
       "year": "2011"
@@ -37309,6 +38701,10 @@
     "10.3917/popu.1302.0215": {
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
+    },
+    "10.3917/reof.116.0191": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.3917/reof.119.0081": {
       "reason": "incidental_european_mention_only",
@@ -37362,6 +38758,10 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.3928/00220124-20211210-07": {
+      "reason": "incidental_european_mention_only",
+      "year": "2022"
+    },
     "10.3934/energy.2018.2.272": {
       "reason": "european_subject_not_established",
       "year": "2018"
@@ -37369,6 +38769,10 @@
     "10.3935/cyelp.14.2018.307": {
       "reason": "future_facing_research_question_not_established",
       "year": "2018"
+    },
+    "10.3935/cyelp.19.2023.524": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.3935/rsp.v23i2.1371": {
       "reason": "no_substantive_source_text_for_radar2",
@@ -37450,6 +38854,10 @@
       "reason": "non_european_subject",
       "year": "2021"
     },
+    "10.4000/chinaperspectives.5613": {
+      "reason": "non_european_subject",
+      "year": "2011"
+    },
     "10.4000/cybergeo.27397": {
       "reason": "european_subject_not_established",
       "year": "2016"
@@ -37469,6 +38877,10 @@
     "10.4000/ejts.4848": {
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
+    },
+    "10.4000/ethnoecologie.970": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.4000/irpp.1023": {
       "reason": "future_facing_research_question_not_established",
@@ -37513,6 +38925,10 @@
     "10.4000/urmis.927": {
       "reason": "european_subject_not_established",
       "year": "2011"
+    },
+    "10.4000/vertigo.12163": {
+      "reason": "incidental_european_mention_only",
+      "year": "2012"
     },
     "10.4013/sdrj.2017.101.01": {
       "reason": "european_subject_not_established",
@@ -37746,6 +39162,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2014"
     },
+    "10.4067/s0718-88702020000200057": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
     "10.4074/s0761898014004026": {
       "reason": "european_subject_not_established",
       "year": "2014"
@@ -37850,6 +39270,10 @@
       "reason": "european_subject_not_established",
       "year": "2017"
     },
+    "10.4230/dagrep.1.4.65": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.4236/aasoci.2018.83013": {
       "reason": "european_subject_not_established",
       "year": "2018"
@@ -37917,6 +39341,10 @@
     "10.4271/13-02-01-0005": {
       "reason": "european_subject_not_established",
       "year": "2021"
+    },
+    "10.4284/0038-4038-78.4.1305": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.4312/dp.39.7": {
       "reason": "title_future_term_not_substantive_in_abstract",
@@ -38141,6 +39569,10 @@
     "10.46272/2587-8476-2015-0-3-34-55": {
       "reason": "european_subject_not_established",
       "year": "2015"
+    },
+    "10.46294/ulplr-rdulp.v14i1.7469": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.46322/krinsq.2.2.6": {
       "reason": "european_subject_not_established",
@@ -38374,6 +39806,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
     },
+    "10.47577/tssj.v37i1.7603": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
+    },
     "10.47623/ivap-rvgp.06.2023.ab.04": {
       "reason": "european_subject_not_established",
       "year": "2023"
@@ -38445,6 +39881,22 @@
     "10.48137/26870703_2023_24_4_101": {
       "reason": "outside_historical_original_period",
       "year": "2024"
+    },
+    "10.48256/tdm2023_00015": {
+      "reason": "non_original_editorial_or_retracted",
+      "year": "2023"
+    },
+    "10.48264/vvsiev-20212805": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
+    "10.48350/151771": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
+    },
+    "10.48416/ijsaf.v19i3.206": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.48513/joted.v6i1.105": {
       "reason": "european_subject_not_established",
@@ -38518,6 +39970,10 @@
       "reason": "no_substantive_title",
       "year": "2011"
     },
+    "10.5089/9781463902834.002": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
     "10.5089/9781475504354.001": {
       "reason": "european_subject_not_established",
       "year": "2012"
@@ -38586,9 +40042,17 @@
       "reason": "european_subject_not_established",
       "year": "2012"
     },
+    "10.5130/csr.v25i2.6886": {
+      "reason": "european_subject_not_established",
+      "year": "2019"
+    },
     "10.5130/pcr.v2i2.2736": {
       "reason": "future_facing_research_question_not_established",
       "year": "2012"
+    },
+    "10.5131/ajcl.2010.0031": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
     },
     "10.5135/eusj.2014.270": {
       "reason": "future_facing_research_question_not_established",
@@ -38762,6 +40226,10 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.5194/gmd-14-6571-2021": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.5194/gmd-9-175-2016": {
       "reason": "european_subject_not_established",
       "year": "2016"
@@ -38805,6 +40273,10 @@
     "10.5194/hess-22-1391-2018": {
       "reason": "european_subject_not_established",
       "year": "2018"
+    },
+    "10.5194/isprs-annals-v-2-2020-57-2020": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.5194/isprs-annals-x-3-w2-2022-65-2022": {
       "reason": "future_facing_research_question_not_established",
@@ -38880,6 +40352,10 @@
     },
     "10.5210/fm.v28i5.13195": {
       "reason": "no_substantive_title",
+      "year": "2023"
+    },
+    "10.52131/pjhss.2023.1103.0606": {
+      "reason": "european_subject_not_established",
       "year": "2023"
     },
     "10.52214/cblr.v2020i1.7158": {
@@ -39034,12 +40510,20 @@
       "reason": "european_subject_not_established",
       "year": "2015"
     },
+    "10.5281/zenodo.10644537": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2020"
+    },
     "10.5281/zenodo.1070594": {
       "reason": "financial_futures_not_foresight",
       "year": "2011"
     },
     "10.5281/zenodo.1074550": {
       "reason": "non_european_subject",
+      "year": "2012"
+    },
+    "10.5281/zenodo.1081412": {
+      "reason": "european_subject_not_established",
       "year": "2012"
     },
     "10.5281/zenodo.1081863": {
@@ -39057,6 +40541,10 @@
     "10.5281/zenodo.1156137": {
       "reason": "european_subject_not_established",
       "year": "2018"
+    },
+    "10.5281/zenodo.11652734": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.5281/zenodo.1168409": {
       "reason": "european_subject_not_established",
@@ -39094,6 +40582,10 @@
       "reason": "outside_historical_original_period",
       "year": "2025"
     },
+    "10.5281/zenodo.18492028": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.5281/zenodo.18508792": {
       "reason": "outside_historical_original_period",
       "year": "2026"
@@ -39101,6 +40593,10 @@
     "10.5281/zenodo.18714336": {
       "reason": "outside_historical_original_period",
       "year": "2026"
+    },
+    "10.5281/zenodo.18779611": {
+      "reason": "no_substantive_source_text_for_radar2",
+      "year": "2023"
     },
     "10.5281/zenodo.19497055": {
       "reason": "outside_historical_original_period",
@@ -39110,9 +40606,17 @@
       "reason": "outside_historical_original_period",
       "year": "2026"
     },
+    "10.5281/zenodo.19692160": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.5281/zenodo.20929600": {
       "reason": "non_european_subject",
       "year": "2017"
+    },
+    "10.5281/zenodo.21790551": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
     },
     "10.5281/zenodo.21844205": {
       "reason": "outside_historical_original_period",
@@ -39190,7 +40694,23 @@
       "reason": "european_subject_not_established",
       "year": "2023"
     },
+    "10.5281/zenodo.8189592": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
+    "10.5281/zenodo.8268527": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.5281/zenodo.8350857": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.5281/zenodo.8395347": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.5281/zenodo.8406352": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -39213,6 +40733,10 @@
     "10.5295/cdg.v15i1.19393": {
       "reason": "european_subject_not_established",
       "year": "2015"
+    },
+    "10.5296/bms.v11i1.17044": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.5296/emsd.v3i2.6239": {
       "reason": "european_subject_not_established",
@@ -39258,6 +40782,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.53223/sinappsi_2023-02-7": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2023"
+    },
     "10.5324/nje.v22i2.1552": {
       "reason": "no_traceable_european_future_proposition",
       "year": "2012"
@@ -39285,6 +40813,10 @@
     "10.5334/ijc.1272": {
       "reason": "european_subject_not_established",
       "year": "2023"
+    },
+    "10.5334/ijic.5681": {
+      "reason": "non_european_subject",
+      "year": "2021"
     },
     "10.5334/jcaa.7": {
       "reason": "historical_reconstruction_not_forward_looking",
@@ -39358,6 +40890,10 @@
       "reason": "european_subject_not_established",
       "year": "2019"
     },
+    "10.5379/urbani-izziv-2015-26-02-001": {
+      "reason": "european_subject_not_established",
+      "year": "2015"
+    },
     "10.5379/urbani-izziv-en-2015-26-02-001": {
       "reason": "european_subject_not_established",
       "year": "2015"
@@ -39405,6 +40941,10 @@
     "10.53967/cje-rce.5833": {
       "reason": "incidental_european_mention_only",
       "year": "2023"
+    },
+    "10.5402/2012/847502": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.54055/ejtr.v33i.3142": {
       "reason": "future_facing_research_question_not_established",
@@ -39494,7 +41034,15 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.5451/unibas-ep48620": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2012"
+    },
     "10.54536/ajfst.v3i1.2295": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
+    "10.54606/rs.v28i1.169": {
       "reason": "european_subject_not_established",
       "year": "2023"
     },
@@ -39609,6 +41157,10 @@
     "10.5465/annals.2014.0054": {
       "reason": "european_subject_not_established",
       "year": "2017"
+    },
+    "10.5465/annals.2019.0036": {
+      "reason": "european_subject_not_established",
+      "year": "2020"
     },
     "10.54660/.ijmrge.2021.2.1.623-637": {
       "reason": "european_subject_not_established",
@@ -39838,6 +41390,10 @@
       "reason": "european_subject_not_established",
       "year": "2018"
     },
+    "10.5553/iisl/2023066003002": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.55535/rmt.2022.4.13": {
       "reason": "future_facing_research_question_not_established",
       "year": "2022"
@@ -39954,6 +41510,10 @@
       "reason": "outside_historical_original_period",
       "year": "2025"
     },
+    "10.56059/jl4d.v8i3.569": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.56140/jocis-v4-2": {
       "reason": "future_facing_research_question_not_established",
       "year": "2019"
@@ -40030,6 +41590,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2023"
     },
+    "10.5697/oc.53-1-ti.293": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
     "10.5697/oc.56-3.411": {
       "reason": "non_original_editorial_or_retracted",
       "year": "2014"
@@ -40075,6 +41639,14 @@
       "year": "2011"
     },
     "10.5751/es-04042-160150": {
+      "reason": "european_subject_not_established",
+      "year": "2011"
+    },
+    "10.5751/es-04176-160422": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2011"
+    },
+    "10.5751/es-04341-160402": {
       "reason": "european_subject_not_established",
       "year": "2011"
     },
@@ -40530,6 +42102,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
     },
+    "10.59890/ijaer.v1i2.1077": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
+    },
     "10.59954/stnv.365": {
       "reason": "european_subject_not_established",
       "year": "2020"
@@ -40561,6 +42137,10 @@
     "10.6007/ijarbss/v8-i9/4682": {
       "reason": "european_subject_not_established",
       "year": "2018"
+    },
+    "10.60082/2817-5069.1044": {
+      "reason": "non_european_subject",
+      "year": "2012"
     },
     "10.60101/gbafr.2023.269044": {
       "reason": "european_subject_not_established",
@@ -40710,6 +42290,10 @@
       "reason": "european_subject_not_established",
       "year": "2021"
     },
+    "10.62311/nesx/rp-m2-dec-2021": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
+    },
     "10.62791/5426fa50": {
       "reason": "future_facing_research_question_not_established",
       "year": "2016"
@@ -40765,6 +42349,14 @@
     "10.6531/jfs.202006_24(4).0002": {
       "reason": "european_subject_not_established",
       "year": "2020"
+    },
+    "10.6531/jfs.202206_26(4).0006": {
+      "reason": "incidental_european_mention_only",
+      "year": "2022"
+    },
+    "10.6531/jfs.202209_27(1).0001": {
+      "reason": "european_subject_not_established",
+      "year": "2022"
     },
     "10.65998/ijees.v2i1.78": {
       "reason": "outside_historical_original_period",
@@ -41022,6 +42614,10 @@
       "reason": "future_facing_research_question_not_established",
       "year": "2013"
     },
+    "10.7455/ijfs/2.2.2013.a1": {
+      "reason": "future_facing_research_question_not_established",
+      "year": "2012"
+    },
     "10.7458/spp2013722620": {
       "reason": "european_subject_not_established",
       "year": "2013"
@@ -41093,6 +42689,10 @@
     "10.7717/peerj.2249": {
       "reason": "european_subject_not_established",
       "year": "2016"
+    },
+    "10.7719/jpair.v9i1.19": {
+      "reason": "european_subject_not_established",
+      "year": "2012"
     },
     "10.7737/jkorms.2015.40.4.049": {
       "reason": "european_subject_not_established",
@@ -41213,6 +42813,10 @@
     "10.9770/ird.2019.1.4(6)": {
       "reason": "european_subject_not_established",
       "year": "2019"
+    },
+    "10.9770/ird.2021.3.4(1)": {
+      "reason": "european_subject_not_established",
+      "year": "2021"
     },
     "10.9770/ird.2023.5.4(7)": {
       "reason": "european_subject_not_established",

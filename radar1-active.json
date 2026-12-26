@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T08:02:21.437583+00:00",
+  "generated_at": "2026-12-26T07:37:05.859648+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 664,
+  "original_records": 686,
   "selection_counts": {
-    "active": 664
+    "active": 686
   },
-  "rejected_identifier_count": 10311,
+  "rejected_identifier_count": 10712,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -42,7 +42,7 @@
       "date": "2011-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Recent literature has shown that it is difficult to ascertain the impact of an ageing population on labour productivity.According to the majority of studies, workforce ageing leads to lower employment and a decline in the professional skills of the employed, so we should expect that it has a negative impact on technological changes and productivity.In this article, we present a review of studies on this issue.After that, an empirical study for Bulgaria is provided using sensitivity tests of long-term projections of labour productivity (to 2050), based on population number and age distribution.A model of the International Labour Organisation (ILO) is applied which allows us to calculate three variants of changing age, number and structure of population, assuming three different rates of improvement in life expectancy -fast, medium and slow.The study confirms that an ageing population has a negative effect on labour productivity.The timeframe is long but, with that limitation in mind, the overall direction of the trend is clear.The article concludes with some policy considerations to help ameliorate the effects of Bulgaria's demographic challenge.",
+      "original_passage": "After that, an empirical study for Bulgaria is provided using sensitivity tests of long-term projections of labour productivity (to 2050), based on population number and age distribution.A model of the International Labour Organisation (ILO) is applied which allows us to calculate three variants of changing age, number and structure of population, assuming three different rates of improvement in life expectancy -fast, medium and slow.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -1477,6 +1477,15 @@
       "investigation_type": "projection_or_forecast"
     },
     {
+      "doi": "10.5281/zenodo.8232918",
+      "title": "e-Highway 2050 WP5 : Towards a governance model for the European electricity transmission network in 2050",
+      "date": "2015-11-27",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The deliverable extensively addresses the two formulated objectives of WP5: - To propose a set of key regulatory principles, referred to as “options”, to be considered when determining the appropriate governance framework for the electricity transmission networks of 2050; - To develop a policy roadmap for the intermediate period in order to implement the options by 2050.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.6017/ihe.2015.83.9073",
       "title": "The Future of Internationalization of Higher Education in Europe",
       "date": "2015-12-02",
@@ -1716,7 +1725,7 @@
       "date": "2016-05-31",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "This paper describes the factors which have an influence on travelling and presents the forecast model to Finnish-Russian land border.The number of border traffic between Finland and the Russian Federation's border stations has been an upward trend through the 2000s.A significant part of growth is due to increased travelling of the Russian Federation's citizens to the European Union.Forecasting of cross-border traffic and tourism in Finnish-Russian land border has been based on the official statistics.Laurea University of Applied Sciences carried out a study which generates information on the factors that influence on border traffic.The research study is based on qualitative methods and co-creation tools.As a finding, the key structural factors are tourist's motivations, service and infrastructure in border station, and travelling documents.Foresight for Borders model predicts the amount of border traffic which are based on the key structural factors.Foresight for Borders model will improve service at the border stations by providing information of the traffic amounts that are anticipated to cross the border during specified time periods.As a conclusion, the study can be stated to be necessary in terms of creating new approaches to border service, security and tourism studies.",
+      "original_passage": "Foresight for Borders model will improve service at the border stations by providing information of the traffic amounts that are anticipated to cross the border during specified time periods. This paper describes the factors which have an influence on travelling and presents the forecast model to Finnish-Russian land border.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -2827,6 +2836,15 @@
       "investigation_type": "projection_or_forecast"
     },
     {
+      "doi": "10.32702/2306-6806.2019.4.119",
+      "title": "THE USE OF IMITATION MODELING FOR THE RESEARCH OF MIGRATION FLOWS",
+      "date": "2019-04-26",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Based on macro-models built by copyright simulation sensitivity analysis will be conducted to determine the main factors influencing the decision-making on foreign and domestic migration and migration risk scenario analysis and the impact of migration flows on the social and economic stability of the Ukrainian economy and its growth.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1007/s10584-019-02440-7",
       "title": "Energy system transition and macroeconomic impacts of a European decarbonization action towards a below 2 °C climate stabilization",
       "date": "2019-05-03",
@@ -2879,6 +2897,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "OBJECTIVE: This paper describes the three 2030 time-horizon scenarios developed under the EURO-HEALTHY project, depicting the key factors that may affect the evolution of PH inequalities across European regions. METHODS: A three-stage socio-technical approach was applied: i) identification of drivers (key factors expected to affect the evolution of PH inequalities across European regions until 2030) - this stage engaged in a Web-Delphi process a multidisciplinary panel of 51 experts and other stakeholders representing the different perspectives regarding PH inequalities; ii) generation of scenario structures - different drivers' configurations (i.e. their hypotheses for evolution) were organized into coherent scenario structures using the Extreme-World Method; and iii) validation of scenario structures and generation of scenario narratives.",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1111/issr.12214",
+      "title": "The digital economy and the future of European welfare states",
+      "date": "2019-07-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In the years to come, the predicted impact of technological development on labour markets will be huge. Impacts will include stronger “dualization” and new cleavages between “insiders” and “outsiders”.",
+      "investigation_type": "projection_or_forecast"
     },
     {
       "doi": "10.35117/a_eng_19_07_01",
@@ -2950,6 +2977,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The analysis has shown that all selected countries have potential for modifying their energy scenarios, which being implemented may help to achieve the joint European targets 2050. The results can be of interest to economists, business and academic representatives, and especially policy makers involved in the long-term energy scenario development on the international, regional and national level.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.3390/en12152988",
+      "title": "Pathways for Germany’s Low-Carbon Energy Transformation Towards 2050",
+      "date": "2019-08-02",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This paper describes three possible pathways for the transformation of the German energy system until 2050. We find that a reduction of CO2 of more than 80% in the less ambitious scenario can be welfare enhancing compared to a scenario without any climate mitigating policies.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -3120,7 +3156,7 @@
       "date": "2020-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "This will result in a reliable prediction tool for radiation hazards from SEP events, affecting astronauts, passengers and crew in high-flying aircraft, and the impact of space weather events on power grid infrastructure, telecommunication, and navigation satellites.",
+      "original_passage": "This will result in a reliable prediction tool for radiation hazards from SEP events, affecting astronauts, passengers and crew in high-flying aircraft, and the impact of space weather events on power grid infrastructure, telecommunication, and navigation satellites. The EUHFORIA 2.0 project will address the geoeffectiveness of impacts and mitigation to avoid (part of the) damage, including that of extreme events, related to solar eruptions, solar wind streams, and SEPs, with particular emphasis on its application to forecast geomagnetically induced currents (GICs) and radiation on geospace.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -3439,6 +3475,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1016/j.energy.2020.118688",
+      "title": "Technology innovation system analysis of decarbonisation options in the EU steel industry",
+      "date": "2020-08-28",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Decarbonisation of the iron and steel (I&S) industry is crucial in the efforts to meet the EU GHG emission reduction objectives in 2030 … 2050.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.3390/su12177021",
       "title": "Scenarios for the Development of Multimodal Transport in the TRITIA Cross-Border Area",
       "date": "2020-08-28",
@@ -3547,6 +3592,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1029/2020rg000704",
+      "title": "Impact Forecasting to Support Emergency Management of Natural Hazards",
+      "date": "2020-10-06",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Complementing early warning systems with impact forecasts has a twofold advantage: It would provide decision makers with richer information to take informed decisions about emergency measures and focus the attention of different disciplines on a common target.",
+      "investigation_type": "projection_or_forecast"
+    },
+    {
       "doi": "10.1016/j.renene.2020.09.125",
       "title": "Quantifying the sensitivity of european power systems to energy scenarios and climate change projections",
       "date": "2020-10-09",
@@ -3633,8 +3687,8 @@
       "date": "2020-12-15",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Accordingly, questions arise about the Ukrainian tourism sector’s ability to use the crisis as a prerequisite for recovery and growth.Based on the results of a two-round survey using the Delphi method among experts (56 at the first stage and 42 at the second) representing various tourism directions for Ukraine’s tourism sector up to 2030, six strategic development priorities were formed.",
-      "investigation_type": "strategic_future_question"
+      "original_passage": "AcknowledgmentThe paper reflects the results of the authors in the framework of studies conducted in 2018–2020 at the Kyiv National University of Trade and Economics by order of the Ministry of Education and Science of Ukraine (Paradigmatic and Conceptual Shifts in the Economic Theory of the 21st Century) (Q1 2018 – Q4 2020; state registration number 0118U000126), and Formation of the National Brand of Ukraine in the International Environment (Q1 2018 – Q4 2020; state registration number 0118U000127)). Nowadays, it is imperative to use forecasting technologies that are most likely to predict the development of economic systems.",
+      "investigation_type": "projection_or_forecast"
     },
     {
       "doi": "10.5194/hess-24-5919-2020",
@@ -3642,7 +3696,7 @@
       "date": "2020-12-15",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "This study shows how hydrological droughts will change across Europe with increasing global warming levels (GWL of 1.5, 2 and 3 K above preindustrial temperature). We employ a low-flow index derived from river discharge simulations of a spatially-distributed physically-based hydrological and water use model, which was forced with a large ensemble of regional climate model projections under a high emissions (RCP8.5) and moderate mitigation (RCP4.5) pathway.",
+      "original_passage": "This study shows how hydrological droughts will change across Europe with increasing global warming levels (GWLs of 1.5, 2, and 3 K above pre-industrial temperature). We employed a low-flow analysis based on river discharge simulations of the LISFLOOD (De Roo et al., 2000) spatially distributed physically based hydrological and water use model, which was forced with a large ensemble of regional climate model projections under high emissions (RCP8.5) and moderate mitigation (RCP4.5) Representative Concentration Pathways.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -3707,6 +3761,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The German government plans that even before the year 2050, all electricity generated and consumed in Germany should be greenhouse gas neutral [1].",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1186/s13662-021-03213-2",
+      "title": "Modeling and forecasting the spread of COVID-19 with stochastic and deterministic approaches: Africa and Europe",
+      "date": "2021-01-20",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Using the existing collected data from European and African countries, we present a statistical analysis of forecast of the future number of daily deaths and infections up to 10 September 2020. The suggested mathematical model is able to predict two to three waves of the spread in the near future.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.54648/eerr2021005",
@@ -3907,6 +3970,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.13044/j.sdewes.d8.0331",
+      "title": "Rethinking Economic Energy Policy Research – Developing Qualitative Scenarios to Identify Feasible Energy Policies",
+      "date": "2021-06-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In conclusion, developing socio-economic scenarios has a large potential to improve economic policy assessment. The aim of this paper is to show that qualitative scenario analysis represents a promising alternative to conventional optimisation approaches and meets these requirements.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.3390/su13116303",
       "title": "Modelling the European Union Sustainability Transition: A Soft-Linking Approach",
       "date": "2021-06-02",
@@ -4033,6 +4105,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1016/j.envsci.2021.07.012",
+      "title": "Projections of soil loss by water erosion in Europe by 2050",
+      "date": "2021-07-22",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Depending on the RCP scenario, we estimate a +13 %-22.5 % increase in the mean soil erosion rate in the EU and UK, rising from an estimated 3.07 t ha−1 yr−1 (2016) to between 3.46 t ha−1 yr−1 (RCP2.6 scenario) and 3.76 t ha−1 yr−1 (RCP8.5 scenario). Given that agro-environmental policies will be the most effective mechanisms to offset this future increase in soil erosion rates, this study proposes soil conservation instruments foreseen in the EU Common Agricultural Policy (CAP) to run policy scenarios.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1016/j.lanepe.2021.100185",
       "title": "A look into the future of the COVID-19 pandemic in Europe: an expert consultation",
       "date": "2021-07-30",
@@ -4051,6 +4132,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.3390/brainsci11081027",
+      "title": "Present and Future of Parkinson’s Disease in Spain: PARKINSON-2030 Delphi Project",
+      "date": "2021-07-31",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "However, the socio-economic impact of the disease will continue to be significant by 2030, especially for patients in advanced stages. According to the panel, future PD management will improve diagnostic capacity and follow-up, it will include multidisciplinary teams, and innovative treatments will be developed.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.1016/j.isci.2021.102999",
       "title": "Future operation of hydropower in Europe under high renewable penetration and climate change",
       "date": "2021-08-19",
@@ -4058,6 +4148,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "As large renewable capacities penetrate the European energy system and the climate faces significant alterations, the future operation of hydropower reservoirs might deviate from today.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.5547/01956574.42.5.khai",
+      "title": "Emission Pathways Towards a Low-Carbon Energy System for Europe: A Model-Based Analysis of Decarbonization Scenarios",
+      "date": "2021-09-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The aim of this paper is to showcase different decarbonization pathways for Europe with varying Carbon dioxide (CO2) constraints until 2050. Emission constraints differ between different scenarios and are either optimized endogenously by the model, or distributed on a per-capita basis, GDP-dependent, or based on current emissions.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.46872/pj.323",
@@ -4078,13 +4177,13 @@
       "investigation_type": "projection_or_forecast"
     },
     {
-      "doi": "10.13044/j.sdewes.d9.0411",
-      "title": "Decoupling transport-related greenhouse gas emissions and economic growth in the European Union countries",
-      "date": "2021-09-21",
+      "doi": "10.1088/1361-6498/ac1c96",
+      "title": "The joint roadmap for radiation protection research: outreach and future",
+      "date": "2021-09-27",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "As the European Union declares its ambition to become the first climate-neutral continent by 2050, it is more than important to monitor and analyse developments in greenhouse gas emissions in individual sectors, including transport.The paper aims to assess using the decoupling method, the relationship between transport-related greenhouse gas emissions and the economic growth of the EU countries.The results indicate that the countries achieved different stages of decoupling within the individual monitored periods, with relative decoupling (55%) and absolute decoupling (34%) being the most common.However, in the long run (20 year study period 1997-2017), only 8 countries achieved absolute (strong) decoupling, which does not seem to be sufficient in the pursuit of the EU´s ambitious climate mitigation targets.",
-      "investigation_type": "strategic_future_question"
+      "original_passage": "Finally, we address the need to anticipate potential future exposure scenarios and to systematically consider the impact of emerging technologies and global challenges in the context of radiation protection. We describe the process of how the joint roadmap has been developed and how it could be implemented.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.1016/j.energy.2021.122067",
@@ -4111,6 +4210,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "By 2030, some of the countries plan to become a leader not only in the field of hydrogen production or RES development aimed at this process but also in the areas of research and development (R&D), sales of new technologies, and international cooperation. The analysis of the future of hydrogen energy, which is an essential component of transforming the economy into an environmentally neutral one, is an integral part of the strategies of the European Union (EU) Member States.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.17645/pag.v9i3.4896",
+      "title": "European Union Climate Governance and the European Green Deal in Turbulent Times",
+      "date": "2021-09-30",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In December 2019, the European Commission published the European Green Deal (EGD), an overarching policy framework to achieve climate neutrality in Europe by 2050.",
       "investigation_type": "strategic_future_question"
     },
     {
@@ -4294,6 +4402,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1177/25148486211064962",
+      "title": "Pathways, targets and temporalities: Analysing English agriculture's net zero futures",
+      "date": "2021-12-14",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This article analyses net zero targets as a distinctly future-oriented approach to environmental governance. In 2019 the United Kingdom introduced legislation requiring a reduction of greenhouse gas emissions to net zero by 2050.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.3390/en14248426",
       "title": "Energy Portfolio of the Eastern Poland Macroregion in the European Union",
       "date": "2021-12-14",
@@ -4344,7 +4461,7 @@
       "date": "2021-12-31",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "The main goal of this paper is to discuss the need for EU to achieve strategic autonomy in the upcoming years and shed light on how this concept is shaping EU's future.The question underpinning this research is focused on the reasons why strengthening EU's strategic autonomy matters so much in shaping said future.Strategic autonomy cannot be limited only to security and defense, as many more fields need to embed this concept in 2021.In this sense, the paper does not address directly the complementarity with NATO and the defense and security dimension of strategic autonomy, but rather focuses on the political and economic implications of EU's strategic autonomy.Also, as more global actors begin to review their dependencies and try to identify alternatives, especially after the Covid-19 crisis, a more in-depth and a multi-pronged approach is required in relation to the geopolitical interests of external actors and their impact on creating a stronger European strategic autonomy.The paper also addresses the idea that the strategic autonomy is rather a question of survival of the European project, otherwise EU is running the risk of becoming irrelevant in the event that its \"weight\" and economic power in the world would diminish to worrying levels.Thirty years ago, EU represented 25% of the global wealth.It is foreseen that in 20 years, EU will not represent more than 11% of the world's GNP, far behind China and the US.Ultimately, the paper focuses on the compelling role the EU needs to take as a global leading leader in order to protect and promote its values and interests worldwide and to address the current geopolitical challenges.There is no better starting point for this than to engage in an extensive and inclusive dialogue with the citizens about the way ahead, and the Conference on the Future of the EU seems to be the appropriate platform.The topics of the Conference included amongst other, climate change, jobs and economy, EU's role in the world, or digitalization issues.In other words, every priority that needs to adapted to the logic of strategic autonomy and help EU build a stronger profile in the global landscape.",
+      "original_passage": "The paper also addresses the idea that the strategic autonomy is rather a question of survival of the European project, otherwise EU is running the risk of becoming irrelevant in the event that its \"weight\" and economic power in the world would diminish to worrying levels. It is foreseen that in 20 years, EU will not represent more than 11% of the world's GNP, far behind China and the US.Ultimately, the paper focuses on the compelling role the EU needs to take as a global leading leader in order to protect and promote its values and interests worldwide and to address the current geopolitical challenges.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -4357,6 +4474,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.2139/ssrn.4075886",
+      "title": "Migration, the Sahel and the Mediterranean basin: which scenario for the EU27 by 2025?",
+      "date": "2022-01-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Taking the shortcomings of the EU engagement in the Mediterranean embodied by Operation Sophia/EUNAVFOR Med as an example, the present article debates the value of a \"scenario 4½\", based on the White Paper's scenarios 4 and 5 regarding Schengen, migration & security and foreign policy & defence.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.2478/rtuect-2022-0010",
       "title": "The Boundaries of Scientific Innovation in the EU Green Deal Context",
       "date": "2022-01-01",
@@ -4364,6 +4490,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The European Union has frequently taken an active role in international climate policy by developing relevant strategies in as early as the nineties the last century, and today promoting an ambitious EU Green Deal to become climate neutral by 2050.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.6084/m9.figshare.19102694",
+      "title": "Modeling migration changing according to alternative scenarios in the context of the global COVID-19 pandemic: the example of Ukraine",
+      "date": "2022-01-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Therefore, the article is aimed at modelling migration changes according to alternative scenarios using the example of Ukraine.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.3390/en15010302",
@@ -4399,6 +4534,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "While it is evident that trade‐offs between the 2030 Agenda's objectives might prevent countries from achieving all 17 SDGs simultaneously, the extent to which interactions (synergies and trade‐offs) between the goals facilitate or hinder countries' progress towards achieving the 2030 Agenda has so far received little attention. In order to achieve the SDGs by 2030, it is thus crucial to not only exploit synergies between the goals but also to overcome trade‐offs.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.12688/stomiedintrelat.17424.1",
+      "title": "Improving national strategic foresight with the use of forecasting tournaments and its implications for the study of international relations",
+      "date": "2022-01-21",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Similar combinations of foresight methods could be used to enhance the study of international relations.",
       "investigation_type": "strategic_future_question"
     },
     {
@@ -4670,6 +4814,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Much of the pollution and energy consumption is attributed to cities, which are expected to increase in size and population in the coming years. In this regard, different agendas, strategies, and regulations have been published, such as the 2030 Agenda.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.3390/su14148943",
+      "title": "Analysis and Forecast of the Use of E-Commerce in Enterprises of the European Union States",
+      "date": "2022-07-21",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The results of the analysis show that the share of companies performing e-commerce and the turnover in e-sales vary significantly depending on the size of enterprises, and the results of the forecast estimate that by 2025 there will be a significant increase in e-commerce in most European countries.",
+      "investigation_type": "projection_or_forecast"
     },
     {
       "doi": "10.1016/j.landusepol.2022.106263",
@@ -4956,8 +5109,8 @@
       "date": "2023-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "The ongoing technological changes related to advances in digital technology will soon be reflected in changes in the required qualifications of workers, which will subsequently have an impact on the rate of unemployment, employment, and economic activity.The theoretical discussion in this study shows that aggregate effects will not be very strong or even negative.However, regional impacts within economies may be profound and negative.The main objective of this study is to propose a methodology to illustrate how the countrywide effects of automation can be disaggregated into regional impacts.The projection is based on population projections for the Czech Republic and its regions, and information drawn from other research related to the projection of economic activity and aggregate impacts of automation on employment in the Czech Republic.The results show that the regional impacts of automation depend on the level of education and the share of manual labour, which correlate with disposable income, and the degree to which economic activity and unemployment react to changes in employment.",
-      "investigation_type": "projection_or_forecast"
+      "original_passage": "The ongoing technological changes related to advances in digital technology will soon be reflected in changes in the required qualifications of workers, which will subsequently have an impact on the rate of unemployment, employment, and economic activity. The theoretical discussion in this study shows that aggregate effects will not be very strong or even negative.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.29119/1641-3466.2023.178.1",
@@ -4967,6 +5120,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Purpose: The purpose of the article is to present the results of a PEST analysis of the legal, economic, social and technological determinants of hard coal market development in the European Union from 1990 to 2030. Findings: Detail regulatory (legal), economic, social (socio-cultural) and technology variables affecting the hard coal market have been identified.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1039/d2gc03047k",
+      "title": "Net-zero transition of the global chemical industry with CO 2 -feedstock by 2050: feasible yet challenging",
+      "date": "2023-01-03",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "We project the global annual CO2 demand as chemical feedstock to be 2.2-3.1 gigatonnes (Gt), well within the possible range of supply (5.2-13.9 Gt) from the power, cement, steel, and kraft pulp sectors. In this study, we aim to explore the feasibility of a global chemical industry that fully relies on CO2 as its carbon source in 2050.",
+      "investigation_type": "projection_or_forecast"
     },
     {
       "doi": "10.1111/rsp3.12625",
@@ -4985,6 +5147,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Results show that the shift from the BAU electricity mix (year 2021) to the emergency Government plan scenario (2021–2023) replacing 14% of Russian natural gas by means of 42% oil and coal and 58% renewables slightly reduces the contribution to Midpoint LCA impact indicators, including global warming and fossil resource scarcity, while still contributing to particulate matter formation, terrestrial acidification, eco-toxicity and water consumption. In this context, this study assesses the environmental impacts of the Italian and EU electricity mixes under different governmental and research scenarios and perspectives, by means of the Life Cycle Assessment approach (Midpoint and Endpoint LCA).",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1016/j.seps.2022.101505",
+      "title": "Assessing policy interventions to stimulate the transition of electric vehicle technology in the European Union",
+      "date": "2023-01-05",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The European Union (EU) is taking steps to gradually reduce its reliance on fossil fuels, as well as to decarbonize the entire energy and automotive systems, with the goal of reaching carbon neutrality by 2050.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.36962/nec17022022-76",
@@ -5032,6 +5203,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1016/j.rset.2023.100049",
+      "title": "A stakeholder-informed modelling study of Greece's energy transition amidst an energy crisis: The role of natural gas and climate ambition",
+      "date": "2023-02-02",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "While power generation from natural gas is projected to increase by almost 50% until 2030 under existing policies, the proposed decarbonisation scenario has the potential to achieve complete independence from Russian gas by 2026 while also leading to a cleaner and considerably cheaper power sector. This study assesses the trajectory of the Greek electricity mix and its reliance on natural gas under the current policy framework on the one hand, and an ambitious scenario aiming for complete decarbonisation by 2035 on the other.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1016/j.rser.2023.113172",
       "title": "Prospective environmental impact assessment and simulation applied to an emerging biowaste-based energy technology in Europe",
       "date": "2023-02-07",
@@ -5074,6 +5254,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "This paper traces which kind of space futures are projected onto and realised through Ariane, how the current geopolitical dynamics in the accelerating New Space Age are co-constitutive of how European strategic autonomy is envisioned, and how these futures relate to ideals and tensions of European integration.",
+      "investigation_type": "projection_or_forecast"
+    },
+    {
+      "doi": "10.1016/j.frl.2023.103720",
+      "title": "EU Climate Change News Index: Forecasting EU ETS prices with online news",
+      "date": "2023-02-23",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Carbon prices have been rapidly increasing in the EU since 2018 and accurate forecasting of EU Emissions Trading System (ETS) prices has become essential. Finally, we show that incorporating the index in a simple predictive model significantly improves forecasts of ETS price returns.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -5262,7 +5451,7 @@
       "date": "2023-05-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "This article presents the results of the research on energy activities in Romania by highlighting the variants of the mix of energy resources, the mix of production alternatives, and ways of energy consumption.The uneven distribution of resource ownership in EU member states is a comparative advantage for Romania, which has significant primary energy resources.The impact of the energy crisis on the new economy is described, and the concept of transitional recession is launched, emphasising the reduction of risks associated with the lack of energy resources in Romania and the EU until 2030.Trends in the production of energy resources are highlighted.The security and environmental problems related to energy consumption under conditions of overlapping crises in the EU and Romania are associated with solutions resulting from the conceptualisation of the adaptive energy market.Aspects of managerial applications in the field of predictable/unpredictable events in the field of energy in Romania are reported.Therefore, the foundations are laid for a formalisation model of the security and safety conditions and the premises for the independence of Romania's energy.On this basis, the maximisation of the output of the security and safety states model is pursued and the premises for Romania's energy independence, respectively, the minimisation of environmental effects, are systematised.Based on the calculations and evaluations of three scenarios, a variant of the electricity/energy production mix results that meets the objectives pursued.In fact, a block scheme of approach is proposed, from the vision to the roadmap for the energy field in Romania, the idea of open energy autonomy being launched, considered appropriate with the ecoeconomic, productive-industrial behaviour of Romania.",
+      "original_passage": "The impact of the energy crisis on the new economy is described, and the concept of transitional recession is launched, emphasising the reduction of risks associated with the lack of energy resources in Romania and the EU until 2030. Based on the calculations and evaluations of three scenarios, a variant of the electricity/energy production mix results that meets the objectives pursued.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -5325,8 +5514,17 @@
       "date": "2023-05-22",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "An important parameter that should be considered when determining the scenario of the EU energy development according to climate policy was defined by correlation analysis.According to the negative scenario and under the influence of the effects of the Russian invasion of Ukraine, the value of greenhouse gas emissions in the EU at the beginning of 2030 will be 0.752911 tons per capita. Depending on energy management and changes in energy policy to overcome the energy crisis, a positive or negative scenario for greenhouse gas emissions may occur.",
+      "original_passage": "According to the negative scenario and under the influence of the effects of the Russian invasion of Ukraine, the value of greenhouse gas emissions in the EU at the beginning of 2030 will be 0.752911 tons per capita. Depending on energy management and changes in energy policy to overcome the energy crisis, a positive or negative scenario for greenhouse gas emissions may occur.",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1016/j.prime.2023.100179",
+      "title": "Optimal future energy mix assessment considering the risk of supply for seven European countries in 2030 and 2050",
+      "date": "2023-05-25",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The aim of this article is to study the future optimal energy mix needed to reach European energy targets by also containing the risk of supply for seven European countries in 2030 and 2050.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.1016/j.futures.2023.103140",
@@ -5658,7 +5856,7 @@
       "date": "2023-10-18",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Employing a three-sector macro-econometric model with a rich labour market extension, we show that the measures targeted at shrinking the use of fossil fuels in electricity generation and the road transport sector—both of which have an overall modest, positive impact on GDP and total employment—could make occupational structure less unequal and polarised in 2030, the target deadline.",
+      "original_passage": "Employing a three-sector macro-econometric model with a rich labour market extension, we show that the measures targeted at shrinking the use of fossil fuels in electricity generation and the road transport sector – both of which have an overall modest, positive impact on GDP and total employment – could make occupational structure less unequal and polarised in 2030, the target deadline.",
       "investigation_type": "strategic_future_question"
     },
     {
@@ -5766,7 +5964,7 @@
       "date": "2023-11-02",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "As an instrument supporting the realization of EU climate neutrality targets by 2050 and encouraging decarbonization outside its borders, the current proposed Carbon Border Adjustment Mechanism (CBAM) is facing opposition from some countries.Focusing on Brazil, this paper evaluates the impacts of the CBAM on the Brazilian economy through a comprehensive analysis of various scenarios based on the potential EU implementation of the CBAM and Brazil's climate scenarios.Results obtained in this research alleviate concerns of detrimental and competitiveness losses from Brazilian industries.Rather, the implementation of the EU CBAM improves the trade balance of Brazil's Energy-Intensive Industries (EII).The relatively low CO 2 contents of Brazilian EII are elemental to this result, while contributions of carbon-free technologies in electricity generation are also critical factors in maximizing this trade surplus.Other consequential factors affecting these results are the contributions of CO 2 removal from Brazil's forestry of land used, and homogeneity of CBAM-imposed products.",
+      "original_passage": "Focusing on Brazil, this paper evaluates the impacts of the CBAM on the Brazilian economy through a comprehensive analysis of various scenarios based on the potential EU implementation of the CBAM and Brazil’s climate scenarios. As an instrument supporting the realization of EU climate neutrality targets by 2050 and encouraging decarbonization outside its borders, the current proposed Carbon Border Adjustment Mechanism (CBAM) is facing opposition from some countries.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -5892,7 +6090,7 @@
       "date": "2023-12-05",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "OBJECTIVEWe test whether or not small adjustments to the Delphi survey can increase certainty (i.e., reduce variation) in expert predictions on immigration to the EU in 2030.",
+      "original_passage": "Objective : We test whether or not small adjustments to the Delphi survey can increase certainty (i.e., reduce variation) in expert predictions on immigration to the EU in 2030.",
       "investigation_type": "projection_or_forecast"
     },
     {
@@ -5903,15 +6101,6 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The research analyzes future climate scenarios for the years 2030, 2050, and 2070, using three different Representative Concentration Pathways (RCP 2.6, 4.5, 8.5).",
       "investigation_type": "alternative_scenarios"
-    },
-    {
-      "doi": "10.1080/1369183x.2023.2279749",
-      "title": "The agrifood-migration nexus: migration regimes and the politics of labour shortages in Italy and Sweden",
-      "date": "2023-12-11",
-      "selection": "active",
-      "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "The COVID-19 crisis has put the spotlight on the role of migrant workers as 'essential' for agrifood systems in Europe and elsewhere.The paper compares Italy and Sweden in terms of the interplay between labour shortages in agriculture and the policies facing migrant workers' exploitation within their respective agrifood systems.Our cases show how labour shortages are politically constructed and have become a key issue in the possibility for migrants to integrate within the current corporateenvironment food regime.There are clear indications that a shift in agriculture is reshaping migration policymaking; with important consequences for how labour migration is being redefined and the impact on the future of agrifood systems in Europe.We conclude that national migration policy responses are politically conditioned by the way governments use state mechanisms and regulation to implement decisions produced by ideological positions on the future of labour, agriculture and food supply at the national level.",
-      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.1057/s41599-023-02482-4",
@@ -5947,6 +6136,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The findings indicate that GO prices can be expected to increase on average in the next years, with prices ranging from 1.77 to 3.36 EUR/MWh in 2040. This paper, firstly, provides a thorough overview of the European GO market and an analysis of the historic price development; secondly, it proposes a model, the first of its kind, for determining future price developments of European GOs for different renewable energy technologies in different countries up to 2040.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1016/j.adapen.2023.100161",
+      "title": "Assessing the implications of hydrogen blending on the European energy system towards 2050",
+      "date": "2023-12-29",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This study investigates the effects of hydrogen blending in existing pipelines on the European energy system by the year 2050, by introducing hydrogen blending sensitivities to the Global Energy System Model (GENeSYS-MOD). The availability of hydrogen blending has been found to impact regional hydrogen production and trade, with countries that can utilize existing natural gas pipelines , such as Norway, experiencing an increase in hydrogen and synthetic gas exports from 44.0 TWh up to 105.9 TWh in 2050, as the proportion of blending increases.",
       "investigation_type": "strategic_future_question"
     },
     {
