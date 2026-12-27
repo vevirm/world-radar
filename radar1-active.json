@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:37:05.859648+00:00",
+  "generated_at": "2026-12-27T07:31:09.626430+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 686,
+  "original_records": 687,
   "selection_counts": {
-    "active": 686
+    "active": 687
   },
-  "rejected_identifier_count": 10712,
+  "rejected_identifier_count": 10733,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -2474,6 +2474,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Concentrations of PM2.5show a modest decrease by 2050, which would have been larger if it had not been for a significant increase in biomass (wood burning) use in the two CCA scenarios peaking in 2035. Conclusions We have established a system which can be used to explore a wider range of climate policy scenarios, including more European and global scenarios as well as local measures.",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.3828/tpr.2018.23",
+      "title": "Re-imagining neighbourhood governance: the future of neighbourhood planning in England",
+      "date": "2018-06-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In this article we reflect on existing research to assess the policy to date before imagining what an optimised version of the policy might look like. We therefore outline a normative guide against which future iterations of neighbourhood planning might be assessed, and employ this in order to imagine a more comprehensive form of neighbourhood governance.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.1111/gcbb.12525",
