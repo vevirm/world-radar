@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:31:09.626430+00:00",
+  "generated_at": "2026-12-28T08:25:15.641128+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 687,
+  "original_records": 693,
   "selection_counts": {
-    "active": 687
+    "active": 693
   },
-  "rejected_identifier_count": 10733,
+  "rejected_identifier_count": 10750,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -496,6 +496,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1002/pip.2363",
+      "title": "The energy payback time of advanced crystalline silicon PV modules in 2020: a prospective study",
+      "date": "2013-02-11",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In this work, we forecast the environmental performance of crystalline silicon technologies in 2020, the year in which electricity from PV is anticipated to be competitive with wholesale electricity costs all across Europe.",
+      "investigation_type": "projection_or_forecast"
+    },
+    {
       "doi": "10.1108/14636681311310123",
       "title": "Foresight and “grand challenges” within research and innovation policies",
       "date": "2013-02-22",
@@ -520,6 +529,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The 2005 terrorist attacks in London and 2007 flooding throughout the UK revealed the shortcomings of the UK Government approach of ‘governing through resilience’ in practice: low levels of stakeholder co-ordination, lack of understanding about critical infrastructure interdependencies, and little attention to long-term adaptation. Starting with a detailed analysis of extant futures studies, scenarios were combined with episodes in order to both draw stakeholders out of their institutional contexts by setting the exercise in the future and to elicit participant responses during future crisis events.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1071/rj12092",
+      "title": "Envisioning the future of transhumant pastoralism through participatory scenario planning: a case study in Spain",
+      "date": "2013-05-03",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Specifically, the aims were to: (1) analyse the drivers influencing the future of transhumance, (2) depict the current situation of transhumance, (3) envision future scenarios for this activity, (4) analyse ecosystem services’ trade-offs between different scenarios and their effect on human wellbeing, and (5) provide some insights for policy-making related to the maintenance of transhumance. A participatory scenario-planning exercise with 68 participants, including shepherds, decision-makers, veterinarians, environmental experts, intermediaries from the wool and meat markets, and researchers, was used to envision plausible futures for transhumance and to enlighten policy-making for the maintenance of this practice along the Conquense Drove Road, one of the largest foot-based transhumant social-ecological networks still in use in Spain.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -980,6 +998,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "This study aims to design three future scenarios for Portuguese community pharmacists, recognizing the changing environment as an opportunity to develop the role that community pharmacists may play in the Portuguese health system. CONCLUSIONS: In all scenarios it is clear that the future advance of Portuguese community pharmacists will depend on pharmaceutical services provision beyond medicine dispensing.",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1111/jai.12613",
+      "title": "Estimating the potential for habitat restoration and connectivity effects on European sturgeon (Acipenser sturio L. 1758) population rehabilitation in a lowland river - the Havel, Germany",
+      "date": "2014-10-17",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This approach would increase the population potential dramatically when combined with the reestablishment of longitudinal connectivity up to Neuendorf Lake, which would reopen 220 km of river passage.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.1111/gcb.12771",
@@ -2287,6 +2314,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.21820/23987073.2017.11.59",
+      "title": "BLUE FUTURES, Blue Opportunities from the future: knowledge and tools to inform sustainable growth for an integrated terrestrial, coastal and marine zone economy",
+      "date": "2017-12-18",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Combining evidence from NERC science with the expertise of our partners to develop a creative, free-ranging, long-term vision for the future, will result in the production of relevant, targeted information, which addresses real world challenges. Primary project stakeholders were consulted during our proposal design and see benefit from the following innovative project features: 1) It takes an integrated view of the terrestrial, coastal and offshore zones, which tend to be managed and researched as separate entities. 2) It applies generically applicable concepts and approaches to a real case location to generate solutions, which will have local, regional and national relevance and transferability. 3) It situates an exploratory, futurescaping research exercise within a practical context, by working to a 100 year timeframe alongside partners concerned with the management and delivery of long term sustainable coastal and marine development.",
+      "investigation_type": "projection_or_forecast"
+    },
+    {
       "doi": "10.3390/en11010020",
       "title": "Pathways to Decarbonise the European Car Fleet: A Scenario Analysis Using the Backcasting Approach",
       "date": "2017-12-22",
@@ -2644,6 +2680,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "This study assesses the role of these pathways across scenarios that achieve 80–95% CO2 reduction by 2050 (vs. 1990) using the JRC-EU-TIMES model.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.3390/su10103685",
+      "title": "Deep Decarbonisation from a Biophysical Perspective: GHG Emissions of a Renewable Electricity Transformation in the EU",
+      "date": "2018-10-15",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The analysis suggests that scenarios informing decarbonisation policies in the EU are optimistic and may lead to a narrow focus on sustainable production transformations. In the EU’s decarbonisation pathways, the power sector plays a large role, reaching zero emissions by 2050.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -3212,6 +3257,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "There is enough sustainable EU biomass to contribute to all sectors by 2030, and probably beyond, as well as to bring organic carbon back to soil. \\nTo ensure sustainable supply, not only residues and wastes are relevant, but sustainably sourced agricultural and forestry feedstocks, and feedstocks from recovering and restoring marginal and degraded land.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.4103/2468-838x.303753",
+      "title": "Invited Lecture 14: From insight to foresight? Some Lessons for 5G from other “new” technologies & agents",
+      "date": "2020-01-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "For example: “Planning for 5G is a series of complicated choices as there are issues at the levels of creating ecosystems to support it; unproven business models, with claims for applications which may not be financially viable yet; plus confusion over choices of radio spectrum; and selection of equipment suppliers; even potential issues over public health, as well as the real level of industrial and consumer demand beyond the hype”. In most of the EEA case studies both the costs of the “new” technology and its later harms were often underestimated, whilst the benefits were often overestimated4, usually because most of the cost/benefit analyses (CBAs) were done by the technology promoters themselves. 5G is costing much more than 2-4G; it needs substantial government support; and its estimated costs are very likely to escalate, partly because it is a more complicated system to roll out than 2-4 G.",
+      "investigation_type": "projection_or_forecast"
     },
     {
       "doi": "10.5547/2160-5890.9.1.pcre",
