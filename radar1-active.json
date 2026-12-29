@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T08:25:15.641128+00:00",
+  "generated_at": "2026-12-29T08:41:12.440261+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 693,
+  "original_records": 712,
   "selection_counts": {
-    "active": 693
+    "active": 712
   },
-  "rejected_identifier_count": 10750,
+  "rejected_identifier_count": 10791,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -2836,6 +2836,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1016/j.esr.2019.01.003",
+      "title": "The future relevance of electricity balancing markets in Europe - A 2030 case study",
+      "date": "2019-02-28",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Against the background of uncertain future framework conditions, i.e. market design and the level of market integration, this paper aims to assess the relevance of electricity balancing markets across Europe for a set of scenarios in a 2030 context. The results show that although the amount of balancing energy is expected to increase in the mid-term, the monetary volume of electricity balancing markets will still lay in the range of a few percent of day-ahead market volumes.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1088/1748-9326/ab0dd8",
       "title": "A comparison of low carbon investment needs between China and Europe in stringent climate policy scenarios",
       "date": "2019-03-07",
@@ -3349,6 +3358,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.32702/2306-6814.2020.4.28",
+      "title": "FUNCTIONAL STRUCTURE OF THE EUROPEAN MEDIA MARKET",
+      "date": "2020-02-28",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The pay-TV, video and advertising market is analyzed with the help of five leading countries, which show significant changes that will take place in the period 2020—2030.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.1080/21699763.2017.1411288",
       "title": "The implications of demographic and economic projections on public pension spending in the European Union",
       "date": "2020-03-09",
@@ -3373,6 +3391,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "To reach a 55% GHG emissions reduction, the cumulative PV capacity in the EU and the UK would need to surge to 455–605 GW, depending on the strategic policy scenario. This opinion article looks specifically at the role of photovoltaics (PV), based on scenarios from the Commission's 2018 long-term strategy (LTS) for energy and climate.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.22190/fueo190927001c",
+      "title": "SUPPORTING IMMIGRATION FOR AN ENHANCED AGRICULTURAL SUSTAINABLE DEVELOPMENT WITHIN THE EUROPEAN UNION",
+      "date": "2020-04-13",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Along these lines, we have built up several scenarios that focus on the agricultural results attained by ten EU Member States mainly targeted by immigrants, throughout the 2020-2025 period (sustainable development extrapolation).",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -3673,6 +3700,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.3390/agronomy10101607",
+      "title": "Modelling and Prediction of Organic Carbon Dynamics in Arable Soils Based on a 62-Year Field Experiment in the Voronezh Region, European Russia",
+      "date": "2020-10-20",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Crop rotation without fallowing provided an initial increase of 3‰ and 6‰ of stocks in the RCP8.5 and RCP4.5 scenarios accordingly, followed by a loss in accumulated OC. The simulation was made for 2016–2090 using climate scenarios RCP4.5 and RCP8.5.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1016/j.energy.2020.119153",
       "title": "Perspective of comprehensive and comprehensible multi-model energy and climate science in Europe",
       "date": "2020-10-26",
@@ -3707,6 +3743,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Unless possible substitutes to multi-layer plastics offering the same level of food protection can be developed then there will be detrimental effects on food quality, safety and shelf-life, which will lead to increased food waste, additional food costs and a reduction in the variety and availability of certain foods. One of the strategies outlined is that by 2030, all plastic packaging placed on the EU market is either reusable or can be recycled in a cost-effective manner.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1016/j.jclepro.2020.125036",
+      "title": "Exploring the pathways towards a sustainable heating system – A case study of Utrecht in the Netherlands",
+      "date": "2020-11-26",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The computer tool EnergyPLAN is applied to simulate the current and future energy system in 2050, including three fossil fuels-free heating scenarios, that depict different share of collective and individual heating. The individual heating scenario leads to 17% of annual energy-saving in comparison to the future reference scenario while the mixed-options and collective heating scenarios achieve 7% and 3% respectively.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.30525/2256-0742/2020-6-5-148-154",
@@ -3835,6 +3880,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1007/s10113-020-01745-z",
+      "title": "Possible changes in spatial distribution of walnut (Juglans regia L.) in Europe under warming climate",
+      "date": "2021-02-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Using the MaxEnt algorithm, we prepared a species distribution model for the years 2061–2080 using 19 bioclimatic variables.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.54648/eerr2021005",
       "title": "Above the Fog and the Fury: EU Strategic Policy Planning and the EU’s Future in Times of Global Uncertainty",
       "date": "2021-02-01",
@@ -3952,12 +4006,30 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.17073/2072-1633-2021-1-76-88",
+      "title": "Development scenarios of new world order and transition to carbon-neutral waste-free economics-2050",
+      "date": "2021-04-09",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The authors analyze the patterns of strategic transformations in developed and developing countries by 2050. They take into consideration scientifi c and technological development and determine major reference points for development of chemical industry in Russia by means of examination of the developed models, scenarios, strategies, programs of transformation in different countries of the world and transition to carbon-neutral waste-free economics.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1016/j.forpol.2021.102480",
       "title": "Future export markets of industrial wood construction – A qualitative backcasting study",
       "date": "2021-04-19",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The aim is to identify promising export markets for Finland, and to identify required pathways by 2030. A qualitative participatory backcasting method was applied to explore the future visions of the industrial wood construction (IWC) sector and its export markets, as well as the pathways from the current towards the envisioned future.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.24025/2306-4420.1.60.2021.228575",
+      "title": "FORSITE TECHNOLOGIES IN MODERN ECONOMIC RESEARCH",
+      "date": "2021-04-19",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The article is devoted to the study of the theory and practice of modern technologies of scientific prediction and forecasting of scenarios of the future state of society and its economy for the purposes of effective formation and implementation of socio-economic policy.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -4030,6 +4102,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Three scenarios of the forecast development of agricultural sector of Ukraine economy (pessimistic, realistic, and optimistic) are outlined in the article.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1080/11263504.2021.1918783",
+      "title": "Biogeography of amphi-adriatic Gentianella crispata (Gentianaceae): a northern refugium and recent trans-adriatic migration",
+      "date": "2021-06-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Niche models for future climate scenarios forecast a severe loss of climatically suitable areas, especially in the southern parts of the range, pointing at deteriorating effects of climate warming for those mountainous grassland habitats in southern Europe, which harbour G. crispata.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -4210,6 +4291,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "As large renewable capacities penetrate the European energy system and the climate faces significant alterations, the future operation of hydropower reservoirs might deviate from today.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1016/j.ecolind.2021.108153",
+      "title": "Economic growth in contrast to GHG emission reduction measures in Green Deal context",
+      "date": "2021-08-30",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The results show that the current climate policies in the Baltic States are not sufficient to achieve the 2030 emission reduction targets and that greater efforts should be made to enforce climate mitigation measures in the economies.",
       "investigation_type": "strategic_future_question"
     },
     {
@@ -4627,6 +4717,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.1016/j.foodpol.2022.102230",
+      "title": "The future of surplus food redistribution in the UK: Reimagining a ‘win-win’ scenario",
+      "date": "2022-01-28",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Finally, the study identifies five pathways leading to this future: i) rejecting the SFR ‘win-win’ narrative ii) tackling systematic food overproduction iii) eradicating poverty iv) balancing uneven power distribution amongst food systems actors, and v) delivering food security within planetary boundaries. This research aims to set an agenda for the future of SFR in the UK for the next five to 10 years, including policy interventions required to achieve this future.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.37491/unz.85-86.15",
       "title": "Foresight Research as а Strategic Planning Component",
       "date": "2022-02-01",
@@ -4843,6 +4942,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.3390/ani12131625",
+      "title": "A Scenario Analysis for Implementing Immunocastration as a Single Solution for Piglet Castration",
+      "date": "2022-06-24",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The results show that it is unlikely that immunocastration will become a single solution for all producers in the EU, because it is not the optimal solution for all types of EU pork production systems (i.e., cost-efficiency oriented, quality oriented, animal-friendly oriented, import dependent). To address this point, this paper uses scenario analysis to examine whether and under what conditions immunocastration could be the general solution sought by the EU.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.23979/fypr.119666",
       "title": "Future population ageing and productivity in Finland under different education and fertility scenarios",
       "date": "2022-06-27",
@@ -4867,6 +4975,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Abstract By 2030, the European Union (EU) must have regulatory instruments in place that not only reduce greenhouse gas emissions from agriculture, but that also increase carbon sequestration, increase resilience of agricultural production, improve biodiversity in rural areas and contribute to providing nutritious and healthy food to a growing world population.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.1016/j.ijhydene.2022.06.057",
+      "title": "Techno-economic evaluation of medium scale power to hydrogen to combined heat and power generation systems",
+      "date": "2022-07-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The European Hydrogen Strategy and the new « Fit for 55 » package indicate the urgent need for the alignment of policy with the European Green Deal and European Union (EU) climate law for the decarbonization of the energy system and the use of hydrogen towards 2030 and 2050.",
       "investigation_type": "strategic_future_question"
     },
     {
@@ -4915,12 +5032,30 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.29227/im-2022-01-11",
+      "title": "Current Aspects of Decarbonisation in the Czech Republic and Possibilities of Replacement of Coal Energy Sources by Renewable Sources of Electric Energy",
+      "date": "2022-08-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "An impact assessed plan will also be presented to increase the European Union´s greenhouse gas emission reductions target for 2030 to at least 50% and towards 55% compared with 1990 levels. The European Green Deal is a set of policy initiatives by the European Commission with the overarching aim of making Europe climate neutral in 2050.",
+      "investigation_type": "strategic_future_question"
+    },
+    {
       "doi": "10.1080/15567249.2022.2101712",
       "title": "Long-term transport decarbonization pathways in the European Union: a strategic energy-economy analysis",
       "date": "2022-08-02",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Owing to their uncertain and disruptive role, we assess the potential contribution of e-fuels deployment to the EU transport decarbonization in line with the region’s climate neutrality ambition in 2050. However, the two scenarios differ in the other technology and fuel choices, with implications on road freight transport, infrastructure, R&D spending, and maturity requirements for alternative vehicles.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.3390/f13081225",
+      "title": "Assessment of Possible Production Leakage from Implementing the EU Biodiversity Strategy on Forest Product Markets",
+      "date": "2022-08-02",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This study models and analyses possible impacts of the EUBDS on the production and trade of forest-based products in the EU and non-EU countries in two alternative scenarios. Since in the reference scenario, the EU roundwood production amounts to 539 M m3 in 2030, this represent a reduction of −48% and −9% in 2030, respectively.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -4987,6 +5122,15 @@
       "investigation_type": "projection_or_forecast"
     },
     {
+      "doi": "10.24136/eq.2022.021",
+      "title": "Meeting the European green deal objective of expanding organic farming",
+      "date": "2022-09-30",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The analysis is based on international statistics, mainly collected by FiBL, IFOAM, EC Agri-food data portal and Eurostat..Fitting the trend functions to the actual data has been made in three scenarios (pessimistic, realistic and optimistic).",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1093/eurpub/ckac129.121",
       "title": "FRESHER: Challenges and opportunities for building Health/Healthy futures",
       "date": "2022-10-01",
@@ -5039,6 +5183,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The revision of the Energy Performance of Building Directive (EPBD) sets out how Europe can achieve a decarbonised building stock by 2050.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.3390/su142114401",
+      "title": "European Green Transition Implications on Africa’s Livestock Sector Development and Resilience to Climate Change",
+      "date": "2022-11-03",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "To sustainably accelerate the sectoral growth trajectory while addressing climate change, we recommend adopting and implementing raft measures geared towards increased sectoral efficiency, effectiveness, innovativeness and a holistic approach to the problem. We conducted a detailed sectoral trend analysis based on Food and Agricultural Organization (FAO) statistics to find plausible solutions and pathways to achieve a greener transition.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.1016/j.enpol.2022.113245",
@@ -5095,6 +5248,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.1016/j.marpol.2022.105433",
+      "title": "Exploring future research and innovation directions for a sustainable blue economy",
+      "date": "2022-12-10",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This study explores the role of foresight in co-creating alternative, preferred futures for a sustainable blue economy looking towards 2030 and in establishing an interdisciplinary dialogue about research and innovation opportunities to achieve these futures. The scenarios developed in the study describe alternative future worlds built on the establishment of self-sustaining communities and engaged societies; the diffusion of digitalisation and growth of blue biotechnologies; booming ecosystem services and open and collaborative research infrastructures that impact different sectors of the blue economy.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1016/j.jclepro.2022.135723",
       "title": "Understanding the EU's circular economy policies through futures of circularity",
       "date": "2022-12-21",
@@ -5110,6 +5272,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "This paper is primarily about anticipating the future, and not predicting it, by showing the methods and techniques that identify processes that could affect the future of heritage protection and management in the Republic of Croatia. Based on established trends, several scenarios are developed with certainties and uncertainties.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.32730/imz.2657-747.22.3-4.6",
+      "title": "DECARBONISATION PATHWAYS OF THE STEEL INDUSTRY",
+      "date": "2022-12-30",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "A consortium of implementers composed of ten partners from EU countries, including Łukasiewicz – Institute for Ferrous Metallurgy in Gliwice, has identified promising technologies for the decarbonisation of the steel industry, defined technological pathways constituting process chains composed of these technologies, as well as scenarios of the decarbonisation process until 2030 and until 2050.",
       "investigation_type": "alternative_scenarios"
     },
     {
