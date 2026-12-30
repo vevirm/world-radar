@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T08:41:12.440261+00:00",
+  "generated_at": "2026-12-30T08:15:34.145327+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 712,
+  "original_records": 719,
   "selection_counts": {
-    "active": 712
+    "active": 719
   },
-  "rejected_identifier_count": 10791,
+  "rejected_identifier_count": 10822,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -1189,6 +1189,15 @@
       "investigation_type": "strategic_future_question"
     },
     {
+      "doi": "10.1364/jocn.7.000109",
+      "title": "Next-Generation Optical Access Seamless Evolution: Concluding Results of the European FP7 Project OASE",
+      "date": "2015-01-30",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "NGOA requirements (including peak and sustainable data rate, reach, cost, node consolidation, and open access) are proposed, and the different solutions are compared against such requirements in different scenarios (in terms of population density and system migration). Unsurprisingly, it is found that different solutions are best suited for different scenarios.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.3390/w7020716",
       "title": "Comparison of Water Flows in Four European Lagoon Catchments under a Set of Future Climate Scenarios",
       "date": "2015-02-12",
@@ -1441,6 +1450,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.5194/acp-15-10529-2015",
+      "title": "Evaluating the climate and air quality impacts of short-lived pollutants",
+      "date": "2015-09-24",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "We estimate that in the EU, the loss of statistical life expectancy due to air pollution was 7.5 months in 2010, which will be reduced to 5.2 months by 2030 in the CLE scenario. Compared to CLE, the MIT scenario would reduce global methane (CH4) and black carbon (BC) emissions by about 50 and 80 %, respectively.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.3917/rpve.541.0021",
       "title": "The impact of EU Climate/Energy policies on Belgium’s energy dependence up to 2050",
       "date": "2015-10-01",
@@ -1617,7 +1635,7 @@
       "date": "2016-01-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "The paper analyzes the possible directions of development of the Polish electricity sector by 2050 in terms of its adaptation to the EU requirements.The analysis was performed for different scenarios of development of CCS technology, nuclear energy development conditions and forecasted fuel prices on the domestic market, assuming the EU's targets for energy and climate policy.Strategic directions of sector development, taking into account investments in gas-fired and nuclear power plants were considered.Position of coal in the future fuel structure of Polish electricity generation and its conditions were discussed.The costs of electricity production in the analyzed scenarios are set out.The areas of government activityessential for strategic decisions determining the direction of development of the energy sector in Poland are presented.The presented studies assumed equal preferences for all types of fuels and technologies while assuming the market prices of fuels.The Government, determining the desired directions of development of the sector, can stimulate their development by creating preferences, such as preferential tax treatment.Essential is active participation of the Polish government in setting the specific targets valid for European countries in future.Without denying the need to reduce emissions, Poland should have an impact on the choice of quantity and quality of indicative targets, which will have to be met.A target to reduce emissions should not be accompanied by further objectives.For example, a target to increase share of renewable energy sources limits the development of energy mix.",
+      "original_passage": "The analysis was performed for different scenarios of development of CCS technology, nuclear energy development conditions and forecasted fuel prices on the domestic market, assuming the EU's targets for energy and climate policy. The paper analyzes the possible directions of development of the Polish electricity sector by 2050 in terms of its adaptation to the EU requirements.",
       "investigation_type": "alternative_scenarios"
     },
     {
@@ -1655,6 +1673,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "Growth could be stronger were it not for the sizeable drag from fiscal consolidation over the next four years and the dampening effect that this will have on activity. Usually this would drive a period of strong economic growth, but we expect GDP growth to average a relatively underwhelming 2.4% a year over this period, largely due to the drag from aggressive fiscal consolidation.",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.17265/2328-2134/2016.02.004",
+      "title": "European Governments and Populist Challenge: Towards an Institutional Reform of the EU?",
+      "date": "2016-02-28",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "This heterogeneous scenario prevented any agreement on the future of the EU, but the effects of recent events— such as migrations and terrorism, potential causes of a new populist offensive—might convince the Member States to rethink their positions.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.1080/14693062.2015.1135100",
@@ -5320,6 +5347,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.1016/j.susoc.2023.08.002",
+      "title": "Sustainability, emission trading system and carbon leakage: An approach based on neural networks and multicriteria analysis",
+      "date": "2023-01-01",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "Europe has a very ambitious agenda as it aims to be the first climate-neutral continent in 2050. Through the use of a long short-term memory (LSTM) neural network, a model is built to determine the price of European Union Allowance (EUA) as a function of different financial energy futures.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1016/j.trpro.2023.11.477",
       "title": "Recommendations for a transition to ‘Railway 4.0 for Europe’",
       "date": "2023-01-01",
@@ -5446,6 +5482,15 @@
       "investigation_type": "alternative_scenarios"
     },
     {
+      "doi": "10.3390/f14020304",
+      "title": "Modelling Dominant Tree Heights of Fagus sylvatica L. Using Function-on-Scalar Regression Based on Forest Inventory Data",
+      "date": "2023-02-03",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "By comparing predictions for a reference period of 1981–2010 and 2071–2100 in a RCP 8.5 scenario, we showed that changes in growth performance can be expected in the future.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
       "doi": "10.1016/j.rser.2023.113172",
       "title": "Prospective environmental impact assessment and simulation applied to an emerging biowaste-based energy technology in Europe",
       "date": "2023-02-07",
@@ -5561,6 +5606,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "This study contributes to the quantitative evidence on the relevance of EE1st by modelling the impact of moderate to ambitious end-use energy efficiency measures on energy supply and the associated system cost under a net-zero greenhouse gas emissions constraint by 2050. Reductions of around 30% could be justified on the grounds of (i) high fossil fuel prices and (ii) multiple impacts (e.g. health benefits).",
       "investigation_type": "strategic_future_question"
+    },
+    {
+      "doi": "10.5281/zenodo.7754075",
+      "title": "Policy brief: Why do people migrate? Where do they choose to migrate?",
+      "date": "2023-03-20",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "In the future, the number of people who move from one country to another may increase due to population growth in developing countries, increased mobility, political unrest in some world regions, and climate change. The Horizon 2020 project Future migration scenarios for Europe (FUME) focuses on understanding the patterns, motivations, and modalities of migration at multiple geographical scales, from international through regional to the local, and on developing possible future scenarios of migration to Europe.",
+      "investigation_type": "alternative_scenarios"
     },
     {
       "doi": "10.5281/zenodo.7778343",
@@ -5929,6 +5983,15 @@
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The two scenarios show relatively similar pathways for CO2 emission reductions by 2050. Two energy scenarios for the possible transformation of the Polish power system towards achieving at least a 95% reduction in CO2 emissions by 2050 with an increasing share of renewables were analyzed.",
+      "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.3390/su151612246",
+      "title": "Is a Carbon-Neutral Pathway in Road Transport Possible? A Case Study from Slovakia",
+      "date": "2023-08-10",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "The results show that there is a possibility of 77% GHG emission reduction by 2050 in comparison with the 2005 level. With the aim of achieving maximum reduction in emissions by 2050 compared to 2005 levels, various scenarios were developed using the COPERT model to explore emission reduction strategies.",
       "investigation_type": "alternative_scenarios"
     },
     {
