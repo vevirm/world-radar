@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T08:15:34.145327+00:00",
+  "generated_at": "2026-12-31T08:19:06.159706+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
-  "original_records": 719,
+  "original_records": 720,
   "selection_counts": {
-    "active": 719
+    "active": 720
   },
-  "rejected_identifier_count": 10822,
+  "rejected_identifier_count": 10845,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -2717,6 +2717,15 @@
       "admission_reason": "substantive_future_question_with_original_passage",
       "original_passage": "The analysis suggests that scenarios informing decarbonisation policies in the EU are optimistic and may lead to a narrow focus on sustainable production transformations. In the EU’s decarbonisation pathways, the power sector plays a large role, reaching zero emissions by 2050.",
       "investigation_type": "alternative_scenarios"
+    },
+    {
+      "doi": "10.1186/s13021-018-0107-3",
+      "title": "Understanding the implications of the EU-LULUCF regulation for the wood supply from EU forests to the EU",
+      "date": "2018-10-16",
+      "selection": "active",
+      "admission_reason": "substantive_future_question_with_original_passage",
+      "original_passage": "BACKGROUND: In June 2018, the European Parliament and Council of the European Union adopted a legislative regulation for incorporating greenhouse gas emissions and removals from Land Use, Land Use Change and Forestry (EU-LULUCF) under its 2030 Climate and Energy Framework. For Managed Forest Land (MFL) an accounting framework with capped credits for additional mitigation against a set forest reference level (FRL) was agreed for 2021-2030.",
+      "investigation_type": "strategic_future_question"
     },
     {
       "doi": "10.1016/j.healthpol.2018.10.014",
