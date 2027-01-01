@@ -1,6 +1,6 @@
 {
   "policy_version": 5,
-  "generated_at": "2026-12-31T08:19:06.159706+00:00",
+  "generated_at": "2027-01-01T08:34:18.730809+00:00",
   "applied": true,
   "original_studies": 720,
   "historical_period": {
@@ -12,8 +12,8 @@
   },
   "retained_in_main_file": 720,
   "removed_from_main_file": 0,
-  "prior_rejections": 10845,
-  "rejection_registry_after_apply": 10845,
+  "prior_rejections": 10887,
+  "rejection_registry_after_apply": 10887,
   "removed_by_reason": {},
   "inspection_method": {
     "source_traceability": 720

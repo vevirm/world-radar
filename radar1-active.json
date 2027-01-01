@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T08:19:06.159706+00:00",
+  "generated_at": "2027-01-01T08:34:18.730809+00:00",
   "historical_start": "2011-01-01",
   "historical_end": "2023-12-31",
   "original_records": 720,
   "selection_counts": {
     "active": 720
   },
-  "rejected_identifier_count": 10845,
+  "rejected_identifier_count": 10887,
   "studies": [
     {
       "doi": "10.1504/ijse.2011.039440",
@@ -4425,7 +4425,7 @@
       "date": "2021-10-01",
       "selection": "active",
       "admission_reason": "substantive_future_question_with_original_passage",
-      "original_passage": "Materials and Methods:In this study, using in-depth interview tools and a questionnaire governing the Maktor software with 25 health system experts in the 2019 and relying on the process of scriptwriting at the University of Norway in four steps of analyzing trends and actors in the field of health as The first step is to determine the drivers as the second step, the development of scenarios as the third step, and finally the evaluation and strategic recommendation as the fourth step to design the scenarios of the health system at the national level.Results: The findings include four scenarios.The goal of the first scenario as a desirable scenario, Equity in the collective dimension and wellbeing in the individual dimension, in the second scenario as a possible scenario, the goal of that Equity in the collective dimension and ignoring wellbeing in the individual dimension, in the third scenario as a possible scenario goal of wellbeing in the dimension Individual and neglect of Equity in the collective dimension, and finally the fourth scenario as a scenario of disaster in which there is neither wellbeing in the individual dimension nor Equity in the collective dimension.Conclusion: In order to move away from the disaster scenario and approach the desired scenario, the country's health system needs to change the paradigm from therapist to caregiver in such a way that multiple care promotes health, disease prevention, and treatment.Diseases and rehabilitation are integrated and, in this integration, the most important policy will be health promotion.",
+      "original_passage": "Materials and Methods: In this study, using in-depth interview tools and a questionnaire governing the Maktor software with 25 health system experts in the 2019 and relying on the process of scriptwriting at the University of Norway in four steps of analyzing trends and actors in the field of health as The first step is to determine the drivers as the second step, the development of scenarios as the third step, and finally the evaluation and strategic recommendation as the fourth step to design the scenarios of the health system at the national level.",
       "investigation_type": "alternative_scenarios"
     },
     {
