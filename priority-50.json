@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2027-01-01",
+  "generated_date": "2027-01-02",
   "target": 50,
   "policy": "Original publications from 2011 through 2023 inclusive; newer publications belong to the Radar 2 evidence period. Shortlist is research triage, not 50 certified findings",
   "method_note": "2011–2023 EU institutional and European future-oriented originals; 2024+ only later context. Source-screened publisher reports prioritized and annual series diversified. Research priority is not forecast accuracy.",
@@ -594,6 +594,38 @@
       "review_priority": 26
     },
     {
+      "title": "Migration, the Sahel and the Mediterranean basin: which scenario for the EU27 by 2025?",
+      "date": "2022-01-01",
+      "publisher": "Eötvös Loránd University",
+      "topic": "Migration",
+      "method": "Academic futures/forecast study · method unverified",
+      "url": "https://doi.org/10.2139/ssrn.4075886",
+      "doi": "10.2139/ssrn.4075886",
+      "abstract": "In choosing to focus on the situation in the Mediterranean region over the past four years, the present article aims to assess how the Commission’s White Paper on the ‘Future of Europe’ confronts the reality of economic migration in the broader context of the Sahel region and the Mediterranean basin. Taking the shortcomings of the EU engagement in the Mediterranean embodied by Operation Sophia/EUNAVFOR Med as an example, the present article debates the value of a \"scenario 4½\", based on the White Paper's scenarios 4 and 5 regarding Schengen, migration & security and foreign policy & defence. The present article mainly reaffirms that economic migration is a global issue providing an opportunity for the EU to play a decisive role in the development of global administration, thus enriching the discussion on Global Administrative Law in connection with the origins and impact of global governance. In this regard, unilateral actions by key EU Member-States pose a severe risk of undermining the relevance of EU Law and Public International Law toward the management of economic migration. Looking at the foreseen impact for Administrative Law, the article advocates the need to perhaps revisit the distinct types of barriers to external influences that national Administrative Law regimes have. One example refers to applying International Law instruments and considering the increasing impact of International Law on how competencies are exercised by public administrations in EU Member-States – especially as States resort to national Constitutional Law as the last line of defence against ECJ rulings.",
+      "journal": "ELTE Law Journal",
+      "source_kind": "Indexed academic lead",
+      "foresight_scope": "future_facing",
+      "eu_connection": "eu_focused",
+      "eu_connection_reason": "EU_or_Europe_in_original_title",
+      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
+      "radar2_seed": {
+        "source_field": "abstract",
+        "source_status": "indexed_source_text_not_full_document_verified",
+        "original_passage": "Taking the shortcomings of the EU engagement in the Mediterranean embodied by Operation Sophia/EUNAVFOR Med as an example, the present article debates the value of a \"scenario 4½\", based on the White Paper's scenarios 4 and 5 regarding Schengen, migration & security and foreign policy & defence.",
+        "anticipated_horizons": [
+          2025
+        ],
+        "investigation_type": "alternative_scenarios",
+        "traceability_version": 1
+      },
+      "target_year": null,
+      "ranking_score": 137,
+      "age_band": "preferred · 5–10 years",
+      "accuracy_verdict": "Not evaluated",
+      "outcome_evidence_url": "",
+      "review_priority": 27
+    },
+    {
       "title": "Scenario planning: An alternative approach to European Commission for combating antimicrobial resistance by 2050",
       "date": "2021-04-06",
       "publisher": "South Eastern European Journal of Public Health",
@@ -623,7 +655,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 27
+      "review_priority": 28
     },
     {
       "title": "CROATIAN RURAL FUTURES IN 2030: FOUR ALTERNATIVE SCENARIOS FOR POSTSOCIALIST COUNTRYSIDE IN THE NEWEST E.U. MEMBER STATE",
@@ -655,7 +687,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 28
+      "review_priority": 29
     },
     {
       "title": "Scenarios for population health inequalities in 2030 in Europe",
@@ -687,7 +719,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 29
+      "review_priority": 30
     },
     {
       "title": "How to Achieve a Healthier and More Sustainable Europe by 2040 According to the Public? Results of a Five-Country Questionnaire Survey",
@@ -719,7 +751,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 30
+      "review_priority": 31
     },
     {
       "title": "ECONOMIC GROWTH PROJECTION FOR EUROPEAN UNION BY 2030",
@@ -751,7 +783,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 31
+      "review_priority": 32
     },
     {
       "title": "Scenarios for population health inequalities in 2030 in Europe: the EURO-HEALTHY project experience",
@@ -783,7 +815,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 32
+      "review_priority": 33
     },
     {
       "title": "About global forecast of European Parliament TO 2035",
@@ -815,7 +847,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 33
+      "review_priority": 34
     },
     {
       "title": "Will we reach the Sustainable Development Goals target for tuberculosis in the European Union/European Economic Area by 2030?",
@@ -847,7 +879,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 34
+      "review_priority": 35
     },
     {
       "title": "Is a 100% renewable European power system feasible by 2050?",
@@ -879,7 +911,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 35
+      "review_priority": 36
     },
     {
       "title": "Renewable jet fuel supply scenarios in the European Union in 2021–2030 in the context of proposed biofuel policy and competing biomass demand",
@@ -912,7 +944,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 36
+      "review_priority": 37
     },
     {
       "title": "Estimation and Forecasts for the Share of Renewable Energy Consumption in Final Energy Consumption by 2020 in the European Union",
@@ -944,7 +976,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 37
+      "review_priority": 38
     },
     {
       "title": "By 2050 the Mitigation Effects of EU Forests Could Nearly Double through Climate Smart Forestry",
@@ -977,7 +1009,7 @@
       "age_band": "preferred · 5–10 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 38
+      "review_priority": 39
     },
     {
       "title": "Assessing and projecting the burden of diabetes mellitus in the European Union by 2030",
@@ -1009,7 +1041,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 39
+      "review_priority": 40
     },
     {
       "title": "Mapping the Future of Green Hydrogen: Integrated Analysis of Poland and the EU’s Development Pathways to 2050",
@@ -1041,7 +1073,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 40
+      "review_priority": 41
     },
     {
       "title": "Finding a needle in a haystack? Identifying degrowth-compatible provisions in EU energy law for a just transition to net-zero by 2050",
@@ -1073,7 +1105,7 @@
       "age_band": "exceptional · outside preferred",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 41
+      "review_priority": 42
     },
     {
       "title": "Investigating European Union Decarbonization Strategies: Evaluating the Pathway to Carbon Neutrality by 2050",
@@ -1106,7 +1138,7 @@
       "age_band": "near-preferred · 4–5 years",
       "accuracy_verdict": "Not evaluated",
       "outcome_evidence_url": "",
-      "review_priority": 42
+      "review_priority": 43
     },
     {
       "title": "What energy infrastructure will be needed by 2050 in the EU to support 1.5°C scenarios?",
@@ -1129,38 +1161,6 @@
         "original_passage": "The objective of the study is to quantify energy infrastructure needs required in various climate neutral scenarios at the 2050 time horizon. Background: The European Commission has settled ambitious objectives in order to reach climate neutrality by 2050.",
         "anticipated_horizons": [
           2050
-        ],
-        "investigation_type": "alternative_scenarios",
-        "traceability_version": 1
-      },
-      "target_year": null,
-      "ranking_score": 135,
-      "age_band": "near-preferred · 4–5 years",
-      "accuracy_verdict": "Not evaluated",
-      "outcome_evidence_url": "",
-      "review_priority": 43
-    },
-    {
-      "title": "Migration, the Sahel and the Mediterranean basin: which scenario for the EU27 by 2025?",
-      "date": "2022-01-01",
-      "publisher": "Eötvös Loránd University",
-      "topic": "Migration",
-      "method": "Academic futures/forecast study · method unverified",
-      "url": "https://doi.org/10.2139/ssrn.4075886",
-      "doi": "10.2139/ssrn.4075886",
-      "abstract": "In choosing to focus on the situation in the Mediterranean region over the past four years, the present article aims to assess how the Commission’s White Paper on the ‘Future of Europe’ confronts the reality of economic migration in the broader context of the Sahel region and the Mediterranean basin. Taking the shortcomings of the EU engagement in the Mediterranean embodied by Operation Sophia/EUNAVFOR Med as an example, the present article debates the value of a \"scenario 4½\", based on the White Paper's scenarios 4 and 5 regarding Schengen, migration & security and foreign policy & defence. The present article mainly reaffirms that economic migration is a global issue providing an opportunity for the EU to play a decisive role in the development of global administration, thus enriching the discussion on Global Administrative Law in connection with the origins and impact of global governance. In this regard, unilateral actions by key EU Member-States pose a severe risk of undermining the relevance of EU Law and Public International Law toward the management of economic migration. Looking at the foreseen impact for Administrative Law, the article advocates the need to perhaps revisit the distinct types of barriers to external influences that national Administrative Law regimes have. One example refers to applying International Law instruments and considering the increasing impact of International Law on how competencies are exercised by public administrations in EU Member-States – especially as States resort to national Constitutional Law as the last line of defence against ECJ rulings.",
-      "journal": "ELTE Law Journal",
-      "source_kind": "Indexed academic lead",
-      "foresight_scope": "future_facing",
-      "eu_connection": "eu_focused",
-      "eu_connection_reason": "EU_or_Europe_in_original_title",
-      "verification_status": "DOI + title + year cross-checked · full text not yet verified",
-      "radar2_seed": {
-        "source_field": "abstract",
-        "source_status": "indexed_source_text_not_full_document_verified",
-        "original_passage": "Taking the shortcomings of the EU engagement in the Mediterranean embodied by Operation Sophia/EUNAVFOR Med as an example, the present article debates the value of a \"scenario 4½\", based on the White Paper's scenarios 4 and 5 regarding Schengen, migration & security and foreign policy & defence.",
-        "anticipated_horizons": [
-          2025
         ],
         "investigation_type": "alternative_scenarios",
         "traceability_version": 1

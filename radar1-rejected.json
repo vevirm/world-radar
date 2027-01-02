@@ -14578,6 +14578,10 @@
       "reason": "european_subject_not_established",
       "year": "2013"
     },
+    "10.1016/s1569-9056(13)61045-3": {
+      "reason": "european_subject_not_established",
+      "year": "2013"
+    },
     "10.1016/s1569-9056(13)61659-0": {
       "reason": "european_subject_not_established",
       "year": "2013"
@@ -36145,6 +36149,10 @@
     "10.33140/eesrr.03.01.02": {
       "reason": "future_facing_research_question_not_established",
       "year": "2020"
+    },
+    "10.33140/eoa.01.03.10": {
+      "reason": "european_subject_not_established",
+      "year": "2023"
     },
     "10.33140/pcii.05.01.06": {
       "reason": "non_european_subject",
